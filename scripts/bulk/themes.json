@@ -1,0 +1,362 @@
+{
+  "contentVersion": "2026.12.19.2",
+  "names": {
+    "fyrar": "Fyrar",
+    "slott-borgar": "Slott och borgar",
+    "palats": "Palats",
+    "fastningar": "Fästningar",
+    "vulkaner": "Vulkaner",
+    "berg": "Berg och toppar",
+    "vattenfall": "Vattenfall",
+    "glaciarer": "Glaciärer",
+    "grottor": "Grottor",
+    "oar": "Öar",
+    "sjoar": "Sjöar",
+    "nationalparker": "Nationalparker",
+    "fornlamningar": "Fornlämningar",
+    "kyrkor": "Kyrkor och katedraler",
+    "tempel-moskeer": "Tempel och moskéer",
+    "kloster": "Kloster",
+    "skyskrapor": "Skyskrapor",
+    "museer": "Museer",
+    "statyer-monument": "Statyer och monument",
+    "huvudstader": "Huvudstäder",
+    "svenska-orter": "Svenska orter",
+    "arenor": "Arenor och stadion",
+    "teatrar": "Teatrar och operahus"
+  },
+  "worldBounds": [
+    "kanda-platser",
+    "byggnader",
+    "unesco",
+    "stader",
+    "natur",
+    "kultur-konst",
+    "sport",
+    "historia"
+  ],
+  "themes": [
+    {
+      "id": "fyrar",
+      "classes": [
+        "Q39715"
+      ],
+      "topics": [
+        "fyrar",
+        "byggnader"
+      ]
+    },
+    {
+      "id": "slott",
+      "classes": [
+        "Q23413"
+      ],
+      "topics": [
+        "slott-borgar",
+        "byggnader"
+      ]
+    },
+    {
+      "id": "palats",
+      "classes": [
+        "Q16560"
+      ],
+      "topics": [
+        "palats",
+        "byggnader"
+      ]
+    },
+    {
+      "id": "fastningar",
+      "classes": [
+        "Q57821",
+        "Q57831",
+        "Q1785071"
+      ],
+      "topics": [
+        "fastningar",
+        "byggnader",
+        "historia"
+      ]
+    },
+    {
+      "id": "vulkaner",
+      "classes": [
+        "Q8072",
+        "Q212057",
+        "Q169358",
+        "Q190869"
+      ],
+      "topics": [
+        "vulkaner",
+        "natur"
+      ]
+    },
+    {
+      "id": "berg",
+      "classes": [
+        "Q8502"
+      ],
+      "minSitelinks": 10,
+      "topics": [
+        "berg",
+        "natur"
+      ]
+    },
+    {
+      "id": "vattenfall",
+      "classes": [
+        "Q34038"
+      ],
+      "topics": [
+        "vattenfall",
+        "natur"
+      ]
+    },
+    {
+      "id": "glaciarer",
+      "classes": [
+        "Q35666"
+      ],
+      "topics": [
+        "glaciarer",
+        "natur"
+      ]
+    },
+    {
+      "id": "grottor",
+      "classes": [
+        "Q35509"
+      ],
+      "topics": [
+        "grottor",
+        "natur"
+      ]
+    },
+    {
+      "id": "oar",
+      "classes": [
+        "Q23442"
+      ],
+      "minSitelinks": 10,
+      "topics": [
+        "oar",
+        "natur"
+      ]
+    },
+    {
+      "id": "sjoar",
+      "classes": [
+        "Q23397"
+      ],
+      "minSitelinks": 10,
+      "topics": [
+        "sjoar",
+        "natur"
+      ]
+    },
+    {
+      "id": "nationalparker",
+      "classes": [
+        "Q46169"
+      ],
+      "topics": [
+        "nationalparker",
+        "natur"
+      ]
+    },
+    {
+      "id": "fornlamningar",
+      "classes": [
+        "Q839954",
+        "Q15661340",
+        "Q109607"
+      ],
+      "minSitelinks": 8,
+      "topics": [
+        "fornlamningar",
+        "historia"
+      ]
+    },
+    {
+      "id": "kyrkor",
+      "classes": [
+        "Q2977",
+        "Q16970",
+        "Q56242215",
+        "Q120560"
+      ],
+      "minSitelinks": 12,
+      "topics": [
+        "kyrkor",
+        "byggnader"
+      ]
+    },
+    {
+      "id": "tempel",
+      "classes": [
+        "Q32815",
+        "Q842402",
+        "Q5393308",
+        "Q845945",
+        "Q44539",
+        "Q697295"
+      ],
+      "topics": [
+        "tempel-moskeer",
+        "byggnader"
+      ]
+    },
+    {
+      "id": "kloster",
+      "classes": [
+        "Q44613",
+        "Q160742",
+        "Q2750108"
+      ],
+      "topics": [
+        "kloster",
+        "byggnader"
+      ]
+    },
+    {
+      "id": "skyskrapor",
+      "classes": [
+        "Q11303"
+      ],
+      "topics": [
+        "skyskrapor",
+        "byggnader"
+      ]
+    },
+    {
+      "id": "museer",
+      "classes": [
+        "Q33506",
+        "Q207694",
+        "Q17431399"
+      ],
+      "minSitelinks": 8,
+      "topics": [
+        "museer",
+        "kultur-konst"
+      ]
+    },
+    {
+      "id": "statyer",
+      "classes": [
+        "Q179700",
+        "Q4989906",
+        "Q575759"
+      ],
+      "minSitelinks": 6,
+      "topics": [
+        "statyer-monument",
+        "kultur-konst"
+      ]
+    },
+    {
+      "id": "teatrar",
+      "classes": [
+        "Q153562",
+        "Q24354",
+        "Q1060829"
+      ],
+      "topics": [
+        "teatrar",
+        "kultur-konst"
+      ]
+    },
+    {
+      "id": "arenor",
+      "classes": [
+        "Q483110",
+        "Q1154710",
+        "Q641226",
+        "Q1076486"
+      ],
+      "minSitelinks": 8,
+      "topics": [
+        "arenor",
+        "sport"
+      ]
+    },
+    {
+      "id": "huvudstader",
+      "pattern": "?country wdt:P36 ?item; wdt:P31 wd:Q6256.",
+      "minSitelinks": 0,
+      "topics": [
+        "huvudstader",
+        "stader"
+      ]
+    },
+    {
+      "id": "stader",
+      "classes": [
+        "Q1637706",
+        "Q515",
+        "Q200250"
+      ],
+      "minSitelinks": 40,
+      "topics": [
+        "stader"
+      ]
+    },
+    {
+      "id": "svenska-orter",
+      "classes": [
+        "Q12813115"
+      ],
+      "minSitelinks": 0,
+      "topics": [
+        "svenska-orter"
+      ]
+    },
+    {
+      "id": "varmland",
+      "pattern": "?item wdt:P131+ wd:Q106789.",
+      "minSitelinks": 0,
+      "limit": 400,
+      "take": 250,
+      "topics": [
+        "varmland"
+      ]
+    },
+    {
+      "id": "unesco",
+      "pattern": "?item wdt:P1435 wd:Q9259.",
+      "minSitelinks": 5,
+      "limit": 500,
+      "take": 300,
+      "topics": [
+        "unesco"
+      ]
+    },
+    {
+      "id": "slag",
+      "classes": [
+        "Q178561",
+        "Q188055"
+      ],
+      "minSitelinks": 5,
+      "topics": [
+        "historia"
+      ]
+    },
+    {
+      "id": "kanda",
+      "classes": [
+        "Q570116",
+        "Q4989906",
+        "Q811979",
+        "Q41176"
+      ],
+      "minSitelinks": 30,
+      "take": 150,
+      "topics": [
+        "kanda-platser"
+      ]
+    }
+  ],
+  "note": "Railway stations were tried and dropped: most photos show the station's name."
+}
