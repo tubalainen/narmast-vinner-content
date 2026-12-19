@@ -77,6 +77,27 @@ maintainer tool: CI does not run it. It needs Python 3.11+ and Pillow (`pip inst
 Only JPEG photos at least 1000×600 with an allowed licence and a named author are used;
 file names that look like maps, logos, flags or signs are skipped.
 
+## Names in other languages
+
+The game is played in English, Swedish, Norwegian, Finnish, German, Danish and Icelandic
+(the TV's language). `title` and a topic's `name` are Swedish; the optional `names` object
+holds the name per language (`en`, `sv`, `no`, `fi`, `de`, `da`, `is`). The game falls back to
+English, then to the Swedish title, so a missing language is fine. `names.sv`, when given,
+must equal the title.
+
+`scripts/bulk/names.py` fills `names` from Wikidata labels (Python 3.11+, nothing else):
+
+1. `python scripts/bulk/names.py match`: finds each place's Wikidata item, by its photo
+   (P18) first, then by its Swedish title near its coordinates.
+2. `python scripts/bulk/names.py labels`: fetches the labels (Norwegian from Bokmål, then
+   Nynorsk).
+3. `python scripts/bulk/names.py merge`: writes `names` into `content.json`. Topic names come
+   from `scripts/bulk/topic-names.json`, and places whose title is a description rather
+   than a name ("Kanelbulle (Stockholm)") from `scripts/bulk/names-manual.json`, both
+   translated by hand.
+
+Run it after a bulk import, and add new hand-written topics to `topic-names.json`.
+
 ## Changing the format
 
 A change that older games cannot read (a renamed or required new field) raises
