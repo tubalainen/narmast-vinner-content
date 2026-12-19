@@ -35,7 +35,8 @@ Run both before every push.
 - **Licences**: only CC0, public domain, CC BY and CC BY-SA photos, always with author,
   licence and the Commons page. No NC/ND, no logos, no photos that show the answer
   (a sign with the name).
-- **Language**: Swedish for titles and topic names (shown in the game); English for code,
+- **Language**: Swedish for titles and topic names, the other game languages in `names`
+  (see CONTRIBUTING.md); English for code,
   docs, commits, issues and PRs. Reply to the user in the language they write in.
 - **Workflow**: GitHub issues are the backlog, every change is a PR to `main`, squash
   merge, Conventional Commit titles. See `.claude/rules/workflow.md` and

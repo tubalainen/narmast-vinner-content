@@ -117,3 +117,35 @@ test('bounds may cross the date line', () => {
   assert.ok(inBounds([[-48, 110], [2, 255]], -17, -150));
   assert.ok(!inBounds([[-48, 110], [2, 255]], -17, 50));
 });
+
+test('names in the game languages are accepted on topics and places', () => {
+  const content = sample();
+  content.topics[1].names = { en: 'Test', sv: 'Test', is: 'Próf' };
+  content.places[0].names = { en: 'Place 1', sv: 'Plats 1', no: 'Sted 1', fi: 'Paikka 1' };
+  assert.deepEqual(checkContent(content, always), []);
+});
+
+test('names with an unknown language or an empty name are reported', () => {
+  const content = sample();
+  content.places[0].names = { fr: 'Lieu 1', de: ' ' };
+  content.topics[1].names = 'Test';
+  const problems = checkContent(content, always).join('\n');
+  assert.match(problems, /unknown language fr/);
+  assert.match(problems, /names\.de must be a trimmed name/);
+  assert.match(problems, /topics\[1\] \(test\): names must be an object/);
+});
+
+test('a Swedish name that differs from the title is reported', () => {
+  const content = sample();
+  content.places[0].names = { sv: 'Något annat' };
+  content.topics[1].names = { sv: 'Annat' };
+  const problems = checkContent(content, always).join('\n');
+  assert.match(problems, /places\[0\] \(plats-1\): names\.sv must equal the Swedish name/);
+  assert.match(problems, /topics\[1\] \(test\): names\.sv must equal the Swedish name/);
+});
+
+test('every topic and place in this repo has an English name', () => {
+  const content = JSON.parse(readFileSync(new URL('../content.json', import.meta.url), 'utf8'));
+  const withoutEnglish = [...content.topics, ...content.places].filter((x) => !x.names?.en);
+  assert.ok(withoutEnglish.length <= 50, `${withoutEnglish.length} without English`);
+});

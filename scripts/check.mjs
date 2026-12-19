@@ -3,6 +3,8 @@
 
 export const SCHEMA_VERSION = 1;
 export const MIN_PLACES_PER_TOPIC = 12;
+/** The game's languages: optional `names` on topics and places hold a name per language. */
+export const LANGS = ['en', 'sv', 'no', 'fi', 'de', 'da', 'is'];
 
 /** Licences we may show on a TV with attribution: CC0, public domain, CC BY and CC BY-SA. */
 export const ALLOWED_LICENSE = /^(cc0( 1\.0)?|public domain|pd([- ].*)?|cc by(-sa)? \d\.\d( [a-z-]+)?)$/i;
@@ -12,12 +14,30 @@ const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const VERSION = /^\d{4}\.\d{2}\.\d{2}(\.\d+)?$/;
 const KINDS = new Set(['all', 'region', 'country', 'theme']);
 const PLACE_KEYS = new Set([
-  'id', 'title', 'lat', 'lon', 'topics', 'country', 'image', 'author', 'license', 'licenseUrl',
+  'id', 'title', 'names', 'lat', 'lon', 'topics', 'country', 'image', 'author', 'license', 'licenseUrl',
   'sourceUrl',
 ]);
 
 const isNumber = (v) => typeof v === 'number' && Number.isFinite(v);
 const isText = (v) => typeof v === 'string' && v.trim().length > 0;
+
+/**
+ * Problems with an optional `names` object: known languages, non-empty text, and the Swedish
+ * name (when given) the same as `swedish`, the title or name the game shows today.
+ */
+function namesProblems(names, swedish) {
+  if (names === undefined) return [];
+  if (!names || typeof names !== 'object' || Array.isArray(names)) {
+    return ['names must be an object: language code to name'];
+  }
+  const problems = [];
+  for (const [lang, name] of Object.entries(names)) {
+    if (!LANGS.includes(lang)) problems.push(`names: unknown language ${lang} (${LANGS.join(', ')})`);
+    else if (!isText(name) || name !== name.trim()) problems.push(`names.${lang} must be a trimmed name`);
+  }
+  if (names.sv !== undefined && names.sv !== swedish) problems.push('names.sv must equal the Swedish name');
+  return problems;
+}
 
 function boundsProblem(bounds) {
   if (!Array.isArray(bounds) || bounds.length !== 2) return 'must be [[south, west], [north, east]]';
@@ -67,6 +87,7 @@ export function checkContent(content, imageExists) {
     if (!isText(t?.name)) add(where, 'name is missing');
     else if (topicNames.has(t.name)) add(where, 'duplicate name');
     topicNames.add(t?.name);
+    for (const problem of namesProblems(t?.names, t?.name)) add(where, problem);
     if (!KINDS.has(t?.kind)) add(where, 'kind must be all, region, country or theme');
     const bad = boundsProblem(t?.bounds);
     if (bad) add(where, `bounds ${bad}`);
@@ -81,6 +102,7 @@ export function checkContent(content, imageExists) {
     else if (placeIds.has(p.id)) add(where, 'duplicate id');
     placeIds.add(p?.id);
     if (!isText(p?.title)) add(where, 'title is missing');
+    for (const problem of namesProblems(p?.names, p?.title)) add(where, problem);
     if (!isNumber(p?.lat) || p.lat < -90 || p.lat > 90) add(where, 'lat must be within ±90');
     if (!isNumber(p?.lon) || p.lon < -180 || p.lon > 180) add(where, 'lon must be within ±180');
     if (!Array.isArray(p?.topics)) add(where, 'topics must be a list');

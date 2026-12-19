@@ -1,0 +1,922 @@
+{
+ "vasaskeppet": {
+  "en": "The Vasa warship",
+  "no": "Regalskipet Vasa",
+  "da": "Orlogsskibet Vasa",
+  "de": "Das Kriegsschiff Vasa",
+  "fi": "Sotalaiva Vasa",
+  "is": "Herskipið Vasa"
+ },
+ "mont-saint-michel": {
+  "en": "Mont-Saint-Michel",
+  "no": "Mont-Saint-Michel",
+  "da": "Mont-Saint-Michel",
+  "de": "Mont-Saint-Michel",
+  "fi": "Mont-Saint-Michel",
+  "is": "Mont-Saint-Michel"
+ },
+ "kinderdijk": {
+  "en": "The windmills of Kinderdijk",
+  "no": "Vindmøllene i Kinderdijk",
+  "da": "Vindmøllerne i Kinderdijk",
+  "de": "Die Windmühlen von Kinderdijk",
+  "fi": "Kinderdijkin tuulimyllyt",
+  "is": "Vindmyllurnar í Kinderdijk"
+ },
+ "dubrovnik": {
+  "en": "Old Town of Dubrovnik",
+  "no": "Gamlebyen i Dubrovnik",
+  "da": "Den gamle bydel i Dubrovnik",
+  "de": "Altstadt von Dubrovnik",
+  "fi": "Dubrovnikin vanhakaupunki",
+  "is": "Gamli bærinn í Dubrovnik"
+ },
+ "petronas-towers": {
+  "en": "Petronas Towers",
+  "no": "Petronas Towers",
+  "da": "Petronas Towers",
+  "de": "Petronas Towers",
+  "fi": "Petronas Towers",
+  "is": "Petronas-turnarnir"
+ },
+ "sheikh-zayed-mosken": {
+  "en": "Sheikh Zayed Mosque",
+  "no": "Sjeik Zayed-moskeen",
+  "da": "Sheikh Zayed-moskeen",
+  "de": "Scheich-Zayid-Moschee",
+  "fi": "Sheikh Zayedin moskeija",
+  "is": "Sheikh Zayed-moskan"
+ },
+ "hiroshima-fredsminnesmarke": {
+  "en": "Atomic Bomb Dome in Hiroshima",
+  "no": "Atombombekuppelen i Hiroshima",
+  "da": "Atombombekuplen i Hiroshima",
+  "de": "Atombombenkuppel in Hiroshima",
+  "fi": "Hiroshiman atomipommikupoli",
+  "is": "Kjarnorkusprengjuhvelfingin í Hiroshima"
+ },
+ "pyramiderna-i-giza": {
+  "en": "The pyramids of Giza",
+  "no": "Pyramidene i Giza",
+  "da": "Pyramiderne i Giza",
+  "de": "Die Pyramiden von Gizeh",
+  "fi": "Gizan pyramidit",
+  "is": "Pýramídarnir í Giza"
+ },
+ "hassan-ii-mosken": {
+  "en": "Hassan II Mosque",
+  "no": "Hassan II-moskeen",
+  "da": "Hassan II-moskeen",
+  "de": "Hassan-II.-Moschee",
+  "fi": "Hassan II:n moskeija",
+  "is": "Hassan II-moskan"
+ },
+ "lalibela": {
+  "en": "Church of Saint George in Lalibela",
+  "no": "Sankt Georgs kirke i Lalibela",
+  "da": "Sankt Georgs Kirke i Lalibela",
+  "de": "Georgskirche in Lalibela",
+  "fi": "Pyhän Yrjön kirkko Lalibelassa",
+  "is": "Kirkja heilags Georgs í Lalibela"
+ },
+ "teotihuacan": {
+  "en": "Pyramid of the Sun in Teotihuacan",
+  "no": "Solpyramiden i Teotihuacán",
+  "da": "Solpyramiden i Teotihuacán",
+  "de": "Sonnenpyramide in Teotihuacán",
+  "fi": "Auringon pyramidi Teotihuacánissa",
+  "is": "Sólarpýramídinn í Teotihuacán"
+ },
+ "kristusstatyn": {
+  "en": "Christ the Redeemer in Rio",
+  "no": "Kristusstatuen i Rio",
+  "da": "Kristusstatuen i Rio",
+  "de": "Christusstatue in Rio",
+  "fi": "Kristus-patsas Riossa",
+  "is": "Kristsstyttan í Ríó"
+ },
+ "wimbledon": {
+  "en": "Wimbledon",
+  "no": "Wimbledon",
+  "da": "Wimbledon",
+  "de": "Wimbledon",
+  "fi": "Wimbledon",
+  "is": "Wimbledon"
+ },
+ "vasaloppet": {
+  "en": "Vasaloppet (finish in Mora)",
+  "no": "Vasaloppet (målgang i Mora)",
+  "da": "Vasaloppet (mål i Mora)",
+  "de": "Wasalauf (Ziel in Mora)",
+  "fi": "Vasaloppet (maali Morassa)",
+  "is": "Vasaloppet (endamark í Mora)"
+ },
+ "augusta": {
+  "en": "Augusta National Golf Club",
+  "no": "Augusta National Golf Club",
+  "da": "Augusta National Golf Club",
+  "de": "Augusta National Golf Club",
+  "fi": "Augusta National Golf Club",
+  "is": "Augusta National Golf Club"
+ },
+ "monaco-gp": {
+  "en": "Monaco Grand Prix",
+  "no": "Monacos Grand Prix",
+  "da": "Monacos Grand Prix",
+  "de": "Großer Preis von Monaco",
+  "fi": "Monacon Grand Prix",
+  "is": "Kappaksturinn í Mónakó"
+ },
+ "titanic": {
+  "en": "The sinking of the Titanic",
+  "no": "Titanics forlis",
+  "da": "Titanics forlis",
+  "de": "Der Untergang der Titanic",
+  "fi": "Titanicin uppoaminen",
+  "is": "Titanic-slysið"
+ },
+ "hindenburg": {
+  "en": "The Hindenburg disaster",
+  "no": "Hindenburg-ulykken",
+  "da": "Hindenburg-ulykken",
+  "de": "Das Unglück der Hindenburg",
+  "fi": "Hindenburgin onnettomuus",
+  "is": "Hindenburg-slysið"
+ },
+ "skriet": {
+  "en": "The Scream (Oslo)",
+  "no": "Skrik (Oslo)",
+  "da": "Skriget (Oslo)",
+  "de": "Der Schrei (Oslo)",
+  "fi": "Huuto (Oslo)",
+  "is": "Ópið (Ósló)"
+ },
+ "flicka-med-parlorhange": {
+  "en": "Girl with a Pearl Earring (The Hague)",
+  "no": "Pike med perleørering (Haag)",
+  "da": "Pige med perleørering (Haag)",
+  "de": "Das Mädchen mit dem Perlenohrgehänge (Den Haag)",
+  "fi": "Tyttö ja helmikorvakoru (Haag)",
+  "is": "Stúlka með perlueyrnalokk (Haag)"
+ },
+ "bondi-beach": {
+  "en": "Bondi Beach",
+  "no": "Bondi Beach",
+  "da": "Bondi Beach",
+  "de": "Bondi Beach",
+  "fi": "Bondi Beach",
+  "is": "Bondi Beach"
+ },
+ "11-september": {
+  "en": "9/11 (World Trade Center)",
+  "no": "11. september (World Trade Center)",
+  "da": "11. september (World Trade Center)",
+  "de": "11. September (World Trade Center)",
+  "fi": "11. syyskuuta (World Trade Center)",
+  "is": "11. september (World Trade Center)"
+ },
+ "skotten-i-sarajevo": {
+  "en": "The Sarajevo assassination of 1914",
+  "no": "Skuddene i Sarajevo 1914",
+  "da": "Skuddene i Sarajevo 1914",
+  "de": "Das Attentat von Sarajevo 1914",
+  "fi": "Sarajevon laukaukset 1914",
+  "is": "Morðið í Sarajevó 1914"
+ },
+ "amsterdams-kanaler": {
+  "en": "The canals of Amsterdam",
+  "no": "Kanalene i Amsterdam",
+  "da": "Kanalerne i Amsterdam",
+  "de": "Die Grachten von Amsterdam",
+  "fi": "Amsterdamin kanavat",
+  "is": "Síkin í Amsterdam"
+ },
+ "karlstads-domkyrka": {
+  "en": "Karlstad Cathedral",
+  "no": "Karlstad domkirke",
+  "da": "Karlstad Domkirke",
+  "de": "Dom zu Karlstad",
+  "fi": "Karlstadin tuomiokirkko",
+  "is": "Dómkirkjan í Karlstad"
+ },
+ "rottneros-park": {
+  "en": "Rottneros Park",
+  "no": "Rottneros park",
+  "da": "Rottneros Park",
+  "de": "Rottneros-Park",
+  "fi": "Rottnerosin puisto",
+  "is": "Rottneros-garðurinn"
+ },
+ "alsters-herrgard": {
+  "en": "Alster Manor (Gustaf Fröding)",
+  "no": "Alster herregård (Gustaf Fröding)",
+  "da": "Alster Herregård (Gustaf Fröding)",
+  "de": "Herrenhaus Alster (Gustaf Fröding)",
+  "fi": "Alsterin kartano (Gustaf Fröding)",
+  "is": "Alster-setrið (Gustaf Fröding)"
+ },
+ "uddeholm": {
+  "en": "Uddeholm Manor (Hagfors)",
+  "no": "Uddeholm herregård (Hagfors)",
+  "da": "Uddeholm Herregård (Hagfors)",
+  "de": "Herrenhaus Uddeholm (Hagfors)",
+  "fi": "Uddeholmin kartano (Hagfors)",
+  "is": "Uddeholm-setrið (Hagfors)"
+ },
+ "varmlands-museum": {
+  "en": "Värmland Museum (Karlstad)",
+  "no": "Värmlands museum (Karlstad)",
+  "da": "Värmlands Museum (Karlstad)",
+  "de": "Värmland-Museum (Karlstad)",
+  "fi": "Värmlandin museo (Karlstad)",
+  "is": "Värmlandssafnið (Karlstad)"
+ },
+ "holjes": {
+  "en": "Höljes Dam",
+  "no": "Höljes-demningen",
+  "da": "Höljesdæmningen",
+  "de": "Höljes-Staudamm",
+  "fi": "Höljesin pato",
+  "is": "Höljes-stíflan"
+ },
+ "ritamaki": {
+  "en": "Ritamäki Finnish farmstead",
+  "no": "Ritamäki finnegård",
+  "da": "Ritamäki finnegård",
+  "de": "Finnenhof Ritamäki",
+  "fi": "Ritamäen suomalaistila",
+  "is": "Ritamäki-býlið"
+ },
+ "dalahast": {
+  "en": "Dala horse (Nusnäs)",
+  "no": "Dalahest (Nusnäs)",
+  "da": "Dalahest (Nusnäs)",
+  "de": "Dalapferd (Nusnäs)",
+  "fi": "Taalainmaan hevonen (Nusnäs)",
+  "is": "Dalahestur (Nusnäs)"
+ },
+ "oia-santorini": {
+  "en": "Oia on Santorini",
+  "no": "Oia på Santorini",
+  "da": "Oia på Santorini",
+  "de": "Oia auf Santorin",
+  "fi": "Oia Santorinilla",
+  "is": "Oia á Santorini"
+ },
+ "gondol-venedig": {
+  "en": "Gondola in Venice",
+  "no": "Gondol i Venezia",
+  "da": "Gondol i Venedig",
+  "de": "Gondel in Venedig",
+  "fi": "Gondoli Venetsiassa",
+  "is": "Gondóll í Feneyjum"
+ },
+ "mona-lisa": {
+  "en": "Mona Lisa (the Louvre)",
+  "no": "Mona Lisa (Louvre)",
+  "da": "Mona Lisa (Louvre)",
+  "de": "Mona Lisa (Louvre)",
+  "fi": "Mona Lisa (Louvre)",
+  "is": "Mona Lísa (Louvre)"
+ },
+ "kinesiska-muren": {
+  "en": "Great Wall of China (Badaling)",
+  "no": "Den kinesiske mur (Badaling)",
+  "da": "Den Kinesiske Mur (Badaling)",
+  "de": "Chinesische Mauer (Badaling)",
+  "fi": "Kiinan muuri (Badaling)",
+  "is": "Kínamúrinn (Badaling)"
+ },
+ "shwedagonpagoden": {
+  "en": "Shwedagon Pagoda",
+  "no": "Shwedagon-pagoden",
+  "da": "Shwedagon-pagoden",
+  "de": "Shwedagon-Pagode",
+  "fi": "Shwedagonin pagodi",
+  "is": "Shwedagon-pagóðan"
+ },
+ "djenne": {
+  "en": "Great Mosque of Djenné",
+  "no": "Den store moskeen i Djenné",
+  "da": "Den Store Moské i Djenné",
+  "de": "Große Moschee von Djenné",
+  "fi": "Djennén suuri moskeija",
+  "is": "Moskan mikla í Djenné"
+ },
+ "baobabavenyn": {
+  "en": "Avenue of the Baobabs",
+  "no": "Baobab-alleen",
+  "da": "Baobab-alléen",
+  "de": "Allee der Baobabs",
+  "fi": "Baobabien kuja",
+  "is": "Baobab-trjágöngin"
+ },
+ "liberty-bell": {
+  "en": "Liberty Bell",
+  "no": "Frihetsklokken",
+  "da": "Frihedsklokken",
+  "de": "Freiheitsglocke",
+  "fi": "Vapaudenkello",
+  "is": "Frelsisbjallan"
+ },
+ "moai-paskon": {
+  "en": "Moai on Easter Island",
+  "no": "Moaier på Påskeøya",
+  "da": "Moaier på Påskeøen",
+  "de": "Moai auf der Osterinsel",
+  "fi": "Moait Pääsiäissaarella",
+  "is": "Moai-styttur á Páskaeyju"
+ },
+ "torres-del-paine": {
+  "en": "Torres del Paine",
+  "no": "Torres del Paine",
+  "da": "Torres del Paine",
+  "de": "Torres del Paine",
+  "fi": "Torres del Paine",
+  "is": "Torres del Paine"
+ },
+ "galapagosjattesskoldpadda": {
+  "en": "Galápagos giant tortoise",
+  "no": "Galápagoskjempeskilpadde",
+  "da": "Galápagos-kæmpeskildpadde",
+  "de": "Galápagos-Riesenschildkröte",
+  "fi": "Galápagosinjättiläiskilpikonna",
+  "is": "Galápagos-risaskjaldbaka"
+ },
+ "sydneyoperan": {
+  "en": "Sydney Opera House",
+  "no": "Operahuset i Sydney",
+  "da": "Operahuset i Sydney",
+  "de": "Opernhaus Sydney",
+  "fi": "Sydneyn oopperatalo",
+  "is": "Óperuhúsið í Sydney"
+ },
+ "twelve-apostles": {
+  "en": "The Twelve Apostles",
+  "no": "De tolv apostlene",
+  "da": "De Tolv Apostle",
+  "de": "Die Zwölf Apostel",
+  "fi": "Kaksitoista apostolia",
+  "is": "Postularnir tólf"
+ },
+ "pizza-napoletana": {
+  "en": "Neapolitan pizza (Naples)",
+  "no": "Napolitansk pizza (Napoli)",
+  "da": "Napolitansk pizza (Napoli)",
+  "de": "Neapolitanische Pizza (Neapel)",
+  "fi": "Napolilainen pizza (Napoli)",
+  "is": "Napólípítsa (Napólí)"
+ },
+ "paella": {
+  "en": "Paella (Valencia)",
+  "no": "Paella (Valencia)",
+  "da": "Paella (Valencia)",
+  "de": "Paella (Valencia)",
+  "fi": "Paella (Valencia)",
+  "is": "Paella (Valencia)"
+ },
+ "sushi": {
+  "en": "Sushi (Tokyo)",
+  "no": "Sushi (Tokyo)",
+  "da": "Sushi (Tokyo)",
+  "de": "Sushi (Tokio)",
+  "fi": "Sushi (Tokio)",
+  "is": "Sushi (Tókýó)"
+ },
+ "champagne": {
+  "en": "Champagne (Épernay)",
+  "no": "Champagne (Épernay)",
+  "da": "Champagne (Épernay)",
+  "de": "Champagner (Épernay)",
+  "fi": "Samppanja (Épernay)",
+  "is": "Kampavín (Épernay)"
+ },
+ "haggis": {
+  "en": "Haggis (Edinburgh)",
+  "no": "Haggis (Edinburgh)",
+  "da": "Haggis (Edinburgh)",
+  "de": "Haggis (Edinburgh)",
+  "fi": "Haggis (Edinburgh)",
+  "is": "Haggis (Edinborg)"
+ },
+ "pastel-de-nata": {
+  "en": "Pastel de nata (Belém)",
+  "no": "Pastel de nata (Belém)",
+  "da": "Pastel de nata (Belém)",
+  "de": "Pastel de Nata (Belém)",
+  "fi": "Pastel de nata (Belém)",
+  "is": "Pastel de nata (Belém)"
+ },
+ "guinness": {
+  "en": "Guinness (Dublin)",
+  "no": "Guinness (Dublin)",
+  "da": "Guinness (Dublin)",
+  "de": "Guinness (Dublin)",
+  "fi": "Guinness (Dublin)",
+  "is": "Guinness (Dyflinni)"
+ },
+ "kimchi": {
+  "en": "Kimchi (Seoul)",
+  "no": "Kimchi (Seoul)",
+  "da": "Kimchi (Seoul)",
+  "de": "Kimchi (Seoul)",
+  "fi": "Kimchi (Soul)",
+  "is": "Kimchi (Seúl)"
+ },
+ "pho": {
+  "en": "Phở (Hanoi)",
+  "no": "Phở (Hanoi)",
+  "da": "Phở (Hanoi)",
+  "de": "Phở (Hanoi)",
+  "fi": "Phở (Hanoi)",
+  "is": "Phở (Hanoi)"
+ },
+ "portvin": {
+  "en": "Port wine (Porto)",
+  "no": "Portvin (Porto)",
+  "da": "Portvin (Porto)",
+  "de": "Portwein (Porto)",
+  "fi": "Portviini (Porto)",
+  "is": "Púrtvín (Portó)"
+ },
+ "surstromming": {
+  "en": "Surströmming (Ulvön)",
+  "no": "Surströmming (Ulvön)",
+  "da": "Surströmming (Ulvön)",
+  "de": "Surströmming (Ulvön)",
+  "fi": "Hapansilakka (Ulvön)",
+  "is": "Surströmming (Ulvön)"
+ },
+ "ceviche": {
+  "en": "Ceviche (Lima)",
+  "no": "Ceviche (Lima)",
+  "da": "Ceviche (Lima)",
+  "de": "Ceviche (Lima)",
+  "fi": "Ceviche (Lima)",
+  "is": "Ceviche (Líma)"
+ },
+ "jattepanda": {
+  "en": "Giant panda (Chengdu)",
+  "no": "Kjempepanda (Chengdu)",
+  "da": "Kæmpepanda (Chengdu)",
+  "de": "Großer Panda (Chengdu)",
+  "fi": "Isopanda (Chengdu)",
+  "is": "Risapanda (Chengdu)"
+ },
+ "snoapor": {
+  "en": "Snow monkeys in Jigokudani",
+  "no": "Snøaper i Jigokudani",
+  "da": "Sneaber i Jigokudani",
+  "de": "Schneeaffen in Jigokudani",
+  "fi": "Lumiapinat Jigokudanissa",
+  "is": "Snjóapar í Jigokudani"
+ },
+ "ringsvanslemur": {
+  "en": "Ring-tailed lemur (Madagascar)",
+  "no": "Ringhalelemur (Madagaskar)",
+  "da": "Kattalemur (Madagaskar)",
+  "de": "Katta (Madagaskar)",
+  "fi": "Kissamaki (Madagaskar)",
+  "is": "Hringhalalemúr (Madagaskar)"
+ },
+ "isbjorn-churchill": {
+  "en": "Polar bear (Churchill)",
+  "no": "Isbjørn (Churchill)",
+  "da": "Isbjørn (Churchill)",
+  "de": "Eisbär (Churchill)",
+  "fi": "Jääkarhu (Churchill)",
+  "is": "Ísbjörn (Churchill)"
+ },
+ "berggorilla": {
+  "en": "Mountain gorilla (Bwindi)",
+  "no": "Fjellgorilla (Bwindi)",
+  "da": "Bjerggorilla (Bwindi)",
+  "de": "Berggorilla (Bwindi)",
+  "fi": "Vuorigorilla (Bwindi)",
+  "is": "Fjallagórilla (Bwindi)"
+ },
+ "orangutang": {
+  "en": "Orangutan (Borneo)",
+  "no": "Orangutang (Borneo)",
+  "da": "Orangutang (Borneo)",
+  "de": "Orang-Utan (Borneo)",
+  "fi": "Oranki (Borneo)",
+  "is": "Órangútan (Borneó)"
+ },
+ "tasmansk-pungdjavul": {
+  "en": "Tasmanian devil",
+  "no": "Tasmansk pungdjevel",
+  "da": "Tasmansk pungdjævel",
+  "de": "Beutelteufel",
+  "fi": "Tasmanianpussipiru",
+  "is": "Tasmaníudjöfull"
+ },
+ "kungspingvin": {
+  "en": "King penguins (South Georgia)",
+  "no": "Kongepingviner (Sør-Georgia)",
+  "da": "Kongepingviner (Sydgeorgien)",
+  "de": "Königspinguine (Südgeorgien)",
+  "fi": "Kuningaspingviinit (Etelä-Georgia)",
+  "is": "Kóngamörgæsir (Suður-Georgía)"
+ },
+ "berberapor-gibraltar": {
+  "en": "Barbary macaques (Gibraltar)",
+  "no": "Berberaper (Gibraltar)",
+  "da": "Berberaber (Gibraltar)",
+  "de": "Berberaffen (Gibraltar)",
+  "fi": "Magotit (Gibraltar)",
+  "is": "Berbaapar (Gíbraltar)"
+ },
+ "kiwi": {
+  "en": "Kiwi (New Zealand)",
+  "no": "Kiwi (New Zealand)",
+  "da": "Kiwi (New Zealand)",
+  "de": "Kiwi (Neuseeland)",
+  "fi": "Kiivi (Uusi-Seelanti)",
+  "is": "Kívífugl (Nýja-Sjáland)"
+ },
+ "koala": {
+  "en": "Koala (Brisbane)",
+  "no": "Koala (Brisbane)",
+  "da": "Koala (Brisbane)",
+  "de": "Koala (Brisbane)",
+  "fi": "Koala (Brisbane)",
+  "is": "Kóalabjörn (Brisbane)"
+ },
+ "panathinaiko": {
+  "en": "Panathenaic Stadium",
+  "no": "Panathinaiko stadion",
+  "da": "Panathinaiko Stadion",
+  "de": "Panathinaiko-Stadion",
+  "fi": "Panathinaikon stadion",
+  "is": "Panaþenaíkó-leikvangurinn"
+ },
+ "holmenkollen": {
+  "en": "Holmenkollbakken",
+  "no": "Holmenkollbakken",
+  "da": "Holmenkollbakken",
+  "de": "Holmenkollbakken",
+  "fi": "Holmenkollbakken",
+  "is": "Holmenkollbakken"
+ },
+ "alpe-dhuez": {
+  "en": "Alpe d'Huez (Tour de France)",
+  "no": "Alpe d'Huez (Tour de France)",
+  "da": "Alpe d'Huez (Tour de France)",
+  "de": "Alpe d'Huez (Tour de France)",
+  "fi": "Alpe d'Huez (Tour de France)",
+  "is": "Alpe d'Huez (Tour de France)"
+ },
+ "st-andrews": {
+  "en": "The Old Course at St Andrews",
+  "no": "Old Course i St Andrews",
+  "da": "Old Course i St Andrews",
+  "de": "Old Course in St Andrews",
+  "fi": "Old Course St Andrewsissa",
+  "is": "Old Course í St Andrews"
+ },
+ "apollo-11": {
+  "en": "The launch of Apollo 11",
+  "no": "Apollo 11 skytes opp",
+  "da": "Apollo 11 opsendes",
+  "de": "Der Start von Apollo 11",
+  "fi": "Apollo 11:n laukaisu",
+  "is": "Apollo 11 skotið á loft"
+ },
+ "pompeji": {
+  "en": "The eruption of Vesuvius and Pompeii",
+  "no": "Vesuvs utbrudd og Pompeii",
+  "da": "Vesuvs udbrud og Pompeji",
+  "de": "Der Ausbruch des Vesuvs und Pompeji",
+  "fi": "Vesuviuksen purkaus ja Pompeji",
+  "is": "Gosið í Vesúvíusi og Pompei"
+ },
+ "d-dagen": {
+  "en": "D-Day (Omaha Beach)",
+  "no": "D-dagen (Omaha Beach)",
+  "da": "D-dag (Omaha Beach)",
+  "de": "D-Day (Omaha Beach)",
+  "fi": "D-päivä (Omaha Beach)",
+  "is": "D-dagurinn (Omaha Beach)"
+ },
+ "brodernas-wright": {
+  "en": "The Wright brothers' first flight",
+  "no": "Brødrene Wrights første flyvning",
+  "da": "Brødrene Wrights første flyvning",
+  "de": "Der erste Flug der Brüder Wright",
+  "fi": "Wrightin veljesten ensimmäinen lento",
+  "is": "Fyrsta flug Wright-bræðra"
+ },
+ "stormningen-av-bastiljen": {
+  "en": "The storming of the Bastille",
+  "no": "Stormingen av Bastillen",
+  "da": "Stormen på Bastillen",
+  "de": "Der Sturm auf die Bastille",
+  "fi": "Bastiljin valtaus",
+  "is": "Árásin á Bastilluna"
+ },
+ "mount-st-helens": {
+  "en": "The 1980 eruption of Mount St. Helens",
+  "no": "Utbruddet i Mount St. Helens 1980",
+  "da": "Udbruddet fra Mount St. Helens 1980",
+  "de": "Der Ausbruch des Mount St. Helens 1980",
+  "fi": "Mount St. Helensin purkaus 1980",
+  "is": "Gosið í Mount St. Helens 1980"
+ },
+ "stjarnenatt": {
+  "en": "The Starry Night (New York)",
+  "no": "Stjernenatt (New York)",
+  "da": "Stjernenat (New York)",
+  "de": "Die Sternennacht (New York)",
+  "fi": "Tähtikirkas yö (New York)",
+  "is": "Stjörnubjört nótt (New York)"
+ },
+ "nattvakten": {
+  "en": "The Night Watch (Amsterdam)",
+  "no": "Nattevakten (Amsterdam)",
+  "da": "Nattevagten (Amsterdam)",
+  "de": "Die Nachtwache (Amsterdam)",
+  "fi": "Yövartio (Amsterdam)",
+  "is": "Næturvaktin (Amsterdam)"
+ },
+ "venus-fodelse": {
+  "en": "The Birth of Venus (Florence)",
+  "no": "Venus' fødsel (Firenze)",
+  "da": "Venus' fødsel (Firenze)",
+  "de": "Die Geburt der Venus (Florenz)",
+  "fi": "Venuksen syntymä (Firenze)",
+  "is": "Fæðing Venusar (Flórens)"
+ },
+ "david": {
+  "en": "Michelangelo's David",
+  "no": "Michelangelos David",
+  "da": "Michelangelos David",
+  "de": "Michelangelos David",
+  "fi": "Michelangelon Daavid",
+  "is": "Davíð eftir Michelangelo"
+ },
+ "nattvarden": {
+  "en": "The Last Supper (Milan)",
+  "no": "Nattverden (Milano)",
+  "da": "Den sidste nadver (Milano)",
+  "de": "Das Abendmahl (Mailand)",
+  "fi": "Pyhä ehtoollinen (Milano)",
+  "is": "Síðasta kvöldmáltíðin (Mílanó)"
+ },
+ "sixtinska-kapellet": {
+  "en": "Sistine Chapel ceiling",
+  "no": "Taket i Det sixtinske kapell",
+  "da": "Loftet i Det Sixtinske Kapel",
+  "de": "Decke der Sixtinischen Kapelle",
+  "fi": "Sikstuksen kappelin katto",
+  "is": "Loft Sixtínsku kapellunnar"
+ },
+ "nefertiti": {
+  "en": "Bust of Nefertiti (Berlin)",
+  "no": "Nefertiti-bysten (Berlin)",
+  "da": "Nefertiti-busten (Berlin)",
+  "de": "Büste der Nofretete (Berlin)",
+  "fi": "Nefertitin rintakuva (Berliini)",
+  "is": "Brjóstmynd Nefertítí (Berlín)"
+ },
+ "kyssen": {
+  "en": "The Kiss by Klimt (Vienna)",
+  "no": "Kysset av Klimt (Wien)",
+  "da": "Kysset af Klimt (Wien)",
+  "de": "Der Kuss von Klimt (Wien)",
+  "fi": "Klimtin Suudelma (Wien)",
+  "is": "Kossinn eftir Klimt (Vín)"
+ },
+ "hobbiton": {
+  "en": "Hobbiton (Matamata)",
+  "no": "Hobbiton (Matamata)",
+  "da": "Hobbiton (Matamata)",
+  "de": "Hobbingen (Matamata)",
+  "fi": "Hobittila (Matamata)",
+  "is": "Hobbitaþorp (Matamata)"
+ },
+ "pohutu": {
+  "en": "Pohutu Geyser (Rotorua)",
+  "no": "Pohutu-geysiren (Rotorua)",
+  "da": "Pohutu-gejseren (Rotorua)",
+  "de": "Pohutu-Geysir (Rotorua)",
+  "fi": "Pohutun geysir (Rotorua)",
+  "is": "Pohutu-hverinn (Rotorua)"
+ },
+ "kanguru": {
+  "en": "Kangaroo (Kangaroo Island)",
+  "no": "Kenguru (Kangaroo Island)",
+  "da": "Kænguru (Kangaroo Island)",
+  "de": "Känguru (Kangaroo Island)",
+  "fi": "Kenguru (Kangaroo Island)",
+  "is": "Kengúra (Kangaroo Island)"
+ },
+ "kanelbulle": {
+  "en": "Cinnamon bun (Stockholm)",
+  "no": "Kanelbolle (Stockholm)",
+  "da": "Kanelsnegl (Stockholm)",
+  "de": "Zimtschnecke (Stockholm)",
+  "fi": "Korvapuusti (Tukholma)",
+  "is": "Kanilsnúður (Stokkhólmur)"
+ },
+ "croissant": {
+  "en": "Croissant (Paris)",
+  "no": "Croissant (Paris)",
+  "da": "Croissant (Paris)",
+  "de": "Croissant (Paris)",
+  "fi": "Croissant (Pariisi)",
+  "is": "Smjördeigshorn (París)"
+ },
+ "baklava": {
+  "en": "Baklava (Istanbul)",
+  "no": "Baklava (Istanbul)",
+  "da": "Baklava (Istanbul)",
+  "de": "Baklava (Istanbul)",
+  "fi": "Baklava (Istanbul)",
+  "is": "Baklava (Istanbúl)"
+ },
+ "sachertarta": {
+  "en": "Sachertorte (Vienna)",
+  "no": "Sachertorte (Wien)",
+  "da": "Sachertorte (Wien)",
+  "de": "Sachertorte (Wien)",
+  "fi": "Sacher-kakku (Wien)",
+  "is": "Sachertorte (Vín)"
+ },
+ "prinsesstarta": {
+  "en": "Princess cake (Stockholm)",
+  "no": "Prinsessekake (Stockholm)",
+  "da": "Prinsessekage (Stockholm)",
+  "de": "Prinzessinnentorte (Stockholm)",
+  "fi": "Prinsessakakku (Tukholma)",
+  "is": "Prinsessuterta (Stokkhólmur)"
+ },
+ "panettone": {
+  "en": "Panettone (Milan)",
+  "no": "Panettone (Milano)",
+  "da": "Panettone (Milano)",
+  "de": "Panettone (Mailand)",
+  "fi": "Panettone (Milano)",
+  "is": "Panettone (Mílanó)"
+ },
+ "cannoli": {
+  "en": "Cannoli (Palermo)",
+  "no": "Cannoli (Palermo)",
+  "da": "Cannoli (Palermo)",
+  "de": "Cannoli (Palermo)",
+  "fi": "Cannoli (Palermo)",
+  "is": "Cannoli (Palermó)"
+ },
+ "churros": {
+  "en": "Churros (Madrid)",
+  "no": "Churros (Madrid)",
+  "da": "Churros (Madrid)",
+  "de": "Churros (Madrid)",
+  "fi": "Churrot (Madrid)",
+  "is": "Churros (Madríd)"
+ },
+ "pavlova": {
+  "en": "Pavlova (Wellington)",
+  "no": "Pavlova (Wellington)",
+  "da": "Pavlova (Wellington)",
+  "de": "Pavlova (Wellington)",
+  "fi": "Pavlova (Wellington)",
+  "is": "Pavlova (Wellington)"
+ },
+ "bagel": {
+  "en": "Bagel (Kraków)",
+  "no": "Bagel (Kraków)",
+  "da": "Bagel (Kraków)",
+  "de": "Bagel (Krakau)",
+  "fi": "Bagel (Krakova)",
+  "is": "Beygla (Kraká)"
+ },
+ "brezel": {
+  "en": "Pretzel (Munich)",
+  "no": "Kringle (München)",
+  "da": "Kringle (München)",
+  "de": "Brezel (München)",
+  "fi": "Rinkeli (München)",
+  "is": "Kringla (München)"
+ },
+ "stroopwafel": {
+  "en": "Stroopwafel (Gouda)",
+  "no": "Stroopwafel (Gouda)",
+  "da": "Stroopwafel (Gouda)",
+  "de": "Stroopwafel (Gouda)",
+  "fi": "Stroopwafel (Gouda)",
+  "is": "Stroopwafel (Gouda)"
+ },
+ "wienerbrod": {
+  "en": "Danish pastry (Copenhagen)",
+  "no": "Wienerbrød (København)",
+  "da": "Wienerbrød (København)",
+  "de": "Plundergebäck (Kopenhagen)",
+  "fi": "Viineri (Kööpenhamina)",
+  "is": "Vínarbrauð (Kaupmannahöfn)"
+ },
+ "lamington": {
+  "en": "Lamington (Brisbane)",
+  "no": "Lamington (Brisbane)",
+  "da": "Lamington (Brisbane)",
+  "de": "Lamington (Brisbane)",
+  "fi": "Lamington (Brisbane)",
+  "is": "Lamington (Brisbane)"
+ },
+ "gamla-stan": {
+  "en": "Gamla stan (Stockholm)",
+  "no": "Gamla stan (Stockholm)",
+  "da": "Gamla stan (Stockholm)",
+  "de": "Gamla stan (Stockholm)",
+  "fi": "Gamla stan (Tukholma)",
+  "is": "Gamla stan (Stokkhólmur)"
+ },
+ "shibuya": {
+  "en": "Shibuya Crossing (Tokyo)",
+  "no": "Shibuya-krysset (Tokyo)",
+  "da": "Shibuya-krydset (Tokyo)",
+  "de": "Shibuya-Kreuzung (Tokio)",
+  "fi": "Shibuyan risteys (Tokio)",
+  "is": "Shibuya-gatnamótin (Tókýó)"
+ },
+ "canal-grande": {
+  "en": "Grand Canal (Venice)",
+  "no": "Canal Grande (Venezia)",
+  "da": "Canal Grande (Venedig)",
+  "de": "Canal Grande (Venedig)",
+  "fi": "Canal Grande (Venetsia)",
+  "is": "Canal Grande (Feneyjar)"
+ },
+ "manhattan": {
+  "en": "Manhattan (New York)",
+  "no": "Manhattan (New York)",
+  "da": "Manhattan (New York)",
+  "de": "Manhattan (New York)",
+  "fi": "Manhattan (New York)",
+  "is": "Manhattan (New York)"
+ },
+ "jemaa-el-fna": {
+  "en": "Jemaa el-Fnaa (Marrakesh)",
+  "no": "Jemaa el-Fnaa (Marrakech)",
+  "da": "Jemaa el-Fnaa (Marrakech)",
+  "de": "Djemaa el Fna (Marrakesch)",
+  "fi": "Jemaa el-Fnaa (Marrakech)",
+  "is": "Jemaa el-Fnaa (Marrakess)"
+ },
+ "copacabana": {
+  "en": "Copacabana (Rio de Janeiro)",
+  "no": "Copacabana (Rio de Janeiro)",
+  "da": "Copacabana (Rio de Janeiro)",
+  "de": "Copacabana (Rio de Janeiro)",
+  "fi": "Copacabana (Rio de Janeiro)",
+  "is": "Copacabana (Ríó de Janeiró)"
+ },
+ "caminito": {
+  "en": "Caminito (Buenos Aires)",
+  "no": "Caminito (Buenos Aires)",
+  "da": "Caminito (Buenos Aires)",
+  "de": "Caminito (Buenos Aires)",
+  "fi": "Caminito (Buenos Aires)",
+  "is": "Caminito (Búenos Aíres)"
+ },
+ "gion": {
+  "en": "Gion (Kyoto)",
+  "no": "Gion (Kyoto)",
+  "da": "Gion (Kyoto)",
+  "de": "Gion (Kyōto)",
+  "fi": "Gion (Kioto)",
+  "is": "Gion (Kýótó)"
+ },
+ "sola-i-karlstad": {
+  "en": "The sun of Karlstad",
+  "no": "Sola i Karlstad",
+  "da": "Solen i Karlstad",
+  "de": "Die Sonne von Karlstad",
+  "fi": "Karlstadin aurinko",
+  "is": "Sólin í Karlstad"
+ },
+ "marbacka": {
+  "en": "Mårbacka (Selma Lagerlöf)",
+  "no": "Mårbacka (Selma Lagerlöf)",
+  "da": "Mårbacka (Selma Lagerlöf)",
+  "de": "Mårbacka (Selma Lagerlöf)",
+  "fi": "Mårbacka (Selma Lagerlöf)",
+  "is": "Mårbacka (Selma Lagerlöf)"
+ },
+ "geijersgarden": {
+  "en": "Geijer House in Ransäter",
+  "no": "Geijersgården i Ransäter",
+  "da": "Geijersgården i Ransäter",
+  "de": "Geijer-Hof in Ransäter",
+  "fi": "Geijerin talo Ransäterissä",
+  "is": "Geijer-garðurinn í Ransäter"
+ },
+ "rackstadmuseet": {
+  "en": "Rackstad Museum (Arvika)",
+  "no": "Rackstadmuseet (Arvika)",
+  "da": "Rackstadmuseet (Arvika)",
+  "de": "Rackstad-Museum (Arvika)",
+  "fi": "Rackstadin museo (Arvika)",
+  "is": "Rackstad-safnið (Arvika)"
+ }
+}

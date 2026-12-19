@@ -1,0 +1,346 @@
+{
+ "hela-varlden": {
+  "en": "The whole world",
+  "no": "Hele verden",
+  "fi": "Koko maailma",
+  "de": "Die ganze Welt",
+  "da": "Hele verden",
+  "is": "Allur heimurinn"
+ },
+ "europa": {
+  "en": "Europe",
+  "no": "Europa",
+  "fi": "Eurooppa",
+  "de": "Europa",
+  "da": "Europa",
+  "is": "Evrópa"
+ },
+ "asien": {
+  "en": "Asia",
+  "no": "Asia",
+  "fi": "Aasia",
+  "de": "Asien",
+  "da": "Asien",
+  "is": "Asía"
+ },
+ "afrika": {
+  "en": "Africa",
+  "no": "Afrika",
+  "fi": "Afrika",
+  "de": "Afrika",
+  "da": "Afrika",
+  "is": "Afríka"
+ },
+ "amerika": {
+  "en": "The Americas",
+  "no": "Amerika",
+  "fi": "Amerika",
+  "de": "Amerika",
+  "da": "Amerika",
+  "is": "Ameríka"
+ },
+ "oceanien": {
+  "en": "Oceania",
+  "no": "Oseania",
+  "fi": "Oseania",
+  "de": "Oceanien",
+  "da": "Oceanien",
+  "is": "Eyjaálfa"
+ },
+ "sverige": {
+  "en": "Sweden",
+  "no": "Sverige",
+  "fi": "Ruotsi",
+  "de": "Schweden",
+  "da": "Sverige",
+  "is": "Svíþjóð"
+ },
+ "norden": {
+  "en": "The Nordics",
+  "no": "Norden",
+  "fi": "Pohjoismaat",
+  "de": "Norden",
+  "da": "Norden",
+  "is": "Norðurlöndin"
+ },
+ "varmland": {
+  "en": "Värmland",
+  "no": "Värmland",
+  "fi": "Värmland",
+  "de": "Värmland",
+  "da": "Värmland",
+  "is": "Värmland"
+ },
+ "kanda-platser": {
+  "en": "Famous places",
+  "no": "Kjente steder",
+  "fi": "Kuuluisat paikat",
+  "de": "Berühmte Orte",
+  "da": "Kendte steder",
+  "is": "Frægir staðir"
+ },
+ "byggnader": {
+  "en": "Buildings",
+  "no": "Bygninger",
+  "fi": "Rakennukset",
+  "de": "Gebäude",
+  "da": "Bygninger",
+  "is": "Byggingar"
+ },
+ "unesco": {
+  "en": "UNESCO World Heritage",
+  "no": "UNESCOs verdensarv",
+  "fi": "UNESCOn maailmanperintö",
+  "de": "UNESCO-Welterbe",
+  "da": "UNESCO-verdensarv",
+  "is": "Heimsminjaskrá UNESCO"
+ },
+ "stader": {
+  "en": "Cities",
+  "no": "Byer",
+  "fi": "Kaupungit",
+  "de": "Städte",
+  "da": "Byer",
+  "is": "Borgir"
+ },
+ "natur": {
+  "en": "Nature and landscapes",
+  "no": "Natur og landskap",
+  "fi": "Luonto ja maisemat",
+  "de": "Natur und Landschaften",
+  "da": "Natur og landskab",
+  "is": "Náttúra og landslag"
+ },
+ "kultur-konst": {
+  "en": "Culture & art",
+  "no": "Kultur og kunst",
+  "fi": "Kulttuuri ja taide",
+  "de": "Kultur & Kunst",
+  "da": "Kultur og kunst",
+  "is": "Menning og list"
+ },
+ "mat-dryck": {
+  "en": "Food & drink",
+  "no": "Mat og drikke",
+  "fi": "Ruoka ja juoma",
+  "de": "Essen & Trinken",
+  "da": "Mad og drikke",
+  "is": "Matur og drykkur"
+ },
+ "bakverk": {
+  "en": "Pastries",
+  "no": "Bakverk",
+  "fi": "Leivonnaiset",
+  "de": "Gebäck",
+  "da": "Bagværk",
+  "is": "Bakkelsi"
+ },
+ "djur": {
+  "en": "Animals",
+  "no": "Dyr",
+  "fi": "Eläimet",
+  "de": "Tiere",
+  "da": "Dyr",
+  "is": "Dýr"
+ },
+ "sport": {
+  "en": "Sports",
+  "no": "Sport",
+  "fi": "Urheilu",
+  "de": "Sport",
+  "da": "Sport",
+  "is": "Íþróttir"
+ },
+ "historia": {
+  "en": "Historical events",
+  "no": "Historiske hendelser",
+  "fi": "Historialliset tapahtumat",
+  "de": "Historische Ereignisse",
+  "da": "Historiske begivenheder",
+  "is": "Sögulegir atburðir"
+ },
+ "fyrar": {
+  "en": "Lighthouses",
+  "no": "Fyrtårn",
+  "fi": "Majakat",
+  "de": "Leuchttürme",
+  "da": "Fyrtårne",
+  "is": "Vitar"
+ },
+ "slott-borgar": {
+  "en": "Castles",
+  "no": "Slott og borger",
+  "fi": "Linnat",
+  "de": "Schlösser und Burgen",
+  "da": "Slotte og borge",
+  "is": "Kastalar"
+ },
+ "palats": {
+  "en": "Palaces",
+  "no": "Palasser",
+  "fi": "Palatsit",
+  "de": "Paläste",
+  "da": "Paladser",
+  "is": "Hallir"
+ },
+ "fastningar": {
+  "en": "Fortresses",
+  "no": "Festninger",
+  "fi": "Linnoitukset",
+  "de": "Festungen",
+  "da": "Fæstninger",
+  "is": "Virki"
+ },
+ "vulkaner": {
+  "en": "Volcanoes",
+  "no": "Vulkaner",
+  "fi": "Tulivuoret",
+  "de": "Vulkane",
+  "da": "Vulkaner",
+  "is": "Eldfjöll"
+ },
+ "berg": {
+  "en": "Mountains and peaks",
+  "no": "Fjell og topper",
+  "fi": "Vuoret ja huiput",
+  "de": "Berge und Gipfel",
+  "da": "Bjerge og tinder",
+  "is": "Fjöll og tindar"
+ },
+ "vattenfall": {
+  "en": "Waterfalls",
+  "no": "Fossefall",
+  "fi": "Vesiputoukset",
+  "de": "Wasserfälle",
+  "da": "Vandfald",
+  "is": "Fossar"
+ },
+ "glaciarer": {
+  "en": "Glaciers",
+  "no": "Isbreer",
+  "fi": "Jäätiköt",
+  "de": "Gletscher",
+  "da": "Gletsjere",
+  "is": "Jöklar"
+ },
+ "grottor": {
+  "en": "Caves",
+  "no": "Grotter",
+  "fi": "Luolat",
+  "de": "Höhlen",
+  "da": "Grotter",
+  "is": "Hellar"
+ },
+ "oar": {
+  "en": "Islands",
+  "no": "Øyer",
+  "fi": "Saaret",
+  "de": "Inseln",
+  "da": "Øer",
+  "is": "Eyjar"
+ },
+ "sjoar": {
+  "en": "Lakes",
+  "no": "Innsjøer",
+  "fi": "Järvet",
+  "de": "Seen",
+  "da": "Søer",
+  "is": "Stöðuvötn"
+ },
+ "nationalparker": {
+  "en": "National parks",
+  "no": "Nasjonalparker",
+  "fi": "Kansallispuistot",
+  "de": "Nationalparks",
+  "da": "Nationalparker",
+  "is": "Þjóðgarðar"
+ },
+ "fornlamningar": {
+  "en": "Ancient monuments",
+  "no": "Fornminner",
+  "fi": "Muinaisjäännökset",
+  "de": "Bodendenkmäler",
+  "da": "Fortidsminder",
+  "is": "Fornminjar"
+ },
+ "kyrkor": {
+  "en": "Churches and cathedrals",
+  "no": "Kirker og katedraler",
+  "fi": "Kirkot ja katedraalit",
+  "de": "Kirchen und Kathedralen",
+  "da": "Kirker og katedraler",
+  "is": "Kirkjur og dómkirkjur"
+ },
+ "tempel-moskeer": {
+  "en": "Temples and mosques",
+  "no": "Templer og moskeer",
+  "fi": "Temppelit ja moskeijat",
+  "de": "Tempel und Moscheen",
+  "da": "Templer og moskeer",
+  "is": "Hof og moskur"
+ },
+ "kloster": {
+  "en": "Monasteries",
+  "no": "Klostre",
+  "fi": "Luostarit",
+  "de": "Klöster",
+  "da": "Klostre",
+  "is": "Klaustur"
+ },
+ "skyskrapor": {
+  "en": "Skyscrapers",
+  "no": "Skyskrapere",
+  "fi": "Pilvenpiirtäjät",
+  "de": "Wolkenkratzer",
+  "da": "Skyskrabere",
+  "is": "Skýjakljúfar"
+ },
+ "museer": {
+  "en": "Museums",
+  "no": "Museer",
+  "fi": "Museot",
+  "de": "Museen",
+  "da": "Museer",
+  "is": "Söfn"
+ },
+ "statyer-monument": {
+  "en": "Statues and monuments",
+  "no": "Statuer og monumenter",
+  "fi": "Patsaat ja muistomerkit",
+  "de": "Statuen und Denkmäler",
+  "da": "Statuer og monumenter",
+  "is": "Styttur og minnisvarðar"
+ },
+ "huvudstader": {
+  "en": "Capitals",
+  "no": "Hovedsteder",
+  "fi": "Pääkaupungit",
+  "de": "Hauptstädte",
+  "da": "Hovedstæder",
+  "is": "Höfuðborgir"
+ },
+ "svenska-orter": {
+  "en": "Swedish towns",
+  "no": "Svenske steder",
+  "fi": "Ruotsin paikkakunnat",
+  "de": "Schwedische Orte",
+  "da": "Svenske byer",
+  "is": "Sænskir bæir"
+ },
+ "arenor": {
+  "en": "Arenas and stadiums",
+  "no": "Arenaer og stadioner",
+  "fi": "Areenat ja stadionit",
+  "de": "Arenen und Stadien",
+  "da": "Arenaer og stadioner",
+  "is": "Leikvangar"
+ },
+ "teatrar": {
+  "en": "Theatres and opera houses",
+  "no": "Teatre og operahus",
+  "fi": "Teatterit ja oopperatalot",
+  "de": "Theater und Opernhäuser",
+  "da": "Teatre og operahuse",
+  "is": "Leikhús og óperuhús"
+ }
+}
