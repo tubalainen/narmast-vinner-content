@@ -1,0 +1,11 @@
+{
+  "name": "narmast-vinner-content",
+  "private": true,
+  "description": "Topics and questions for the Närmast Vinner party game",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test"
+  }
+}

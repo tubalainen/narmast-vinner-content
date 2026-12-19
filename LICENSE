@@ -1,0 +1,15 @@
+Närmast Vinner – content
+
+Photos (images/)
+  Each photo keeps its own licence: CC0, public domain, CC BY or CC BY-SA.
+  The author, licence and source page (Wikimedia Commons) of every photo are listed
+  with its place in content.json. Attribute the author when showing a photo.
+
+Everything else (content.json, schema/, scripts/, test/ and the docs)
+  Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+  https://creativecommons.org/licenses/by-sa/4.0/legalcode
+  Attribution: "Närmast Vinner content" by the narmast-vinner-content contributors,
+  https://github.com/tubalainen/narmast-vinner-content
+
+Place titles and coordinates are drawn from Wikipedia and Wikidata
+(CC BY-SA 4.0 and CC0).

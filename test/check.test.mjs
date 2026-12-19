@@ -1,0 +1,119 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { test } from 'node:test';
+import { ALLOWED_LICENSE, checkContent, inBounds } from '../scripts/check.mjs';
+
+const always = () => true;
+
+/** A small valid content file: one theme topic with 12 places in Sweden. */
+function sample() {
+  const places = Array.from({ length: 12 }, (_, i) => ({
+    id: `plats-${i + 1}`,
+    title: `Plats ${i + 1}`,
+    lat: 59 + i * 0.1,
+    lon: 15,
+    topics: ['test'],
+    country: 'SE',
+    image: `images/plats-${i + 1}.jpg`,
+    author: 'Anna Fotograf',
+    license: 'CC BY-SA 4.0',
+    sourceUrl: `https://commons.wikimedia.org/wiki/File:Plats_${i + 1}.jpg`,
+  }));
+  return {
+    schemaVersion: 1,
+    contentVersion: '2026.12.19',
+    topics: [
+      { id: 'hela-varlden', name: 'Hela världen', kind: 'all', bounds: [[-60, -180], [78, 180]] },
+      { id: 'test', name: 'Test', kind: 'theme', bounds: [[58, 14], [61, 16]] },
+    ],
+    places,
+  };
+}
+
+test('a valid content file has no problems', () => {
+  assert.deepEqual(checkContent(sample(), always), []);
+});
+
+test('the content in this repo is valid', () => {
+  const content = JSON.parse(readFileSync(new URL('../content.json', import.meta.url), 'utf8'));
+  assert.deepEqual(checkContent(content, always), []);
+});
+
+test('the JSON schema parses and pins the schema version', () => {
+  const schema = JSON.parse(
+    readFileSync(new URL('../schema/content.schema.json', import.meta.url), 'utf8'),
+  );
+  assert.equal(schema.properties.schemaVersion.const, 1);
+});
+
+test('duplicate place ids are reported', () => {
+  const content = sample();
+  content.places[1].id = content.places[0].id;
+  assert.match(checkContent(content, always).join('\n'), /duplicate id/);
+});
+
+test('coordinates out of range are reported', () => {
+  const content = sample();
+  content.places[0].lat = 95;
+  content.places[1].lon = -200;
+  const problems = checkContent(content, always).join('\n');
+  assert.match(problems, /lat must be within/);
+  assert.match(problems, /lon must be within/);
+});
+
+test('a topic with fewer than 12 places is reported', () => {
+  const content = sample();
+  content.places.pop();
+  assert.match(checkContent(content, always).join('\n'), /has 11 places, needs at least 12/);
+});
+
+test('a topic without bounds, or a place outside them, is reported', () => {
+  const content = sample();
+  content.places[0].lat = 65;
+  assert.match(checkContent(content, always).join('\n'), /outside the topic's bounds/);
+  delete content.topics[1].bounds;
+  assert.match(checkContent(content, always).join('\n'), /bounds must be/);
+});
+
+test('unknown topics and unknown fields are reported', () => {
+  const content = sample();
+  content.places[0].topics.push('finns-inte');
+  content.places[1].answer = 'x';
+  const problems = checkContent(content, always).join('\n');
+  assert.match(problems, /unknown topic finns-inte/);
+  assert.match(problems, /unknown field answer/);
+});
+
+test('a missing image file or attribution is reported', () => {
+  const content = sample();
+  content.places[0].author = '';
+  const problems = checkContent(content, (path) => path !== 'images/plats-2.jpg').join('\n');
+  assert.match(problems, /image file images\/plats-2.jpg is missing/);
+  assert.match(problems, /author/);
+});
+
+test('only free licences are allowed', () => {
+  for (const ok of ['CC0', 'CC0 1.0', 'Public domain', 'PD-US', 'CC BY 4.0', 'CC BY-SA 3.0 de']) {
+    assert.ok(ALLOWED_LICENSE.test(ok), ok);
+  }
+  for (const bad of ['CC BY-NC 4.0', 'CC BY-ND 4.0', 'All rights reserved', 'GFDL', '']) {
+    assert.ok(!ALLOWED_LICENSE.test(bad), bad);
+  }
+  const content = sample();
+  content.places[0].license = 'CC BY-NC 4.0';
+  assert.match(checkContent(content, always).join('\n'), /not allowed/);
+});
+
+test('a wrong schema or content version is reported', () => {
+  const content = sample();
+  content.schemaVersion = 2;
+  content.contentVersion = 'v1';
+  const problems = checkContent(content, always).join('\n');
+  assert.match(problems, /schemaVersion/);
+  assert.match(problems, /contentVersion/);
+});
+
+test('bounds may cross the date line', () => {
+  assert.ok(inBounds([[-48, 110], [2, 255]], -17, -150));
+  assert.ok(!inBounds([[-48, 110], [2, 255]], -17, 50));
+});
