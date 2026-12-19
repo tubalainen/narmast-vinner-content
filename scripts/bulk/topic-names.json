@@ -215,14 +215,6 @@
   "da": "Vandfald",
   "is": "Fossar"
  },
- "glaciarer": {
-  "en": "Glaciers",
-  "no": "Isbreer",
-  "fi": "Jäätiköt",
-  "de": "Gletscher",
-  "da": "Gletsjere",
-  "is": "Jöklar"
- },
  "grottor": {
   "en": "Caves",
   "no": "Grotter",
@@ -342,5 +334,21 @@
   "de": "Theater und Opernhäuser",
   "da": "Teatre og operahuse",
   "is": "Leikhús og óperuhús"
+ },
+ "narke": {
+  "en": "Närke",
+  "no": "Närke",
+  "fi": "Närke",
+  "de": "Närke",
+  "da": "Närke",
+  "is": "Närke"
+ },
+ "stockholm": {
+  "en": "Stockholm",
+  "no": "Stockholm",
+  "fi": "Tukholma",
+  "de": "Stockholm",
+  "da": "Stockholm",
+  "is": "Stokkhólmur"
  }
 }

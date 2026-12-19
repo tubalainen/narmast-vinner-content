@@ -1,0 +1,152 @@
+{
+  "specs": [
+    {
+      "id": "bakverk",
+      "classes": [
+        "Q477248",
+        "Q13276",
+        "Q13266",
+        "Q13270",
+        "Q192783",
+        "Q13360264",
+        "Q7802",
+        "Q182940",
+        "Q666242",
+        "Q44541",
+        "Q21596812",
+        "Q23004",
+        "Q130186",
+        "Q856330",
+        "Q1142483",
+        "Q7655635",
+        "Q13377687",
+        "Q375",
+        "Q5503624",
+        "Q15240969"
+      ],
+      "via": [
+        "P1071",
+        "P2341",
+        "P131",
+        "P276"
+      ],
+      "minSitelinks": 3,
+      "take": 130,
+      "topics": [
+        "bakverk",
+        "mat-dryck"
+      ]
+    },
+    {
+      "id": "mat",
+      "classes": [
+        "Q746549",
+        "Q10943",
+        "Q131419",
+        "Q41415",
+        "Q154",
+        "Q178780",
+        "Q2095",
+        "Q40050"
+      ],
+      "via": [
+        "P1071",
+        "P2341",
+        "P131",
+        "P276"
+      ],
+      "minSitelinks": 8,
+      "take": 80,
+      "topics": [
+        "mat-dryck"
+      ]
+    },
+    {
+      "id": "djur",
+      "classes": [
+        "Q7432"
+      ],
+      "path": "wdt:P183 ?endemic. ?item wdt:P105",
+      "via": [
+        "P183"
+      ],
+      "countryFallback": false,
+      "minSitelinks": 20,
+      "take": 60,
+      "topics": [
+        "djur"
+      ],
+      "animalsOnly": true
+    },
+    {
+      "id": "raser",
+      "classes": [
+        "Q39367",
+        "Q1160573",
+        "Q43577"
+      ],
+      "path": "wdt:P31",
+      "via": [
+        "P1071",
+        "P2341",
+        "P131",
+        "P276"
+      ],
+      "minSitelinks": 10,
+      "take": 90,
+      "topics": [
+        "djur"
+      ]
+    }
+  ],
+  "exclude": [
+    "amarula",
+    "angostura bitter",
+    "aperol",
+    "awamori",
+    "baileys",
+    "bakad potatis",
+    "bento",
+    "berguv",
+    "brednäbbad simsnäppa",
+    "bulle",
+    "consommé",
+    "dashi",
+    "edamame",
+    "fritule",
+    "gratäng",
+    "gräddtårta",
+    "hajfenssoppa",
+    "hermelin",
+    "jägermeister",
+    "kanapé",
+    "kattuggla",
+    "köttpaj",
+    "laksa",
+    "majsbröd",
+    "mindre sångsvan",
+    "mire poix",
+    "mousse",
+    "ostkaka",
+    "pastej",
+    "paté",
+    "poke",
+    "potatischips",
+    "praktand",
+    "pulque",
+    "ramen",
+    "riga balsam",
+    "samosa",
+    "saschlik",
+    "smältost",
+    "småkaka",
+    "stuvning",
+    "sufflé",
+    "sångsvan",
+    "tamales",
+    "tunnbrödsrulle",
+    "vadai",
+    "vaniljsås",
+    "vänskapsbrödet herman"
+  ]
+}

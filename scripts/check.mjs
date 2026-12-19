@@ -2,7 +2,8 @@
 // files, and the tests call these directly.
 
 export const SCHEMA_VERSION = 1;
-export const MIN_PLACES_PER_TOPIC = 12;
+/** Enough places that a game (first to 5 round wins, up to 6 players) rarely repeats a photo. */
+export const MIN_PLACES_PER_TOPIC = 100;
 /** The game's languages: optional `names` on topics and places hold a name per language. */
 export const LANGS = ['en', 'sv', 'no', 'fi', 'de', 'da', 'is'];
 

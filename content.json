@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026.12.19.3",
+  "contentVersion": "2026.12.19.4",
   "topics": [
     {
       "id": "hela-varlden",
@@ -651,30 +651,6 @@
       ]
     },
     {
-      "id": "glaciarer",
-      "name": "Glaciärer",
-      "names": {
-        "en": "Glaciers",
-        "sv": "Glaciärer",
-        "no": "Isbreer",
-        "fi": "Jäätiköt",
-        "de": "Gletscher",
-        "da": "Gletsjere",
-        "is": "Jöklar"
-      },
-      "kind": "theme",
-      "bounds": [
-        [
-          -60,
-          -180
-        ],
-        [
-          78,
-          180
-        ]
-      ]
-    },
-    {
       "id": "grottor",
       "name": "Grottor",
       "names": {
@@ -1033,6 +1009,36 @@
           180
         ]
       ]
+    },
+    {
+      "id": "narke",
+      "name": "Närke",
+      "kind": "theme",
+      "bounds": [
+        [
+          58.66,
+          14.22
+        ],
+        [
+          59.5,
+          15.81
+        ]
+      ]
+    },
+    {
+      "id": "stockholm",
+      "name": "Stockholm",
+      "kind": "theme",
+      "bounds": [
+        [
+          59.2,
+          17.76
+        ],
+        [
+          59.44,
+          18.23
+        ]
+      ]
     }
   ],
   "places": [
@@ -1286,7 +1292,8 @@
       "topics": [
         "europa",
         "kanda-platser",
-        "historia"
+        "historia",
+        "stockholm"
       ],
       "image": "images/vasaskeppet.jpg",
       "author": "JavierKohen",
@@ -1339,7 +1346,8 @@
         "sverige",
         "norden",
         "kanda-platser",
-        "byggnader"
+        "byggnader",
+        "stockholm"
       ],
       "country": "SE",
       "image": "images/stockholms-stadshus.jpg",
@@ -5098,7 +5106,8 @@
         "sverige",
         "norden",
         "mat-dryck",
-        "bakverk"
+        "bakverk",
+        "stockholm"
       ],
       "country": "SE",
       "image": "images/kanelbulle.jpg",
@@ -5204,7 +5213,8 @@
         "sverige",
         "norden",
         "mat-dryck",
-        "bakverk"
+        "bakverk",
+        "stockholm"
       ],
       "country": "SE",
       "image": "images/prinsesstarta.jpg",
@@ -5539,7 +5549,8 @@
         "europa",
         "sverige",
         "norden",
-        "stader"
+        "stader",
+        "stockholm"
       ],
       "country": "SE",
       "image": "images/gamla-stan.jpg",
@@ -22264,7 +22275,8 @@
         "europa",
         "sverige",
         "norden",
-        "kanda-platser"
+        "kanda-platser",
+        "stockholm"
       ],
       "country": "SE",
       "image": "images/kungliga-vetenskapsakademien.jpg",
@@ -38703,7 +38715,8 @@
         "sverige",
         "norden",
         "sjoar",
-        "natur"
+        "natur",
+        "narke"
       ],
       "country": "SE",
       "image": "images/hjalmaren.jpg",
@@ -39443,7 +39456,8 @@
         "europa",
         "sverige",
         "norden",
-        "svenska-orter"
+        "svenska-orter",
+        "narke"
       ],
       "country": "SE",
       "image": "images/kumla.jpg",
@@ -42150,7 +42164,8 @@
         "sverige",
         "norden",
         "arenor",
-        "sport"
+        "sport",
+        "stockholm"
       ],
       "country": "SE",
       "image": "images/stockholms-stadion.jpg",
@@ -42876,7 +42891,6 @@
       "topics": [
         "europa",
         "norden",
-        "glaciarer",
         "natur"
       ],
       "country": "NO",
@@ -44484,7 +44498,8 @@
         "sverige",
         "norden",
         "museer",
-        "kultur-konst"
+        "kultur-konst",
+        "stockholm"
       ],
       "country": "SE",
       "image": "images/nationalmuseum.jpg",
@@ -48605,7 +48620,6 @@
       "lon": 78.983333,
       "topics": [
         "asien",
-        "glaciarer",
         "natur"
       ],
       "country": "IN",
@@ -51430,7 +51444,8 @@
         "europa",
         "sverige",
         "norden",
-        "svenska-orter"
+        "svenska-orter",
+        "narke"
       ],
       "country": "SE",
       "image": "images/askersund.jpg",
@@ -52062,7 +52077,6 @@
       "lon": 8.38605,
       "topics": [
         "europa",
-        "glaciarer",
         "natur"
       ],
       "country": "CH",
@@ -54875,7 +54889,8 @@
         "europa",
         "sverige",
         "norden",
-        "svenska-orter"
+        "svenska-orter",
+        "narke"
       ],
       "country": "SE",
       "image": "images/hallsberg.jpg",
@@ -56990,7 +57005,6 @@
       "lon": 9.931667,
       "topics": [
         "europa",
-        "glaciarer",
         "natur"
       ],
       "country": "CH",
@@ -57491,7 +57505,8 @@
         "sverige",
         "norden",
         "kyrkor",
-        "byggnader"
+        "byggnader",
+        "stockholm"
       ],
       "country": "SE",
       "image": "images/riddarholmskyrkan.jpg",
@@ -59961,7 +59976,6 @@
       "lon": 12.723333,
       "topics": [
         "europa",
-        "glaciarer",
         "natur"
       ],
       "country": "AT",
@@ -62635,7 +62649,8 @@
         "europa",
         "sverige",
         "norden",
-        "svenska-orter"
+        "svenska-orter",
+        "narke"
       ],
       "country": "SE",
       "image": "images/laxa.jpg",
@@ -63145,7 +63160,6 @@
       "lon": -117.313889,
       "topics": [
         "amerika",
-        "glaciarer",
         "natur"
       ],
       "country": "CA",
@@ -66883,8 +66897,7 @@
         "europa",
         "norden",
         "vulkaner",
-        "natur",
-        "glaciarer"
+        "natur"
       ],
       "country": "IS",
       "image": "images/torfajokull.jpg",
@@ -68235,7 +68248,6 @@
       "topics": [
         "europa",
         "norden",
-        "glaciarer",
         "natur"
       ],
       "country": "NO",
@@ -68847,7 +68859,8 @@
         "sverige",
         "norden",
         "slott-borgar",
-        "byggnader"
+        "byggnader",
+        "narke"
       ],
       "country": "SE",
       "image": "images/orebro-slott.jpg",
@@ -71391,7 +71404,6 @@
       "topics": [
         "europa",
         "norden",
-        "glaciarer",
         "natur"
       ],
       "country": "NO",
@@ -71415,7 +71427,6 @@
       "lon": 8.219147,
       "topics": [
         "europa",
-        "glaciarer",
         "natur"
       ],
       "country": "CH",
@@ -73743,7 +73754,6 @@
       "topics": [
         "europa",
         "norden",
-        "glaciarer",
         "natur"
       ],
       "country": "NO",
@@ -73864,7 +73874,8 @@
         "sverige",
         "norden",
         "tempel-moskeer",
-        "byggnader"
+        "byggnader",
+        "stockholm"
       ],
       "country": "SE",
       "image": "images/stockholms-moske.jpg",
@@ -74680,7 +74691,6 @@
       "topics": [
         "europa",
         "norden",
-        "glaciarer",
         "natur"
       ],
       "country": "NO",
@@ -76046,7 +76056,6 @@
       "topics": [
         "europa",
         "norden",
-        "glaciarer",
         "natur"
       ],
       "country": "IS",
@@ -76069,7 +76078,6 @@
       "lon": -140.533,
       "topics": [
         "amerika",
-        "glaciarer",
         "natur"
       ],
       "country": "US",
@@ -76092,7 +76100,6 @@
       "lon": 8.210278,
       "topics": [
         "europa",
-        "glaciarer",
         "natur"
       ],
       "country": "CH",
@@ -76115,7 +76122,6 @@
       "lon": -72.297709,
       "topics": [
         "amerika",
-        "glaciarer",
         "natur"
       ],
       "country": "CO",
@@ -76136,7 +76142,6 @@
       "lon": -139.370833,
       "topics": [
         "amerika",
-        "glaciarer",
         "natur"
       ],
       "country": "US",
@@ -76158,7 +76163,6 @@
       "lon": 88.266667,
       "topics": [
         "asien",
-        "glaciarer",
         "natur"
       ],
       "country": "IN",
@@ -76179,7 +76183,6 @@
       "lon": 87.92,
       "topics": [
         "asien",
-        "glaciarer",
         "natur"
       ],
       "country": "MN",
@@ -76200,7 +76203,6 @@
       "lon": -75.388333,
       "topics": [
         "amerika",
-        "glaciarer",
         "natur"
       ],
       "country": "CO",
@@ -79107,7 +79109,8 @@
         "sverige",
         "norden",
         "palats",
-        "byggnader"
+        "byggnader",
+        "stockholm"
       ],
       "country": "SE",
       "image": "images/hallwylska-museet.jpg",
@@ -80669,7 +80672,6 @@
       "lon": 42.9586,
       "topics": [
         "asien",
-        "glaciarer",
         "natur"
       ],
       "country": "GE",
@@ -80692,7 +80694,6 @@
       "lon": 8.998611,
       "topics": [
         "europa",
-        "glaciarer",
         "natur"
       ],
       "country": "CH",
@@ -81171,7 +81172,8 @@
         "sverige",
         "norden",
         "skyskrapor",
-        "byggnader"
+        "byggnader",
+        "stockholm"
       ],
       "country": "SE",
       "image": "images/kista-science-tower.jpg",
@@ -82226,7 +82228,6 @@
       "lon": 7.457222,
       "topics": [
         "europa",
-        "glaciarer",
         "natur"
       ],
       "country": "CH",
@@ -82249,7 +82250,6 @@
       "lon": 7.516625,
       "topics": [
         "europa",
-        "glaciarer",
         "natur"
       ],
       "country": "CH",
@@ -82273,7 +82273,6 @@
       "topics": [
         "europa",
         "norden",
-        "glaciarer",
         "natur"
       ],
       "country": "IS",
@@ -83832,7 +83831,6 @@
       "lon": 7.388333,
       "topics": [
         "europa",
-        "glaciarer",
         "natur"
       ],
       "country": "CH",
@@ -83858,7 +83856,6 @@
         "europa",
         "sverige",
         "norden",
-        "glaciarer",
         "natur"
       ],
       "country": "SE",
@@ -84596,7 +84593,8 @@
         "sverige",
         "norden",
         "skyskrapor",
-        "byggnader"
+        "byggnader",
+        "stockholm"
       ],
       "country": "SE",
       "image": "images/victoria-tower.jpg",
@@ -85685,7 +85683,6 @@
       "lon": -116.434478,
       "topics": [
         "amerika",
-        "glaciarer",
         "natur"
       ],
       "country": "CA",
@@ -85708,7 +85705,6 @@
       "lon": 10.077222,
       "topics": [
         "europa",
-        "glaciarer",
         "natur"
       ],
       "country": "CH",
@@ -85730,7 +85726,6 @@
       "lon": -36.85,
       "topics": [
         "amerika",
-        "glaciarer",
         "natur"
       ],
       "country": "GB",
@@ -85754,7 +85749,6 @@
       "topics": [
         "europa",
         "norden",
-        "glaciarer",
         "natur"
       ],
       "country": "IS",
@@ -85779,7 +85773,6 @@
         "europa",
         "sverige",
         "norden",
-        "glaciarer",
         "natur"
       ],
       "country": "SE",
@@ -86955,7 +86948,8 @@
         "sverige",
         "norden",
         "palats",
-        "byggnader"
+        "byggnader",
+        "stockholm"
       ],
       "country": "SE",
       "image": "images/karlbergs-slott.jpg",
@@ -87865,7 +87859,6 @@
       "topics": [
         "europa",
         "norden",
-        "glaciarer",
         "natur"
       ],
       "country": "IS",
@@ -87887,7 +87880,6 @@
       "lon": -116.547,
       "topics": [
         "amerika",
-        "glaciarer",
         "natur"
       ],
       "country": "CA",
@@ -87910,7 +87902,6 @@
       "lon": -36.366667,
       "topics": [
         "amerika",
-        "glaciarer",
         "natur"
       ],
       "country": "GB",
@@ -87932,7 +87923,6 @@
       "lon": -137.176,
       "topics": [
         "amerika",
-        "glaciarer",
         "natur"
       ],
       "country": "US",
@@ -87955,7 +87945,6 @@
       "lon": -66.0,
       "topics": [
         "amerika",
-        "glaciarer",
         "natur"
       ],
       "country": "CA",
@@ -89709,7 +89698,8 @@
         "sverige",
         "norden",
         "palats",
-        "byggnader"
+        "byggnader",
+        "stockholm"
       ],
       "country": "SE",
       "image": "images/ulvsunda-slott.jpg",
@@ -90275,7 +90265,6 @@
       "topics": [
         "europa",
         "norden",
-        "glaciarer",
         "natur"
       ],
       "country": "IS",
@@ -90299,7 +90288,6 @@
       "topics": [
         "europa",
         "norden",
-        "glaciarer",
         "natur"
       ],
       "country": "IS",
@@ -90321,7 +90309,6 @@
       "lon": -138.60672,
       "topics": [
         "amerika",
-        "glaciarer",
         "natur"
       ],
       "country": "CA",
@@ -90344,7 +90331,6 @@
       "lon": -35.95,
       "topics": [
         "amerika",
-        "glaciarer",
         "natur"
       ],
       "country": "GB",
@@ -90365,7 +90351,6 @@
       "lon": -116.511111,
       "topics": [
         "amerika",
-        "glaciarer",
         "natur"
       ],
       "country": "CA",
@@ -90388,7 +90373,6 @@
       "lon": -36.683333,
       "topics": [
         "amerika",
-        "glaciarer",
         "natur"
       ],
       "country": "GB",
@@ -90409,7 +90393,6 @@
       "lon": 78.260842,
       "topics": [
         "asien",
-        "glaciarer",
         "natur"
       ],
       "country": "KG",
@@ -90431,7 +90414,6 @@
       "lon": -116.45,
       "topics": [
         "amerika",
-        "glaciarer",
         "natur"
       ],
       "country": "CA",
@@ -92344,7 +92326,6 @@
       "topics": [
         "europa",
         "norden",
-        "glaciarer",
         "natur"
       ],
       "country": "IS",
@@ -92368,7 +92349,6 @@
       "topics": [
         "europa",
         "norden",
-        "glaciarer",
         "natur"
       ],
       "country": "IS",
@@ -92391,7 +92371,6 @@
       "topics": [
         "europa",
         "norden",
-        "glaciarer",
         "natur"
       ],
       "country": "IS",
@@ -92413,7 +92392,6 @@
       "lon": 12.38,
       "topics": [
         "europa",
-        "glaciarer",
         "natur"
       ],
       "country": "AT",
@@ -92434,7 +92412,6 @@
       "lon": 43.018056,
       "topics": [
         "asien",
-        "glaciarer",
         "natur"
       ],
       "country": "GE",
@@ -92456,7 +92433,6 @@
       "lon": -119.1,
       "topics": [
         "amerika",
-        "glaciarer",
         "natur"
       ],
       "country": "CA",
@@ -94867,7 +94843,8 @@
         "sverige",
         "norden",
         "kloster",
-        "byggnader"
+        "byggnader",
+        "narke"
       ],
       "country": "SE",
       "image": "images/riseberga-kloster.jpg",
@@ -95397,7 +95374,8 @@
         "europa",
         "sverige",
         "norden",
-        "varmland"
+        "varmland",
+        "narke"
       ],
       "country": "SE",
       "image": "images/skagern.jpg",
@@ -104308,7 +104286,8 @@
       "topics": [
         "europa",
         "sverige",
-        "norden"
+        "norden",
+        "stockholm"
       ],
       "country": "SE",
       "image": "images/eksharadsgarden.jpg",
@@ -104518,6 +104497,3736 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Von_Echstedtska_g%C3%A5rden01.jpg"
+    },
+    {
+      "id": "globen",
+      "title": "Globen",
+      "lat": 59.293611,
+      "lon": 18.083333,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/globen.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Globen_fr%C3%A5n_Hammarbybacken,_2016.jpg"
+    },
+    {
+      "id": "kungliga-biblioteket",
+      "title": "Kungliga biblioteket",
+      "lat": 59.338056,
+      "lon": 18.072153,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/kungliga-biblioteket.jpg",
+      "author": "kallerna",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kungliga_biblioteket_Stockholm_facade.jpg"
+    },
+    {
+      "id": "skogskyrkogarden",
+      "title": "Skogskyrkogården",
+      "lat": 59.275556,
+      "lon": 18.099444,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm",
+        "unesco"
+      ],
+      "country": "SE",
+      "image": "images/skogskyrkogarden.jpg",
+      "author": "Holger Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skogskyrk_Grav_2006.jpg"
+    },
+    {
+      "id": "djurgarden",
+      "title": "Djurgården",
+      "lat": 59.325,
+      "lon": 18.116667,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/djurgarden.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%B6dra_Djurg%C3%A5rden_panorama_2010a.jpg"
+    },
+    {
+      "id": "kungliga-tekniska-hogskolan",
+      "title": "Kungliga Tekniska högskolan",
+      "lat": 59.347222,
+      "lon": 18.072778,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/kungliga-tekniska-hogskolan.jpg",
+      "author": "Jonas Bergsten",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_institute_of_technology_Sweden_20050616.jpg"
+    },
+    {
+      "id": "skolskjutningen-i-orebro-2025",
+      "title": "Skolskjutningen i Örebro 2025",
+      "lat": 59.269653,
+      "lon": 15.166325,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/skolskjutningen-i-orebro-2025.jpg",
+      "author": "Listz3",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Risbergska_Police_Car_2_2025.jpg"
+    },
+    {
+      "id": "sodermalm",
+      "title": "Södermalm",
+      "lat": 59.3136,
+      "lon": 18.0711,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/sodermalm.jpg",
+      "author": "Batintherain",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%B6dermalm.JPG"
+    },
+    {
+      "id": "handelshogskolan-i-stockholm",
+      "title": "Handelshögskolan i Stockholm",
+      "lat": 59.341667,
+      "lon": 18.056944,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/handelshogskolan-i-stockholm.jpg",
+      "author": "I99pema",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stockholm_School_of_Economics_-_Handelsh%C3%B6gskolan.jpg"
+    },
+    {
+      "id": "historiska-museet",
+      "title": "Historiska museet",
+      "lat": 59.334722,
+      "lon": 18.090278,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/historiska-museet.jpg",
+      "author": "Mr Bullitt",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statens_historiska_museum_2010.JPG"
+    },
+    {
+      "id": "skeppsholmen",
+      "title": "Skeppsholmen",
+      "lat": 59.325833,
+      "lon": 18.084167,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/skeppsholmen.jpg",
+      "author": "Jan Ainali",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skeppsholmen_2.JPG"
+    },
+    {
+      "id": "fjugesta",
+      "title": "Fjugesta",
+      "lat": 59.176063,
+      "lon": 14.871247,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/fjugesta.jpg",
+      "author": "Kozley",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fjugesta.jpg"
+    },
+    {
+      "id": "behrn-arena",
+      "title": "Behrn Arena",
+      "lat": 59.266111,
+      "lon": 15.223056,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/behrn-arena.jpg",
+      "author": "Jarke",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Behrn_Arena_2008.JPG"
+    },
+    {
+      "id": "tivedens-nationalpark",
+      "title": "Tivedens nationalpark",
+      "lat": 58.716146,
+      "lon": 14.612543,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/tivedens-nationalpark.jpg",
+      "author": "Wiglaf at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trollkyrka_trail_1.jpg"
+    },
+    {
+      "id": "kungsholmen-o",
+      "title": "Kungsholmen (ö)",
+      "lat": 59.33294,
+      "lon": 18.023483,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/kungsholmen-o.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kungsholmen_panorama_Skinnarviksberget_2011.jpg"
+    },
+    {
+      "id": "rinkeby",
+      "title": "Rinkeby",
+      "lat": 59.388056,
+      "lon": 17.928611,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/rinkeby.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rinkeby_mot_nordost_1988.jpg"
+    },
+    {
+      "id": "grona-lund",
+      "title": "Gröna Lund",
+      "lat": 59.323056,
+      "lon": 18.096111,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/grona-lund.jpg",
+      "author": "Guillaume Baviere",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-04-26_%E2%80%94_Gr%C3%B6na_Lund.jpg"
+    },
+    {
+      "id": "radhusets-tunnelbanestation",
+      "title": "Rådhusets tunnelbanestation",
+      "lat": 59.33015,
+      "lon": 18.04424,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/radhusets-tunnelbanestation.jpg",
+      "author": "Julian Herzog (Website)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%A5dhuset_underground_metro_station_Stockholm_2016_01b.jpg"
+    },
+    {
+      "id": "garphyttans-nationalpark",
+      "title": "Garphyttans nationalpark",
+      "lat": 59.280229,
+      "lon": 14.89284,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/garphyttans-nationalpark.jpg",
+      "author": "Silverkey (Mickaël Delcey)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garphyttan_NP_meadow3.jpg"
+    },
+    {
+      "id": "armemuseum",
+      "title": "Armémuseum",
+      "lat": 59.334717,
+      "lon": 18.080183,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/armemuseum.jpg",
+      "author": "I99pema",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arm%C3%A9museum_2014_01.JPG"
+    },
+    {
+      "id": "rosendals-slott",
+      "title": "Rosendals slott",
+      "lat": 59.328889,
+      "lon": 18.118333,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/rosendals-slott.jpg",
+      "author": "Arild Vågen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosendals_palace_May_2012.jpg"
+    },
+    {
+      "id": "kastellholmen",
+      "title": "Kastellholmen",
+      "lat": 59.322222,
+      "lon": 18.089444,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/kastellholmen.jpg",
+      "author": "Arild",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kastellholmen_February_2012.jpg"
+    },
+    {
+      "id": "kaknastornet",
+      "title": "Kaknästornet",
+      "lat": 59.335,
+      "lon": 18.126389,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/kaknastornet.jpg",
+      "author": "Tage Olsin",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaknastower_Stockholm_view_from_Djurgarden.jpg"
+    },
+    {
+      "id": "vasastaden",
+      "title": "Vasastaden",
+      "lat": 59.342778,
+      "lon": 18.049444,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/vasastaden.jpg",
+      "author": "Arild Vågen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vasastan_February_2013_01.jpg"
+    },
+    {
+      "id": "ostermalm",
+      "title": "Östermalm",
+      "lat": 59.3375,
+      "lon": 18.088889,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/ostermalm.jpg",
+      "author": "Arild Vågen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%96stermalm_September_2014.jpg"
+    },
+    {
+      "id": "katarinahissen",
+      "title": "Katarinahissen",
+      "lat": 59.32,
+      "lon": 18.072778,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/katarinahissen.jpg",
+      "author": "Jordgubbe",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Katarinahissen_from_Katarinav%C3%A4gen_2005-08-09.JPG"
+    },
+    {
+      "id": "kungsholmens-stadsdelsomrade",
+      "title": "Kungsholmens stadsdelsområde",
+      "lat": 59.332672,
+      "lon": 18.008144,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/kungsholmens-stadsdelsomrade.jpg",
+      "author": "Jonas Bergsten",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kungsholmen_stockholm_sweden_20050609.jpg"
+    },
+    {
+      "id": "riddarfjarden",
+      "title": "Riddarfjärden",
+      "lat": 59.323889,
+      "lon": 18.048611,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/riddarfjarden.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Riddarfj%C3%A4rden_mot_v%C3%A4st_2006.jpg"
+    },
+    {
+      "id": "sparvagnstrafik-i-stockholm",
+      "title": "Spårvagnstrafik i Stockholm",
+      "lat": 59.35,
+      "lon": 18.067,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/sparvagnstrafik-i-stockholm.jpg",
+      "author": "AleWi",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tv%C3%A4rbanangamlanya.jpg"
+    },
+    {
+      "id": "prins-eugens-waldemarsudde",
+      "title": "Prins Eugens Waldemarsudde",
+      "lat": 59.32,
+      "lon": 18.113056,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/prins-eugens-waldemarsudde.jpg",
+      "author": "Udo Schröter",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waldemarsudde_April_2006.JPG"
+    },
+    {
+      "id": "latorpsbruk",
+      "title": "Latorpsbruk",
+      "lat": 59.276643,
+      "lon": 14.991793,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/latorpsbruk.jpg",
+      "author": "Unknown photographer",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Latorps_herrg%C3%A5rd.jpg"
+    },
+    {
+      "id": "thielska-galleriet",
+      "title": "Thielska galleriet",
+      "lat": 59.322222,
+      "lon": 18.148611,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/thielska-galleriet.jpg",
+      "author": "Arild Vågen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thielska_galleriet_April_2015.jpg"
+    },
+    {
+      "id": "skarpnacks-stadsdelsomrade",
+      "title": "Skarpnäcks stadsdelsområde",
+      "lat": 59.29,
+      "lon": 18.11475,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/skarpnacks-stadsdelsomrade.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skarpn%C3%A4ck_1980a.jpg"
+    },
+    {
+      "id": "konstfack",
+      "title": "Konstfack",
+      "lat": 59.298611,
+      "lon": 17.995833,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/konstfack.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ericsson_V%C3%A4stberga_2010b.jpg"
+    },
+    {
+      "id": "saltsjon",
+      "title": "Saltsjön",
+      "lat": 59.318611,
+      "lon": 18.1075,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/saltsjon.jpg",
+      "author": "Jan Ainali",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saltsj%C3%B6n_flygfoto.JPG"
+    },
+    {
+      "id": "stora-mellosa",
+      "title": "Stora Mellösa",
+      "lat": 59.211967,
+      "lon": 15.501189,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/stora-mellosa.jpg",
+      "author": "Sven Rosborn",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stora_Mellosa_church_Sweden.jpg"
+    },
+    {
+      "id": "hovsta",
+      "title": "Hovsta",
+      "lat": 59.345653,
+      "lon": 15.225529,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/hovsta.jpg",
+      "author": "Peterappelros",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hovsta_f%C3%B6rsamlingsg%C3%A5rd.JPG"
+    },
+    {
+      "id": "olshammar",
+      "title": "Olshammar",
+      "lat": 58.758935,
+      "lon": 14.802869,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/olshammar.jpg",
+      "author": "Bengt Oberger",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olshammar_huvudbyggnaden_02.jpg"
+    },
+    {
+      "id": "grimsta-ip",
+      "title": "Grimsta IP",
+      "lat": 59.362222,
+      "lon": 17.851667,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/grimsta-ip.jpg",
+      "author": "Sabelöga",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grimsta_IP,_BP%27s_klubbhus.jpg"
+    },
+    {
+      "id": "beckholmen",
+      "title": "Beckholmen",
+      "lat": 59.320833,
+      "lon": 18.1,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/beckholmen.jpg",
+      "author": "Jan Ainali",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beckholmen.JPG"
+    },
+    {
+      "id": "bergianska-tradgarden",
+      "title": "Bergianska trädgården",
+      "lat": 59.369722,
+      "lon": 18.046111,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/bergianska-tradgarden.jpg",
+      "author": "Holger Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bergianska_3.jpg"
+    },
+    {
+      "id": "hasselby-vallingby-stadsdelsomrade",
+      "title": "Hässelby-Vällingby stadsdelsområde",
+      "lat": 59.3625,
+      "lon": 17.872222,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/hasselby-vallingby-stadsdelsomrade.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%C3%A4sselby_Maltesholmsbadet_2010.jpg"
+    },
+    {
+      "id": "reimersholme",
+      "title": "Reimersholme",
+      "lat": 59.318333,
+      "lon": 18.020833,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/reimersholme.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reimersholme_v%C3%A4st_2012.jpg"
+    },
+    {
+      "id": "kilsmo",
+      "title": "Kilsmo",
+      "lat": 59.06839,
+      "lon": 15.540819,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/kilsmo.jpg",
+      "author": "Lars.Nahr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KILSMO_SYD_mot_Nord.jpg"
+    },
+    {
+      "id": "odensbacken",
+      "title": "Odensbacken",
+      "lat": 59.1596,
+      "lon": 15.528925,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/odensbacken.jpg",
+      "author": "Sjunnesson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gravf%C3%A4lt_i_Odensbacken.jpg"
+    },
+    {
+      "id": "glanshammar",
+      "title": "Glanshammar",
+      "lat": 59.31705,
+      "lon": 15.402176,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/glanshammar.jpg",
+      "author": "User Tor Svensson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glanshammars_kyrka.jpg"
+    },
+    {
+      "id": "vintrosa",
+      "title": "Vintrosa",
+      "lat": 59.24285,
+      "lon": 14.921536,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/vintrosa.jpg",
+      "author": "Håkan Svensson Xauxa",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vintrosa_kyrka_view.jpg"
+    },
+    {
+      "id": "skollersta",
+      "title": "Sköllersta",
+      "lat": 59.137877,
+      "lon": 15.341757,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/skollersta.jpg",
+      "author": "TS Eriksson",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sk%C3%B6llersta_kyrka.jpg"
+    },
+    {
+      "id": "hjortkvarn",
+      "title": "Hjortkvarn",
+      "lat": 58.895871,
+      "lon": 15.436298,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/hjortkvarn.jpg",
+      "author": "Kent Olsson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hjortkvarns_kyrka_2016..jpg"
+    },
+    {
+      "id": "vretstorp",
+      "title": "Vretstorp",
+      "lat": 59.023538,
+      "lon": 14.866164,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/vretstorp.jpg",
+      "author": "Madfly2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vretstorp_aerial_photo_(cropped).jpg"
+    },
+    {
+      "id": "mullhyttan",
+      "title": "Mullhyttan",
+      "lat": 59.153239,
+      "lon": 14.690384,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/mullhyttan.jpg",
+      "author": "Nickelilltroll",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kyrkan_007.jpg"
+    },
+    {
+      "id": "vasterbron",
+      "title": "Västerbron",
+      "lat": 59.324444,
+      "lon": 18.027222,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/vasterbron.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vasterbron_2008a.jpg"
+    },
+    {
+      "id": "enskede-arsta-vantors-stadsdelsomrade",
+      "title": "Enskede-Årsta-Vantörs stadsdelsområde",
+      "lat": 59.2819,
+      "lon": 18.0875,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/enskede-arsta-vantors-stadsdelsomrade.jpg",
+      "author": "Anders Pettersson",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nightfall_over_South_End_of_Stockholm.jpg"
+    },
+    {
+      "id": "hagersten-liljeholmens-stadsdelsomrade",
+      "title": "Hägersten-Liljeholmens stadsdelsområde",
+      "lat": 59.301944,
+      "lon": 17.987778,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/hagersten-liljeholmens-stadsdelsomrade.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liljeholmen_2009.jpg"
+    },
+    {
+      "id": "hampetorp",
+      "title": "Hampetorp",
+      "lat": 59.139282,
+      "lon": 15.669697,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/hampetorp.jpg",
+      "author": "Bengt Oberger",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MS_Sedna_02.JPG"
+    },
+    {
+      "id": "ekeby-almby",
+      "title": "Ekeby-Almby",
+      "lat": 59.260297,
+      "lon": 15.336735,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/ekeby-almby.jpg",
+      "author": "Peterappelros",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ekeby_ekhage.jpg"
+    },
+    {
+      "id": "nykopingsan",
+      "title": "Nyköpingsån",
+      "lat": 58.75,
+      "lon": 17.0167,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden"
+      ],
+      "country": "SE",
+      "image": "images/nykopingsan.jpg",
+      "author": "TS Eriksson",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nyk%C3%B6pings%C3%A5n_T%C3%A4ckhammar.jpg"
+    },
+    {
+      "id": "ostansjo",
+      "title": "Östansjö",
+      "lat": 59.043254,
+      "lon": 14.978398,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/ostansjo.jpg",
+      "author": "Janee",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%96stansj%C3%B6Cent.JPG"
+    },
+    {
+      "id": "blackeberg",
+      "title": "Blackeberg",
+      "lat": 59.348056,
+      "lon": 17.881944,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/blackeberg.jpg",
+      "author": "Bysmon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blackebergs_torg_med_punkthuset,_april_2019a.jpg"
+    },
+    {
+      "id": "adolf-fredriks-kyrka",
+      "title": "Adolf Fredriks kyrka",
+      "lat": 59.337778,
+      "lon": 18.060278,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/adolf-fredriks-kyrka.jpg",
+      "author": "I99pema",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adolf_Fredriks_kyrka_2011.JPG"
+    },
+    {
+      "id": "alvsjo-stadsdelsomrade",
+      "title": "Älvsjö stadsdelsområde",
+      "lat": 59.275,
+      "lon": 18.004167,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/alvsjo-stadsdelsomrade.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C3%A5ngsj%C3%B6h%C3%B6jden_2009.jpg"
+    },
+    {
+      "id": "lilla-essingen",
+      "title": "Lilla Essingen",
+      "lat": 59.325,
+      "lon": 18.004167,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/lilla-essingen.jpg",
+      "author": "Arild Vågen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lilla_Essingen_September_2014_06.jpg"
+    },
+    {
+      "id": "sofia-kyrka",
+      "title": "Sofia kyrka",
+      "lat": 59.312222,
+      "lon": 18.088333,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/sofia-kyrka.jpg",
+      "author": "Lee Vilenski",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sofia_Church.jpg"
+    },
+    {
+      "id": "tranebergs-ip",
+      "title": "Tranebergs IP",
+      "lat": 59.3347,
+      "lon": 17.988106,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/tranebergs-ip.jpg",
+      "author": "IOC",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traneberg_1912.jpg"
+    },
+    {
+      "id": "aula-magna",
+      "title": "Aula Magna",
+      "lat": 59.363889,
+      "lon": 18.056667,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/aula-magna.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aula_Magna_2010d.jpg"
+    },
+    {
+      "id": "brevens-bruk",
+      "title": "Brevens bruk",
+      "lat": 59.011569,
+      "lon": 15.585771,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/brevens-bruk.jpg",
+      "author": "thoxo",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brevens_bruk_juli_2006_A.jpg"
+    },
+    {
+      "id": "lanna",
+      "title": "Lanna",
+      "lat": 59.233333,
+      "lon": 14.916667,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/lanna.jpg",
+      "author": "Jonny Hansson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lanna_N%C3%A4rke.jpg"
+    },
+    {
+      "id": "abytorp",
+      "title": "Åbytorp",
+      "lat": 59.126333,
+      "lon": 15.078681,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/abytorp.jpg",
+      "author": "Seal Swe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%85bytorp.jpg"
+    },
+    {
+      "id": "hallabrottet",
+      "title": "Hällabrottet",
+      "lat": 59.116667,
+      "lon": 15.2,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/hallabrottet.jpg",
+      "author": "TS Eriksson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%C3%A4llabrottets_kyrka.jpg"
+    },
+    {
+      "id": "soderort",
+      "title": "Söderort",
+      "lat": 59.267778,
+      "lon": 18.034722,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/soderort.jpg",
+      "author": "Esquilo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johanneshov,_flygfoto_2014-09-20.jpg"
+    },
+    {
+      "id": "biologiska-museet",
+      "title": "Biologiska museet",
+      "lat": 59.327222,
+      "lon": 18.097778,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/biologiska-museet.jpg",
+      "author": "Arild Vågen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biologiska_museet_January_2013.jpg"
+    },
+    {
+      "id": "stora-essingen",
+      "title": "Stora Essingen",
+      "lat": 59.321111,
+      "lon": 17.988889,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/stora-essingen.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stora_Essingen_jan_2006.jpg"
+    },
+    {
+      "id": "kungliga-nationalstadsparken",
+      "title": "Kungliga nationalstadsparken",
+      "lat": 59.361667,
+      "lon": 18.073611,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/kungliga-nationalstadsparken.jpg",
+      "author": "Arild Vågen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Djurg%C3%A5rdsbrunnskanalen_October_2013.jpg"
+    },
+    {
+      "id": "stockholmsmassan",
+      "title": "Stockholmsmässan",
+      "lat": 59.277778,
+      "lon": 18.015278,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/stockholmsmassan.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stockholmsm%C3%A4ssan_entre_2015a.jpg"
+    },
+    {
+      "id": "lilla-vartan",
+      "title": "Lilla Värtan",
+      "lat": 59.350278,
+      "lon": 18.125556,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/lilla-vartan.jpg",
+      "author": "Holger Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lilla_Vartan_2007.jpg"
+    },
+    {
+      "id": "drevviken",
+      "title": "Drevviken",
+      "lat": 59.233333,
+      "lon": 18.175,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/drevviken.jpg",
+      "author": "Holger Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drevviken_2007.jpg"
+    },
+    {
+      "id": "ekeby",
+      "title": "Ekeby",
+      "lat": 59.163134,
+      "lon": 15.26689,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/ekeby.jpg",
+      "author": "Unknown author Unknown author",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ekeby_Church,_N%C3%A4rke,_Sweden.jpg"
+    },
+    {
+      "id": "hammar",
+      "title": "Hammar",
+      "lat": 58.810731,
+      "lon": 14.960115,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/hammar.jpg",
+      "author": "TS Eriksson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hammars_kyrka_1.jpg"
+    },
+    {
+      "id": "farsta",
+      "title": "Farsta",
+      "lat": 59.240278,
+      "lon": 18.097222,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/farsta.jpg",
+      "author": "Jordgubbe",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Farsta_torg_Farsta_Stockholm_2005-07-25.jpg"
+    },
+    {
+      "id": "sankt-johannes-kyrka",
+      "title": "Sankt Johannes kyrka",
+      "lat": 59.339444,
+      "lon": 18.064444,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/sankt-johannes-kyrka.jpg",
+      "author": "Arild Vågen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sankt_Johannes_kyrka_December_2012.jpg"
+    },
+    {
+      "id": "djurgardsbrunnskanalen",
+      "title": "Djurgårdsbrunnskanalen",
+      "lat": 59.328056,
+      "lon": 18.138889,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/djurgardsbrunnskanalen.jpg",
+      "author": "Ankara",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Djurg%C3%A5rdsbrunnskanalen.JPG"
+    },
+    {
+      "id": "stockholms-innerstad",
+      "title": "Stockholms innerstad",
+      "lat": 59.33,
+      "lon": 18.05,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/stockholms-innerstad.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kungsgatan_2008b.jpg"
+    },
+    {
+      "id": "maria-magdalena-kyrka",
+      "title": "Maria Magdalena kyrka",
+      "lat": 59.318994,
+      "lon": 18.067217,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/maria-magdalena-kyrka.jpg",
+      "author": "ThibautRe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maria_Magdalena_Kyrka.jpg"
+    },
+    {
+      "id": "sankt-sava-serbisk-ortodoxa-kyrka",
+      "title": "Sankt Sava serbisk-ortodoxa kyrka",
+      "lat": 59.289444,
+      "lon": 18.061667,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/sankt-sava-serbisk-ortodoxa-kyrka.jpg",
+      "author": "Jssfrk",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sankt_Sava_2013a.JPG"
+    },
+    {
+      "id": "brunnsviken",
+      "title": "Brunnsviken",
+      "lat": 59.368056,
+      "lon": 18.04,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/brunnsviken.jpg",
+      "author": "Holger.Ellgaard 16:00, 17 July 2007 (UTC)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brunnsviken_sommar.jpg"
+    },
+    {
+      "id": "sodra-angby",
+      "title": "Södra Ängby",
+      "lat": 59.341389,
+      "lon": 17.892778,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/sodra-angby.jpg",
+      "author": "User:Urbourbo derivate of original work by User:Kemikungen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%B6dra_%C3%84ngby_fr%C3%A5n_s%C3%B6der_crop.jpg"
+    },
+    {
+      "id": "sodersjukhuset",
+      "title": "Södersjukhuset",
+      "lat": 59.309444,
+      "lon": 18.056389,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/sodersjukhuset.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%B6dersjukhuset_april_2006_panorama.jpg"
+    },
+    {
+      "id": "strandvagen",
+      "title": "Strandvägen",
+      "lat": 59.331667,
+      "lon": 18.088333,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/strandvagen.jpg",
+      "author": "Helge Høifødt",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strandvagen2.JPG"
+    },
+    {
+      "id": "traneberg",
+      "title": "Traneberg",
+      "lat": 59.339253,
+      "lon": 17.989083,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/traneberg.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traneberg_2008a.jpg"
+    },
+    {
+      "id": "solvalla",
+      "title": "Solvalla",
+      "lat": 59.3675,
+      "lon": 17.939722,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/solvalla.jpg",
+      "author": "Jan Ainali",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solvalla_1.JPG"
+    },
+    {
+      "id": "dramatiska-institutet",
+      "title": "Dramatiska Institutet",
+      "lat": 59.3395,
+      "lon": 18.1011,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/dramatiska-institutet.jpg",
+      "author": "Greta1976",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dramatiska_institutet.jpg"
+    },
+    {
+      "id": "kungliga-tennishallen",
+      "title": "Kungliga tennishallen",
+      "lat": 59.350278,
+      "lon": 18.095278,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/kungliga-tennishallen.jpg",
+      "author": "AndreasBlomdahl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CC_KLTK.jpg"
+    },
+    {
+      "id": "norra-tornen",
+      "title": "Norra tornen",
+      "lat": 59.34586,
+      "lon": 18.03361,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/norra-tornen.jpg",
+      "author": "Johannes Scherman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solnav%C3%A4gen_june_2020b.jpg"
+    },
+    {
+      "id": "marieberg",
+      "title": "Marieberg",
+      "lat": 59.225556,
+      "lon": 15.159167,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/marieberg.jpg",
+      "author": "Unknown photographer",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marieberg_h%C3%A5llplats.jpg"
+    },
+    {
+      "id": "mosas",
+      "title": "Mosås",
+      "lat": 59.2,
+      "lon": 15.133333,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/mosas.jpg",
+      "author": "Sebastian F of Sw. Wikipedia",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosj%C3%B6_kyrka.jpg"
+    },
+    {
+      "id": "kilsbergen",
+      "title": "Kilsbergen",
+      "lat": 59.325833,
+      "lon": 14.9225,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/kilsbergen.jpg",
+      "author": "Peterappelros",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tomasboda_Kilsbergen.JPG"
+    },
+    {
+      "id": "tranebergsbron",
+      "title": "Tranebergsbron",
+      "lat": 59.333611,
+      "lon": 17.995,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/tranebergsbron.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tranebergsbron_2008.jpg"
+    },
+    {
+      "id": "hasselby-villastad",
+      "title": "Hässelby villastad",
+      "lat": 59.370556,
+      "lon": 17.820556,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/hasselby-villastad.jpg",
+      "author": "Udo Schröter",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%C3%A4sselby_Museum_2008.jpg"
+    },
+    {
+      "id": "polar-studios",
+      "title": "Polar Studios",
+      "lat": 59.336667,
+      "lon": 18.034722,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/polar-studios.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sportpalatset_Stockholm_2010.jpg"
+    },
+    {
+      "id": "vastertorp",
+      "title": "Västertorp",
+      "lat": 59.294175,
+      "lon": 17.970106,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/vastertorp.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:V%C3%A4stertorps_centrum_2015.jpg"
+    },
+    {
+      "id": "grondal",
+      "title": "Gröndal",
+      "lat": 59.316667,
+      "lon": 18.008333,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/grondal.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terrasshus_Gr%C3%B6ndal_2010a.jpg"
+    },
+    {
+      "id": "vartahamnen",
+      "title": "Värtahamnen",
+      "lat": 59.351389,
+      "lon": 18.109167,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/vartahamnen.jpg",
+      "author": "Jan Ainali",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:V%C3%A4rtahamnen_helikopter.JPG"
+    },
+    {
+      "id": "universitetssjukhuset-orebro",
+      "title": "Universitetssjukhuset Örebro",
+      "lat": 59.275556,
+      "lon": 15.225,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/universitetssjukhuset-orebro.jpg",
+      "author": "Region Örebro",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%96rebro_University_Hospital_01.jpg"
+    },
+    {
+      "id": "orebro-centralstation",
+      "title": "Örebro centralstation",
+      "lat": 59.278611,
+      "lon": 15.211667,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/orebro-centralstation.jpg",
+      "author": "Fredrik Tersmeden (= User:FredrikT)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%96rebro_centralstation_april_2010.JPG"
+    },
+    {
+      "id": "skanstullsbron",
+      "title": "Skanstullsbron",
+      "lat": 59.303333,
+      "lon": 18.079167,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/skanstullsbron.jpg",
+      "author": "Holger Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skanstullsbron_mot_%C3%B6st_2011.jpg"
+    },
+    {
+      "id": "bromma-kyrka",
+      "title": "Bromma kyrka",
+      "lat": 59.354444,
+      "lon": 17.920556,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/bromma-kyrka.jpg",
+      "author": "Arild Vågen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bromma_kyrka_april_2013.jpg"
+    },
+    {
+      "id": "diplomatstaden",
+      "title": "Diplomatstaden",
+      "lat": 59.333056,
+      "lon": 18.102778,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/diplomatstaden.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kakn%C3%A4stornet_utsikt_2009a.jpg"
+    },
+    {
+      "id": "lararhogskolan-i-stockholm",
+      "title": "Lärarhögskolan i Stockholm",
+      "lat": 59.33,
+      "lon": 18.015278,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/lararhogskolan-i-stockholm.jpg",
+      "author": "Jordgubbe",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Konradsberg_l%C3%A4rarh%C3%B6gskolan_Stockholm_02_2005-11-06.JPG"
+    },
+    {
+      "id": "sodra-lanken",
+      "title": "Södra länken",
+      "lat": 59.2964,
+      "lon": 18.0569,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/sodra-lanken.jpg",
+      "author": "Vägverket/Mikael Ullén",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sodra_lanken_vv_3.jpg"
+    },
+    {
+      "id": "bromsten",
+      "title": "Bromsten",
+      "lat": 59.38365,
+      "lon": 17.916861,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/bromsten.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bromsten_B%C3%A4llsta%C3%A5n_2011.jpg"
+    },
+    {
+      "id": "orby-slott",
+      "title": "Örby slott",
+      "lat": 59.2822,
+      "lon": 18.0294,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/orby-slott.jpg",
+      "author": "Holger.Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orby_Slott_2008.jpg"
+    },
+    {
+      "id": "midsommarkransen",
+      "title": "Midsommarkransen",
+      "lat": 59.3,
+      "lon": 18.002778,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/midsommarkransen.jpg",
+      "author": "Ankara",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Midsommarkransen2010g.JPG"
+    },
+    {
+      "id": "enskededalen",
+      "title": "Enskededalen",
+      "lat": 59.283333,
+      "lon": 18.1,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/enskededalen.jpg",
+      "author": "Holger Ellgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Enskededalen_2008.jpg"
+    },
+    {
+      "id": "flysta",
+      "title": "Flysta",
+      "lat": 59.370931,
+      "lon": 17.902511,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/flysta.jpg",
+      "author": "Coolstream ill",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flysta_Gard_Stockholm_2010-04-24.jpg"
+    },
+    {
+      "id": "vasaparken",
+      "title": "Vasaparken",
+      "lat": 59.340278,
+      "lon": 18.043333,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/vasaparken.jpg",
+      "author": "Lennart Kjellman",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vasaparken_fran_parkleken.jpg"
+    },
+    {
+      "id": "goksholms-slott",
+      "title": "Göksholms slott",
+      "lat": 59.266944,
+      "lon": 15.553889,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/goksholms-slott.jpg",
+      "author": "U92",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%B6k3.jpg"
+    },
+    {
+      "id": "trystorp",
+      "title": "Trystorp",
+      "lat": 59.0911,
+      "lon": 14.8306,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/trystorp.jpg",
+      "author": "Sinikka Halme",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trystorps_slott_Fjugesta_2021_-_01.jpg"
+    },
+    {
+      "id": "gropen",
+      "title": "Gropen",
+      "lat": 59.159758,
+      "lon": 14.826191,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/gropen.jpg",
+      "author": "Joshua06",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bilisten_04.jpg"
+    },
+    {
+      "id": "narkes-runinskrifter-34",
+      "title": "Närkes runinskrifter 34",
+      "lat": 59.33135,
+      "lon": 15.3535,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/narkes-runinskrifter-34.jpg",
+      "author": "Hedman",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nastastenen.JPG"
+    },
+    {
+      "id": "brickebacken",
+      "title": "Brickebacken",
+      "lat": 59.240833,
+      "lon": 15.239167,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/brickebacken.jpg",
+      "author": "Gunlög Enhörning",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GGE-1859.jpg"
+    },
+    {
+      "id": "lappe",
+      "title": "Läppe",
+      "lat": 59.131549,
+      "lon": 15.810318,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden"
+      ],
+      "country": "SE",
+      "image": "images/lappe.jpg",
+      "author": "Olof Liljekvist/ AB Flygtrafik, Dals Långed",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flygfoto_%C3%B6ver_L%C3%A4ppe_1951_(3).jpg"
+    },
+    {
+      "id": "olaus-petri-kyrka",
+      "title": "Olaus Petri kyrka",
+      "lat": 59.28025,
+      "lon": 15.21925,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/olaus-petri-kyrka.jpg",
+      "author": "Sebastian F of Sw. wiki",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:OP_syd.jpg"
+    },
+    {
+      "id": "lerback",
+      "title": "Lerbäck",
+      "lat": 58.948871,
+      "lon": 15.044391,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/lerback.jpg",
+      "author": "Håkan Svensson (Xauxa)",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lerbacks_kyrka_view4.jpg"
+    },
+    {
+      "id": "laxa-station",
+      "title": "Laxå station",
+      "lat": 58.989167,
+      "lon": 14.616389,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/laxa-station.jpg",
+      "author": "Sabelöga",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lax%C3%A5_station_framifr%C3%A5n.jpg"
+    },
+    {
+      "id": "gustavsvik",
+      "title": "Gustavsvik",
+      "lat": 59.261111,
+      "lon": 15.193056,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/gustavsvik.jpg",
+      "author": "Lillevi Richardtson",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gustavsvik_1965.jpg"
+    },
+    {
+      "id": "narkes-runinskrifter-29",
+      "title": "Närkes runinskrifter 29",
+      "lat": 59.35448,
+      "lon": 15.39859,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/narkes-runinskrifter-29.jpg",
+      "author": "Catasa",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glanshammar_57_1_andra_sidan.JPG"
+    },
+    {
+      "id": "falkasjon",
+      "title": "Falkasjön",
+      "lat": 59.333,
+      "lon": 14.9148,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/falkasjon.jpg",
+      "author": "Timme1195",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Falkasj%C3%B6n_in_%C3%85nnaboda.jpg"
+    },
+    {
+      "id": "sodra-annabosjon",
+      "title": "Södra Ånnabosjön",
+      "lat": 59.3362,
+      "lon": 14.9323,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/sodra-annabosjon.jpg",
+      "author": "DimiTalen",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dog_walker_on_pier,_S%C3%B6dra_%C3%85nnabosj%C3%B6n.jpg"
+    },
+    {
+      "id": "wadkoping",
+      "title": "Wadköping",
+      "lat": 59.272703,
+      "lon": 15.231756,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/wadkoping.jpg",
+      "author": "BKLuis",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%96rebro_old_town.JPG"
+    },
+    {
+      "id": "kvarntorp",
+      "title": "Kvarntorp",
+      "lat": 59.124529,
+      "lon": 15.26834,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/kvarntorp.jpg",
+      "author": "U92",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kvarnt.JPG"
+    },
+    {
+      "id": "kumla-kyrka",
+      "title": "Kumla kyrka",
+      "lat": 59.120833,
+      "lon": 15.154444,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/kumla-kyrka.jpg",
+      "author": "Ulkl",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kumla_kyrka_N%C3%A4rke_ext1.jpg"
+    },
+    {
+      "id": "boo-slott",
+      "title": "Boo slott",
+      "lat": 58.925556,
+      "lon": 15.519722,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/boo-slott.jpg",
+      "author": "Sam Lindskog",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boo_slott.jpg"
+    },
+    {
+      "id": "stjernsunds-slott",
+      "title": "Stjernsunds slott",
+      "lat": 58.851667,
+      "lon": 14.937778,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/stjernsunds-slott.jpg",
+      "author": "Artifex",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stjernsunds_slott.JPG"
+    },
+    {
+      "id": "knista-kyrka",
+      "title": "Knista kyrka",
+      "lat": 59.19587,
+      "lon": 14.8987,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/knista-kyrka.jpg",
+      "author": "Lekeberg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Knista_kyrka_exterior.JPG"
+    },
+    {
+      "id": "kvismaren",
+      "title": "Kvismaren",
+      "lat": 59.173052,
+      "lon": 15.387459,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/kvismaren.jpg",
+      "author": "Peterappelros",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kvismare_kanal_1.JPG"
+    },
+    {
+      "id": "orebro-konserthus",
+      "title": "Örebro konserthus",
+      "lat": 59.2724,
+      "lon": 15.2084,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/orebro-konserthus.jpg",
+      "author": "Liberaler Humanist",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%96rebro_konserthus_seen_from_Vasabron.jpg"
+    },
+    {
+      "id": "axbergs-socken",
+      "title": "Axbergs socken",
+      "lat": 59.361667,
+      "lon": 15.214722,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/axbergs-socken.jpg",
+      "author": "Peterappelros",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Axbergs_kyrka_1.jpg"
+    },
+    {
+      "id": "glanshammars-gravfalt",
+      "title": "Glanshammars gravfält",
+      "lat": 59.32051,
+      "lon": 15.40434,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/glanshammars-gravfalt.jpg",
+      "author": "Hedman",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glanshskepp.JPG"
+    },
+    {
+      "id": "gallersta-socken",
+      "title": "Gällersta socken",
+      "lat": 59.184444,
+      "lon": 15.255833,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/gallersta-socken.jpg",
+      "author": "TS Eriksson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%A4llersta_kyrka_2013.jpg"
+    },
+    {
+      "id": "hovsta-socken",
+      "title": "Hovsta socken",
+      "lat": 59.321111,
+      "lon": 15.226667,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/hovsta-socken.jpg",
+      "author": "FriskoKry",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hovsta_kyrka_norrsida.jpg"
+    },
+    {
+      "id": "jarle",
+      "title": "Järle",
+      "lat": 59.465319,
+      "lon": 15.15207,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/jarle.jpg",
+      "author": "Unknown author Unknown author",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jerle.jpg"
+    },
+    {
+      "id": "kils-socken",
+      "title": "Kils socken",
+      "lat": 59.371389,
+      "lon": 15.081389,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/kils-socken.jpg",
+      "author": "Kent Olsson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kils_kyrka_2016_1.jpg"
+    },
+    {
+      "id": "kramaren",
+      "title": "Krämaren",
+      "lat": 59.268833,
+      "lon": 15.209861,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/kramaren.jpg",
+      "author": "DimiTalen",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Kr%C3%A4maren_around_sundown,_%C3%96rebro,_2026.jpg"
+    },
+    {
+      "id": "lannas-socken",
+      "title": "Lännäs socken",
+      "lat": 59.146944,
+      "lon": 15.579444,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/lannas-socken.jpg",
+      "author": "Rhj3321",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C3%A4nn%C3%A4s_kyrka.JPG"
+    },
+    {
+      "id": "mosjo-socken",
+      "title": "Mosjö socken",
+      "lat": 59.189167,
+      "lon": 15.151389,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/mosjo-socken.jpg",
+      "author": "Rhj3321",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosj%C3%B6kyrka23.JPG"
+    },
+    {
+      "id": "rinkaby-socken",
+      "title": "Rinkaby socken",
+      "lat": 59.313611,
+      "lon": 15.337222,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/rinkaby-socken.jpg",
+      "author": "Zeth Johansson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rinkaby_kyrka.jpg"
+    },
+    {
+      "id": "skavesunds-gravfalt",
+      "title": "Skävesunds gravfält",
+      "lat": 59.291348,
+      "lon": 15.415628,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/skavesunds-gravfalt.jpg",
+      "author": "Zeth Johansson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sk%C3%A4vesund_gravf%C3%A4lt_4.jpg"
+    },
+    {
+      "id": "oset-och-rynningeviken",
+      "title": "Oset och Rynningeviken",
+      "lat": 59.286074,
+      "lon": 15.269204,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/oset-och-rynningeviken.jpg",
+      "author": "Peterappelros",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oset_%C3%96rebro_2.JPG"
+    },
+    {
+      "id": "vivalla",
+      "title": "Vivalla",
+      "lat": 59.300661,
+      "lon": 15.186539,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/vivalla.jpg",
+      "author": "Edaen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vivalla.JPG"
+    },
+    {
+      "id": "hardemo-socken",
+      "title": "Hardemo socken",
+      "lat": 59.105278,
+      "lon": 15.005278,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/hardemo-socken.jpg",
+      "author": "Sam Lindskog",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hardemo_kyrka.jpg"
+    },
+    {
+      "id": "sankt-olofs-kapell",
+      "title": "Sankt Olofs kapell",
+      "lat": 59.050417,
+      "lon": 15.033667,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/sankt-olofs-kapell.jpg",
+      "author": "Berig",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Olaf%27s_chapel_(stave_church).JPG"
+    },
+    {
+      "id": "svennevad",
+      "title": "Svennevad",
+      "lat": 59.019073,
+      "lon": 15.380268,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/svennevad.jpg",
+      "author": "Taxelson",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SvennevadsKyrka.JPG"
+    },
+    {
+      "id": "tarstaborg",
+      "title": "Tarstaborg",
+      "lat": 59.093784,
+      "lon": 15.343228,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/tarstaborg.jpg",
+      "author": "Thuresson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tarstaborg_fornborg_2024.jpg"
+    },
+    {
+      "id": "viby-kyrka",
+      "title": "Viby kyrka",
+      "lat": 59.06066,
+      "lon": 14.87138,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/viby-kyrka.jpg",
+      "author": "Mattias Björklund",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Viby_(Hallsberg)_kyrka.JPG"
+    },
+    {
+      "id": "skollersta-prastangs-naturreservat",
+      "title": "Sköllersta prästängs naturreservat",
+      "lat": 59.143931,
+      "lon": 15.340688,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/skollersta-prastangs-naturreservat.jpg",
+      "author": "Sandelias",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wood_anemones_in_Sk%C3%B6llersta_pr%C3%A4st%C3%A4ng.jpg"
+    },
+    {
+      "id": "mariedamm",
+      "title": "Mariedamm",
+      "lat": 58.852617,
+      "lon": 15.164065,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/mariedamm.jpg",
+      "author": "Mattias Blomgren",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mariedamms_kapell.jpg"
+    },
+    {
+      "id": "snavlunda-kyrka",
+      "title": "Snavlunda kyrka",
+      "lat": 58.963333,
+      "lon": 14.899722,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/snavlunda-kyrka.jpg",
+      "author": "Mathias Axelsson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snavlunda_kyrka.jpg"
+    },
+    {
+      "id": "lerbacks-kyrka",
+      "title": "Lerbäcks kyrka",
+      "lat": 58.95717,
+      "lon": 15.05985,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/lerbacks-kyrka.jpg",
+      "author": "Håkan Svensson (Xauxa)",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lerbacks_kyrka_view3.jpg"
+    },
+    {
+      "id": "estabosjon",
+      "title": "Estabosjön",
+      "lat": 58.9852,
+      "lon": 15.0605,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/estabosjon.jpg",
+      "author": "Sjunnesson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Badplatsen_vid_Estabosj%C3%B6n.jpg"
+    },
+    {
+      "id": "ostra-laxsjon",
+      "title": "Östra Laxsjön",
+      "lat": 58.892,
+      "lon": 14.705,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/ostra-laxsjon.jpg",
+      "author": "Janee",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reveln,_Lax%C3%A5.JPG"
+    },
+    {
+      "id": "laxa-flygfalt",
+      "title": "Laxå flygfält",
+      "lat": 58.978688,
+      "lon": 14.666225,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/laxa-flygfalt.jpg",
+      "author": "Janee",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESSH.JPG"
+    },
+    {
+      "id": "ramundeboda-kloster",
+      "title": "Ramundeboda kloster",
+      "lat": 58.970833,
+      "lon": 14.543056,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/ramundeboda-kloster.jpg",
+      "author": "No machine-readable author provided. Janee assumed (based on copyright claims)",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Klostermurar_Ramundeboda.JPG"
+    },
+    {
+      "id": "tiveds-socken",
+      "title": "Tiveds socken",
+      "lat": 58.768611,
+      "lon": 14.529444,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/tiveds-socken.jpg",
+      "author": "No machine-readable author provided. Janee assumed (based on copyright claims)",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tived_kyrka1.jpg"
+    },
+    {
+      "id": "hackvads-kyrka",
+      "title": "Hackvads kyrka",
+      "lat": 59.11091,
+      "lon": 14.91347,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/hackvads-kyrka.jpg",
+      "author": "Lekeberg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hackvad_kyrka.JPG"
+    },
+    {
+      "id": "kvistbro-kyrka",
+      "title": "Kvistbro kyrka",
+      "lat": 59.16028,
+      "lon": 14.81771,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/kvistbro-kyrka.jpg",
+      "author": "Lekeberg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kvistbro_church.JPG"
+    },
+    {
+      "id": "hidinge-gamla-kyrka",
+      "title": "Hidinge gamla kyrka",
+      "lat": 59.22516,
+      "lon": 14.91116,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/hidinge-gamla-kyrka.jpg",
+      "author": "Lekeberg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_church_Hidinge.jpg"
+    },
+    {
+      "id": "hidinge-kyrka",
+      "title": "Hidinge kyrka",
+      "lat": 59.234222,
+      "lon": 14.877611,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/hidinge-kyrka.jpg",
+      "author": "Lekeberg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nya_kyrka_Hidinge.jpg"
+    },
+    {
+      "id": "limstensgruvorna",
+      "title": "Limstensgruvorna",
+      "lat": 59.19878,
+      "lon": 14.59894,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/limstensgruvorna.jpg",
+      "author": "Lekeberg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Limstensgruvorna3.JPG"
+    },
+    {
+      "id": "edsbergs-kyrka",
+      "title": "Edsbergs kyrka",
+      "lat": 59.137861,
+      "lon": 14.872669,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/edsbergs-kyrka.jpg",
+      "author": "Lekeberg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edsbergs_kyrka.jpg"
+    },
+    {
+      "id": "tangerasa-socken",
+      "title": "Tångeråsa socken",
+      "lat": 59.109722,
+      "lon": 14.806944,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/tangerasa-socken.jpg",
+      "author": "Kaj Jensen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C3%A5nger%C3%A5sa_kyrka.jpg"
+    },
+    {
+      "id": "kracklinge-socken",
+      "title": "Kräcklinge socken",
+      "lat": 59.172222,
+      "lon": 14.981667,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/kracklinge-socken.jpg",
+      "author": "Mattias Rensmo",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kr%C3%A4cklinge_kyrka.jpg"
+    },
+    {
+      "id": "lovbrickan",
+      "title": "Lövbrickan",
+      "lat": 59.359694,
+      "lon": 14.972902,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/lovbrickan.jpg",
+      "author": "Sjunnesson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Klapperstensvall,_L%C3%B6vbrickan.jpg"
+    },
+    {
+      "id": "hjortsberga-fornminnesomrade",
+      "title": "Hjortsberga fornminnesområde",
+      "lat": 59.107,
+      "lon": 15.18287,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/hjortsberga-fornminnesomrade.jpg",
+      "author": "Lizelight",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hjortsberga_domarring.jpg"
+    },
+    {
+      "id": "vem-ar-mr-walker",
+      "title": "Vem är Mr Walker?",
+      "lat": 59.328611,
+      "lon": 18.060556,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/vem-ar-mr-walker.jpg",
+      "author": "Larske",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Who_is_Mr_Walker.jpg"
+    },
+    {
+      "id": "viaskogen",
+      "title": "Viaskogen",
+      "lat": 59.107865,
+      "lon": 15.141555,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/viaskogen.jpg",
+      "author": "SverigeSrilanka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clouds_eat_trees.jpg"
+    },
+    {
+      "id": "adventskyrkan",
+      "title": "Adventskyrkan",
+      "lat": 59.064722,
+      "lon": 15.100833,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/adventskyrkan.jpg",
+      "author": "Raphael Saulus",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hallsberg,_Adventskyrkan.JPG"
+    },
+    {
+      "id": "bergooska-huset",
+      "title": "Bergööska huset",
+      "lat": 59.067222,
+      "lon": 15.114722,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/bergooska-huset.jpg",
+      "author": "Fallet",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berg%C3%B6%C3%B6ska_huset,_Hallsberg.jpg"
+    },
+    {
+      "id": "dovrasjodalens-naturreservat",
+      "title": "Dovrasjödalens naturreservat",
+      "lat": 59.010978,
+      "lon": 14.957763,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/dovrasjodalens-naturreservat.jpg",
+      "author": "Anders Dudley",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Rift_Valley_of_Dovra_Sj%C3%B6ar.jpg"
+    },
+    {
+      "id": "kavesta-folkhogskola",
+      "title": "Kävesta folkhögskola",
+      "lat": 59.133889,
+      "lon": 15.318611,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/kavesta-folkhogskola.jpg",
+      "author": "LA2",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LA2_Kavesta_bredvag.jpg"
+    },
+    {
+      "id": "kortingsberg",
+      "title": "Körtingsberg",
+      "lat": 59.059722,
+      "lon": 14.850556,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/kortingsberg.jpg",
+      "author": "Joshua06",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%B6rtingsberg.JPG"
+    },
+    {
+      "id": "norrby-stenar",
+      "title": "Norrby stenar",
+      "lat": 59.076995,
+      "lon": 15.146499,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/norrby-stenar.jpg",
+      "author": "TS Eriksson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Norrby_stenar_Hallsberg.jpg"
+    },
+    {
+      "id": "askersunds-forsamling",
+      "title": "Askersunds församling",
+      "lat": 58.84934,
+      "lon": 14.79798,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/askersunds-forsamling.jpg",
+      "author": "Taxelson",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Askersund-landskyrka.JPG"
+    },
+    {
+      "id": "askersunds-landskyrka",
+      "title": "Askersunds landskyrka",
+      "lat": 58.877986,
+      "lon": 14.897306,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/askersunds-landskyrka.jpg",
+      "author": "Magnus",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Askersunds_Landskyrka_2012.jpg"
+    },
+    {
+      "id": "igelbackens-masugn",
+      "title": "Igelbäckens masugn",
+      "lat": 58.69853,
+      "lon": 14.69831,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/igelbackens-masugn.jpg",
+      "author": "Fallet",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Igelb%C3%A4ckens_masugn,_Askersunds_kommun.jpg"
+    },
+    {
+      "id": "sofia-magdalena-kyrka",
+      "title": "Sofia Magdalena kyrka",
+      "lat": 58.881361,
+      "lon": 14.902472,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/sofia-magdalena-kyrka.jpg",
+      "author": "Kent Olsson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sofia_Magdalena_kyrka_2017.jpg"
+    },
+    {
+      "id": "stora-hammarsundet",
+      "title": "Stora Hammarsundet",
+      "lat": 58.812778,
+      "lon": 14.933889,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/stora-hammarsundet.jpg",
+      "author": "TS Eriksson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stora_Hammarsundet_maj_2013.jpg"
+    },
+    {
+      "id": "trehornings-masugn",
+      "title": "Trehörnings masugn",
+      "lat": 58.8475,
+      "lon": 15.156389,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/trehornings-masugn.jpg",
+      "author": "Fallet",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Treh%C3%B6rnings_masugn,_Mariedamm.jpg"
+    },
+    {
+      "id": "locknasjon",
+      "title": "Löcknasjön",
+      "lat": 58.9217,
+      "lon": 15.0615,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/locknasjon.jpg",
+      "author": "Sjunnesson",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C3%B6cknasj%C3%B6n_i_Askersunds_kommun.jpg"
+    },
+    {
+      "id": "veden",
+      "title": "Veden",
+      "lat": 58.9538,
+      "lon": 14.8794,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/veden.jpg",
+      "author": "Johan Jönsson (Julle)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Badplats,_Veden.jpg"
+    },
+    {
+      "id": "ammelangen",
+      "title": "Åmmelången",
+      "lat": 58.8864,
+      "lon": 15.0104,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/ammelangen.jpg",
+      "author": "Sjunnesson",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%85mmel%C3%A5ngen_2024.jpg"
+    },
+    {
+      "id": "marsatters-naturreservat",
+      "title": "Mårsätters naturreservat",
+      "lat": 58.804149,
+      "lon": 15.054318,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/marsatters-naturreservat.jpg",
+      "author": "Arvelius",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%A5rs%C3%A4tters_NR_mot_Tosj%C3%B6_klint.jpg"
+    },
+    {
+      "id": "norra-vatterns-skargard",
+      "title": "Norra Vätterns skärgård",
+      "lat": 58.777221,
+      "lon": 14.8719,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/norra-vatterns-skargard.jpg",
+      "author": "Moralist",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20220728_norra_v%C3%A4tterns_sk%C3%A4rg%C3%A5rd.jpg"
+    },
+    {
+      "id": "harge-uddar",
+      "title": "Harge uddar",
+      "lat": 58.775072,
+      "lon": 14.928533,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/harge-uddar.jpg",
+      "author": "T.Larsson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240501_114556_Harge_uddar.jpg"
+    },
+    {
+      "id": "tjalvesta",
+      "title": "Tjälvesta",
+      "lat": 58.96464,
+      "lon": 14.888466,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/tjalvesta.jpg",
+      "author": "Sjunnesson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tj%C3%A4lvesta_naturreservat.jpg"
+    },
+    {
+      "id": "utnaset",
+      "title": "Utnäset",
+      "lat": 58.694757,
+      "lon": 14.723367,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/utnaset.jpg",
+      "author": "Amelita66",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C3%A5ngt_fr%C3%A5n_all_trafik,_V%C3%A4tterns_sk%C3%A4rg%C3%A5rd.jpg"
+    },
+    {
+      "id": "fagertarn",
+      "title": "Fagertärn",
+      "lat": 58.76201,
+      "lon": 14.700982,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/fagertarn.jpg",
+      "author": "Erik Åman",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fagertarn.jpg"
+    },
+    {
+      "id": "hargemarken",
+      "title": "Hargemarken",
+      "lat": 58.764439,
+      "lon": 14.974328,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/hargemarken.jpg",
+      "author": "Harald Cederlund",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frozen_island.jpg"
+    },
+    {
+      "id": "balby",
+      "title": "Bålby",
+      "lat": 59.1017,
+      "lon": 14.6893,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/balby.jpg",
+      "author": "Cj72",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A5lby_herrg%C3%A5rd.jpg"
+    },
+    {
+      "id": "stora-lassana",
+      "title": "Stora Lassåna",
+      "lat": 58.9731,
+      "lon": 14.6349,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/stora-lassana.jpg",
+      "author": "Unknown author Unknown author",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lass%C3%A5na_herrg%C3%A5rd_med_ena_flygeln.jpg"
+    },
+    {
+      "id": "tivedstorp",
+      "title": "Tivedstorp",
+      "lat": 58.758333,
+      "lon": 14.591667,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/tivedstorp.jpg",
+      "author": "EAman",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tivedstorp_kaffestuga.jpg"
+    },
+    {
+      "id": "stora-trehorningen",
+      "title": "Stora Trehörningen",
+      "lat": 58.7215,
+      "lon": 14.5661,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/stora-trehorningen.jpg",
+      "author": "Silverkey (Mickaël Delcey)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stora_Treh%C3%B6rningen_Tiveden.jpg"
+    },
+    {
+      "id": "rankemossen",
+      "title": "Rankemossen",
+      "lat": 59.044214,
+      "lon": 14.513086,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/rankemossen.jpg",
+      "author": "Spjutkastare",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orrtupp.jpg"
+    },
+    {
+      "id": "skagershultsmossen",
+      "title": "Skagershultsmossen",
+      "lat": 59.108314,
+      "lon": 14.731343,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/skagershultsmossen.jpg",
+      "author": "Janee",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skagershultamossen1.JPG"
+    },
+    {
+      "id": "disponentvillan-kumla-kommun",
+      "title": "Disponentvillan, Kumla kommun",
+      "lat": 59.109442,
+      "lon": 15.227908,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/disponentvillan-kumla-kommun.jpg",
+      "author": "Luisa pontus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fasad_mot_tr%C3%A4dg%C3%A5rden.JPG"
+    },
+    {
+      "id": "sabylund-herrgard",
+      "title": "Säbylund herrgård",
+      "lat": 59.1603,
+      "lon": 15.1689,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/sabylund-herrgard.jpg",
+      "author": "Unknown photographer",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%A4bylund_1919.jpg"
+    },
+    {
+      "id": "fagelsjon",
+      "title": "Fågelsjön",
+      "lat": 58.9624,
+      "lon": 14.9756,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/fagelsjon.jpg",
+      "author": "Sjunnesson",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F%C3%A5gelsj%C3%B6n,_N%C3%A4rke.jpg"
+    },
+    {
+      "id": "kyrksjon",
+      "title": "Kyrksjön",
+      "lat": 58.9565,
+      "lon": 15.0706,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/kyrksjon.jpg",
+      "author": "Sjunnesson",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kyrksj%C3%B6n,_Lerb%C3%A4ck_2024.jpg"
+    },
+    {
+      "id": "langsjon",
+      "title": "Långsjön",
+      "lat": 58.899,
+      "lon": 15.1392,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/langsjon.jpg",
+      "author": "Sjunnesson",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C3%A5ngsj%C3%B6n_i_Lerb%C3%A4cks_socken.jpg"
+    },
+    {
+      "id": "mortsjon",
+      "title": "Mörtsjön",
+      "lat": 58.7573,
+      "lon": 15.041,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/mortsjon.jpg",
+      "author": "Sjunnesson",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%B6rtsj%C3%B6n_i_Lerb%C3%A4cks_f%C3%B6rsamling.jpg"
+    },
+    {
+      "id": "kraksjoasen-kojemossen",
+      "title": "Kråksjöåsen-Kojemossen",
+      "lat": 58.867862,
+      "lon": 14.578392,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/kraksjoasen-kojemossen.jpg",
+      "author": "Sjunnesson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Munkastigen.jpg"
     }
   ]
 }

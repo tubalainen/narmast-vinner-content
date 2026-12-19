@@ -50,7 +50,7 @@ Every change is a pull request to `main`. CI checks it, and it is squash-merged.
    - `kind`: `region`, `country` or `theme` (`all` is only for Hela världen).
    - `bounds` is the map view players start with: `[[south, west], [north, east]]`. It must
      contain every place in the topic. East may exceed 180 for a view across the date line.
-2. Add the topic's id to at least **12** places.
+2. Add the topic's id to at least **100** places.
 3. Run `npm run validate` and `npm test`.
 
 ## Add many places at once (bulk import)
