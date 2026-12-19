@@ -53,6 +53,30 @@ Every change is a pull request to `main`. CI checks it, and it is squash-merged.
 2. Add the topic's id to at least **12** places.
 3. Run `npm run validate` and `npm test`.
 
+## Add many places at once (bulk import)
+
+`scripts/bulk/bulk.py` imports places from Wikidata and Wikimedia Commons. It is a
+maintainer tool: CI does not run it. It needs Python 3.11+ and Pillow (`pip install Pillow`).
+
+1. Edit `scripts/bulk/themes.json`: a theme is a list of Wikidata classes (`P31`) or a SPARQL
+   pattern, the topics its places get, and how many to take (`take`, default 200).
+   `names` holds the Swedish names of new topics; `contentVersion` is written to
+   `content.json`.
+2. `python scripts/bulk/bulk.py fetch`: the best-known items of each theme (most Wikipedia
+   sitelinks) with a Swedish label, coordinates and a photo, and each photo's licence and
+   author from Commons. Results are cached in `.cache/` (gitignored), so a re-run is quick.
+3. `python scripts/bulk/bulk.py images`: downloads the photos at most 1024×768 (JPEG
+   quality 70). Photos already in `images/` are skipped.
+4. `python scripts/bulk/bulk.py merge`: adds the new places to `content.json`. Places
+   already there, or within 300 m of one, are skipped. Region, `sverige`, `norden` and
+   `unesco` are set from the coordinates, the country and Wikidata.
+5. `python scripts/bulk/bulk.py sheet <topic>` makes contact sheets in `.cache/`. Look
+   through them and remove photos that show the answer (a sign with the name).
+6. `npm run validate` and `npm test`.
+
+Only JPEG photos at least 1000×600 with an allowed licence and a named author are used;
+file names that look like maps, logos, flags or signs are skipped.
+
 ## Changing the format
 
 A change that older games cannot read (a renamed or required new field) raises
