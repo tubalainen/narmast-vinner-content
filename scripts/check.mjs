@@ -4,6 +4,11 @@
 export const SCHEMA_VERSION = 1;
 /** Enough places that a game (first to 5 round wins, up to 6 players) rarely repeats a photo. */
 export const MIN_PLACES_PER_TOPIC = 100;
+/**
+ * Topics allowed fewer places, because good photos are rare (the owner calls 100 a guideline
+ * for new topics). Wrecks: most Commons photos of wrecks are taken under water.
+ */
+export const SMALL_TOPICS = { vrak: 40 };
 /** The game's languages: optional `names` on topics and places hold a name per language. */
 export const LANGS = ['en', 'sv', 'no', 'fi', 'de', 'da', 'is'];
 
@@ -136,8 +141,9 @@ export function checkContent(content, imageExists) {
   for (const t of topics) {
     if (!t?.id || boundsProblem(t.bounds)) continue;
     const inTopic = t.kind === 'all' ? places : places.filter((p) => p?.topics?.includes(t.id));
-    if (inTopic.length < MIN_PLACES_PER_TOPIC) {
-      add(`topic ${t.id}`, `has ${inTopic.length} places, needs at least ${MIN_PLACES_PER_TOPIC}`);
+    const min = SMALL_TOPICS[t.id] ?? MIN_PLACES_PER_TOPIC;
+    if (inTopic.length < min) {
+      add(`topic ${t.id}`, `has ${inTopic.length} places, needs at least ${min}`);
     }
     for (const p of inTopic) {
       if (isNumber(p?.lat) && isNumber(p?.lon) && !inBounds(t.bounds, p.lat, p.lon)) {

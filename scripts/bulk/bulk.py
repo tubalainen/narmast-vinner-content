@@ -145,12 +145,20 @@ def theme_query(spec: dict, limit: int) -> str:
     pattern = spec.get("pattern") or "VALUES ?class { %s } ?item wdt:P31 ?class." % " ".join(
         f"wd:{q}" for q in spec["classes"]
     )
+    # labelFallback: languages to take the name from when there is no Swedish label (a ship's
+    # or a water tower's own name is the same in every language).
+    langs = ["sv"] + spec.get("labelFallback", [])
+    if len(langs) == 1:
+        label = '?item rdfs:label ?label. FILTER(LANG(?label) = "sv")'
+    else:
+        label = " ".join(f'OPTIONAL {{ ?item rdfs:label ?l_{l}. FILTER(LANG(?l_{l}) = "{l}") }}' for l in langs)
+        label += f' BIND(COALESCE({", ".join(f"?l_{l}" for l in langs)}) AS ?label) FILTER(BOUND(?label))'
     return f"""
 SELECT ?item ?label ?coord ?image ?sl ?iso ?whs WHERE {{
   {pattern}
   ?item wikibase:sitelinks ?sl. FILTER(?sl >= {spec.get("minSitelinks", 3)})
   ?item wdt:P625 ?coord; wdt:P18 ?image.
-  ?item rdfs:label ?label. FILTER(LANG(?label) = "sv")
+  {label}
   OPTIONAL {{ ?item wdt:P17/wdt:P297 ?iso. }}
   OPTIONAL {{ ?item wdt:P1435 ?whs. FILTER(?whs = wd:Q9259) }}
 }} ORDER BY DESC(?sl) LIMIT {limit}"""
@@ -262,6 +270,25 @@ def fetch() -> None:
 # ---------------------------------------------------------------- select + images
 
 
+def swedish_title(label: str, specs: list[dict]) -> str | None:
+    """The place's Swedish title: a theme's `rename` (label -> title, or "" to leave it out),
+    then its `titleRules` ([pattern, replacement], e.g. "Water tower in X" -> "Vattentorn i X")
+    for themes whose labels may be in another language. None leaves the place out."""
+    for spec in specs:
+        if label in spec.get("rename", {}):
+            return spec["rename"][label] or None
+    title = label
+    for spec in specs:
+        rule = next((r for r in spec.get("titleRules", []) if re.fullmatch(r[0], label, re.I)), None)
+        if rule:
+            title = re.sub(rule[0], rule[1], label, flags=re.I)
+            break
+    # excludeTitle: what is still left in another language ("... Street", "... Station").
+    if not title or any(re.search(s.get("excludeTitle", "(?!)"), title, re.I) for s in specs):
+        return None
+    return title
+
+
 def select() -> list[dict]:
     """Candidates that fit the content rules, with id, topics and image path, best first."""
     themes = json.loads(THEMES.read_text(encoding="utf-8"))
@@ -282,6 +309,9 @@ def select() -> list[dict]:
     specs = {s["id"]: s for s in themes["themes"]}
     caps = {s["id"]: s.get("take", 200) for s in themes["themes"]}
     taken_per_theme: dict[str, int] = {}
+    # perCountry: at most this many places per country for a theme, so one country with
+    # thousands of items (water towers in the Netherlands) does not fill the whole topic.
+    per_country: dict[tuple[str, str], int] = {}
 
     chosen = []
     for c in candidates:
@@ -294,15 +324,20 @@ def select() -> list[dict]:
                or c["label"] in specs[t].get("exclude", []) for t in c["themes"]):
             continue
         lat, lon = round(c["lat"], 6), round(c["lon"], 6)
+        if any(specs[t].get("requireCountry") for t in c["themes"]) and not c["iso"]:
+            continue  # e.g. a wreck far out at sea, with no country
         if not in_bounds(WORLD, lat, lon):
             continue
         file = urllib.parse.unquote(c["sourceUrl"].split("File:", 1)[1])
-        if file in taken_files or any(distance_km((lat, lon), p) < 0.3 for p in points):
+        # allowNear: a well-known place next to an existing one (a palace in an old town).
+        near_ok = any(c["label"] in specs[t].get("allowNear", []) for t in c["themes"])
+        if file in taken_files or (not near_ok and any(distance_km((lat, lon), p) < 0.3 for p in points)):
             continue
         # The same name within 50 km is the same place (a lake, falls or park is wide).
         if any(t == c["label"].lower() and distance_km((lat, lon), (a, b)) < 50 for t, a, b in titled):
             continue
-        themes_left = [t for t in c["themes"] if taken_per_theme.get(t, 0) < caps[t]]
+        themes_left = [t for t in c["themes"] if taken_per_theme.get(t, 0) < caps[t]
+                       and per_country.get((t, c["iso"]), 0) < specs[t].get("perCountry", 10**6)]
         if not themes_left:
             continue
         region = region_of(lat, lon)
@@ -323,7 +358,12 @@ def select() -> list[dict]:
         for t in wanted:
             if t not in place_topics and in_bounds(topics[t]["bounds"], lat, lon):
                 place_topics.append(t)
-        base = slug(c["label"])
+        if not any(t in place_topics for x in c["themes"] for t in theme_topics[x]):
+            continue  # outside every theme topic's bounds (e.g. Svalbard for a mainland topic)
+        title = swedish_title(c["label"], [specs[t] for t in c["themes"]])
+        if not title:
+            continue
+        base = slug(title)
         pid = base
         if pid in taken_ids:
             pid = f"{base}-{c['iso'].lower()}" if c["iso"] else base
@@ -335,8 +375,9 @@ def select() -> list[dict]:
         titled.append((c["label"].lower(), lat, lon))
         for t in c["themes"]:
             taken_per_theme[t] = taken_per_theme.get(t, 0) + 1
+            per_country[(t, c["iso"])] = per_country.get((t, c["iso"]), 0) + 1
         place = {
-            "id": pid, "title": c["label"], "lat": lat, "lon": lon, "topics": place_topics,
+            "id": pid, "title": title, "lat": lat, "lon": lon, "topics": place_topics,
             **({"country": c["iso"]} if c["iso"] and re.fullmatch(r"[A-Z]{2}", c["iso"]) else {}),
             "image": f"images/{pid}.jpg", "author": c["author"], "license": c["license"],
             **({"licenseUrl": c["licenseUrl"]} if c["licenseUrl"] and c["licenseUrl"].startswith("http") else {}),

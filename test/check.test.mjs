@@ -67,6 +67,16 @@ test('a topic with fewer than 100 places is reported', () => {
   assert.match(checkContent(content, always).join('\n'), /has 99 places, needs at least 100/);
 });
 
+test('a small topic needs only its own minimum, and is reported below it', () => {
+  const content = sample();
+  content.topics[1].id = 'vrak';
+  for (const p of content.places) p.topics = p.topics.map((t) => (t === 'test' ? 'vrak' : t));
+  content.places.splice(40);
+  assert.doesNotMatch(checkContent(content, always).join('\n'), /topic vrak: has/);
+  content.places.pop();
+  assert.match(checkContent(content, always).join('\n'), /topic vrak: has 39 places, needs at least 40/);
+});
+
 test('a topic without bounds, or a place outside them, is reported', () => {
   const content = sample();
   content.places[0].lat = 65;

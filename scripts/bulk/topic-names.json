@@ -206,5 +206,53 @@
   "de": "Stockholm",
   "da": "Stockholm",
   "is": "Stokkhólmur"
+ },
+ "svenska-slott": {
+  "en": "Swedish castles",
+  "no": "Svenske slott",
+  "fi": "Ruotsin linnat",
+  "de": "Schwedische Schlösser",
+  "da": "Svenske slotte",
+  "is": "Sænskar hallir"
+ },
+ "norge": {
+  "en": "Beautiful places in Norway",
+  "no": "Vakre steder i Norge",
+  "fi": "Norjan kauniit paikat",
+  "de": "Schöne Orte in Norwegen",
+  "da": "Smukke steder i Norge",
+  "is": "Fallegir staðir í Noregi"
+ },
+ "ol": {
+  "en": "Beer around the world",
+  "no": "Øl verden rundt",
+  "fi": "Oluita maailmalta",
+  "de": "Bier aus aller Welt",
+  "da": "Øl verden rundt",
+  "is": "Bjór um allan heim"
+ },
+ "bilmarken": {
+  "en": "Car brands around the world",
+  "no": "Bilmerker verden over",
+  "fi": "Automerkit ympäri maailmaa",
+  "de": "Automarken aus aller Welt",
+  "da": "Bilmærker verden over",
+  "is": "Bílategundir um allan heim"
+ },
+ "vrak": {
+  "en": "Wrecks in the landscape",
+  "no": "Vrak i landskapet",
+  "fi": "Hylyt maisemassa",
+  "de": "Wracks in der Landschaft",
+  "da": "Vrag i landskabet",
+  "is": "Flök í landslaginu"
+ },
+ "vattentorn": {
+  "en": "Water towers with character",
+  "no": "Vanntårn med karakter",
+  "fi": "Persoonalliset vesitornit",
+  "de": "Wassertürme mit Charakter",
+  "da": "Vandtårne med karakter",
+  "is": "Vatnsturnar með karakter"
  }
 }

@@ -3140,5 +3140,1464 @@
  },
  "mortsjon": {
   "en": "Mörtsjön"
+ },
+ "toyota": {
+  "en": "Toyota (Toyota)",
+  "no": "Toyota Motor Corporation (Toyota)",
+  "de": "Toyota (Toyota)",
+  "da": "Toyota Motor (Toyota)"
+ },
+ "volkswagen": {
+  "en": "Volkswagen (Wolfsburg)"
+ },
+ "bmw": {
+  "en": "BMW (Munich)",
+  "de": "BMW (München)"
+ },
+ "ford-motor-company": {
+  "en": "Ford Motor Company (Dearborn)",
+  "de": "Ford (Dearborn)"
+ },
+ "renault": {
+  "en": "Renault (Boulogne-Billancourt)",
+  "no": "Renault (Boulogne-Billancourt)",
+  "fi": "Renault (Boulogne-Billancourt)",
+  "de": "Renault (Boulogne-Billancourt)",
+  "da": "Renault (Boulogne-Billancourt)",
+  "is": "Renault (Boulogne-Billancourt)"
+ },
+ "honda": {
+  "en": "Honda (Hamamatsu)",
+  "no": "Honda (Hamamatsu)",
+  "fi": "Honda (Hamamatsu)",
+  "de": "Honda (Hamamatsu)",
+  "da": "Honda (Hamamatsu)"
+ },
+ "donkervoort": {
+  "en": "Donkervoort (Lelystad)",
+  "no": "Donkervoort (Lelystad)",
+  "fi": "Donkervoort (Lelystad)",
+  "de": "Donkervoort (Lelystad)",
+  "da": "Donkervoort (Lelystad)"
+ },
+ "ferrari": {
+  "en": "Ferrari (Maranello)",
+  "no": "Ferrari (Maranello)",
+  "fi": "Ferrari (Maranello)",
+  "de": "Ferrari (Maranello)",
+  "da": "Ferrari (Maranello)",
+  "is": "Ferrari (Maranello)"
+ },
+ "porsche": {
+  "en": "Porsche (Stuttgart)",
+  "no": "Porsche (Stuttgart)",
+  "fi": "Porsche (Stuttgart)",
+  "de": "Porsche (Stuttgart)",
+  "da": "Porsche (Stuttgart)",
+  "is": "Porsche (Stuttgart)"
+ },
+ "nissan": {
+  "en": "Nissan (Yokohama)",
+  "no": "Nissan (Yokohama)",
+  "fi": "Nissan (Jokohama)",
+  "de": "Nissan (Yokohama)",
+  "da": "Nissan Motor (Yokohama)"
+ },
+ "general-motors": {
+  "en": "General Motors (Detroit)",
+  "no": "General Motors (Detroit)",
+  "fi": "General Motors (Detroit)",
+  "de": "General Motors (Detroit)",
+  "da": "General Motors (Detroit)",
+  "is": "General Motors (Detroit)"
+ },
+ "fiat": {
+  "en": "Fiat (Turin)",
+  "no": "Fiat (Torino)",
+  "fi": "Fiat (Torino)",
+  "de": "Fiat (Turin)",
+  "da": "Fiat (Torino)"
+ },
+ "opel": {
+  "en": "Opel (Rüsselsheim am Main)",
+  "no": "Opel (Rüsselsheim am Main)",
+  "fi": "Opel (Rüsselsheim)",
+  "de": "Opel (Rüsselsheim am Main)",
+  "da": "Opel (Rüsselsheim)",
+  "is": "Opel (Rüsselsheim am Main)"
+ },
+ "lamborghini": {
+  "en": "Lamborghini (Sant'Agata Bolognese)",
+  "no": "Lamborghini (Sant'Agata Bolognese)",
+  "fi": "Lamborghini (Sant’Agata Bolognese)",
+  "de": "Lamborghini (Sant’Agata Bolognese)",
+  "da": "Lamborghini (Sant'Agata Bolognese)",
+  "is": "Lamborghini (Sant'Agata Bolognese)"
+ },
+ "suzuki-motor-corporation": {
+  "en": "Suzuki Motor Corporation (Hamamatsu)"
+ },
+ "mazda": {
+  "en": "Mazda (Fuchū-chō)",
+  "no": "Mazda (Fuchū-chō)",
+  "fi": "Mazda (Fuchū-chō)",
+  "de": "Mazda (Fuchū)",
+  "da": "Mazda (Fuchū-chō)",
+  "is": "Mazda (Fuchū-chō)"
+ },
+ "skoda-auto": {
+  "en": "Škoda Auto (Plzeň)",
+  "no": "Škoda Auto (Plzeň)",
+  "fi": "Škoda Auto (Plzeň)",
+  "de": "Škoda Auto (Pilsen)",
+  "da": "Škoda Auto (Plzeň)",
+  "is": "Škoda Auto (Plzeň)"
+ },
+ "hyundai-motor-company": {
+  "en": "Hyundai Motor Company (Seoul)",
+  "no": "Hyundai Motor Company (Seoul)",
+  "fi": "Hyundai Motor Company (Soul)",
+  "de": "Hyundai (Seoul)",
+  "da": "Hyundai Motor (Seoul)"
+ },
+ "jaguar": {
+  "en": "Jaguar Cars (Coventry)",
+  "no": "Jaguar (Coventry)",
+  "fi": "Jaguar (Coventry)"
+ },
+ "aston-martin": {
+  "en": "Aston Martin Lagonda (London)",
+  "no": "Aston Martin (London)",
+  "fi": "Aston Martin (Lontoo)",
+  "de": "Aston Martin Lagonda (London)",
+  "da": "Aston Martin (London)"
+ },
+ "cadillac": {
+  "en": "Cadillac (Detroit)",
+  "no": "Cadillac (Detroit)",
+  "fi": "Cadillac (Detroit)",
+  "de": "Cadillac (Detroit)"
+ },
+ "maserati": {
+  "en": "Maserati (Bologna)",
+  "no": "Maserati (Bologna)",
+  "fi": "Maserati (Bologna)",
+  "de": "Maserati (Bologna)",
+  "da": "Maserati (Bologna)"
+ },
+ "rolls-royce-motor-cars": {
+  "en": "Rolls-Royce Motor Cars (Chichester)",
+  "no": "Rolls-Royce Motor Cars (Chichester)",
+  "fi": "Rolls-Royce (Chichester)",
+  "de": "Rolls-Royce Motor Cars (Chichester)",
+  "da": "Rolls-Royce (Chichester)"
+ },
+ "mitsubishi-motors": {
+  "en": "Mitsubishi Motors (Tokyo)",
+  "no": "Mitsubishi Motors Corporation (Tokyo)",
+  "fi": "Mitsubishi Motors (Tokio)",
+  "de": "Mitsubishi Motors (Tokio)",
+  "da": "Mitsubishi Motors (Tokyo)"
+ },
+ "lexus": {
+  "en": "Lexus (Aichi Prefecture)",
+  "no": "Lexus (Aichi prefektur)",
+  "fi": "Lexus (Aichin prefektuuri)",
+  "de": "Lexus (Präfektur Aichi)",
+  "da": "Lexus (Aichi-præfekturet)"
+ },
+ "buick": {
+  "en": "Buick (Flint)",
+  "no": "Buick (Flint)",
+  "fi": "Buick (Flint)",
+  "de": "Buick (Flint)",
+  "da": "Buick (Flint)"
+ },
+ "dodge": {
+  "en": "Dodge (Detroit)",
+  "no": "Dodge (Detroit)",
+  "fi": "Dodge (Detroit)",
+  "de": "Dodge (Detroit)",
+  "da": "Dodge (Detroit)"
+ },
+ "automobile-dacia": {
+  "en": "Dacia (Mioveni)",
+  "no": "Dacia (Mioveni)",
+  "fi": "Dacia (Mioveni)",
+  "de": "Dacia (Mioveni)",
+  "da": "Automobile Dacia (Mioveni)"
+ },
+ "isuzu": {
+  "en": "Isuzu (Tokyo)",
+  "no": "Isuzu (Tokyo)",
+  "fi": "Isuzu (Tokio)",
+  "de": "Isuzu (Tokio)",
+  "da": "Isuzu (Tokyo)"
+ },
+ "vaz": {
+  "en": "AvtoVAZ (Tolyatti)",
+  "no": "VAZ (Toljatti)",
+  "fi": "AvtoVAZ (Toljatti)",
+  "de": "AwtoWAS (Toljatti)"
+ },
+ "smart": {
+  "en": "Smart (Biel/Bienne)",
+  "no": "Smart (Biel/Bienne)",
+  "fi": "Smart (Biel/Bienne)",
+  "de": "Smart (Biel/Bienne)",
+  "da": "Smart (Biel/Bienne)"
+ },
+ "daihatsu": {
+  "en": "Daihatsu (Osaka)",
+  "no": "Daihatsu (Osaka)",
+  "fi": "Daihatsu (Osaka)",
+  "de": "Daihatsu (Osaka)",
+  "da": "Daihatsu (Osaka)"
+ },
+ "holden": {
+  "en": "Holden (Port Melbourne)",
+  "no": "Holden (Port Melbourne)",
+  "fi": "Holden (Port Melbourne)",
+  "de": "Holden (Port Melbourne)",
+  "da": "Holden (Port Melbourne)"
+ },
+ "saab-automobile": {
+  "en": "Saab Automobile (Linköping)",
+  "no": "SAAB (Linköping)",
+  "fi": "Saab (Linköping)",
+  "de": "Saab Automobile (Linköping)",
+  "da": "Saab Automobile (Linköping)"
+ },
+ "borgward": {
+  "en": "Borgward (Bremen)",
+  "no": "Borgward (Bremen)",
+  "fi": "Borgward (Bremen)",
+  "de": "Borgward (Bremen)"
+ },
+ "alpine": {
+  "en": "Alpine (Dieppe)",
+  "no": "Alpine (Dieppe)",
+  "fi": "Alpine (Dieppe)",
+  "de": "Alpine (Dieppe)",
+  "da": "Alpine (Dieppe)"
+ },
+ "daf": {
+  "en": "DAF (Eindhoven)",
+  "no": "DAF (Eindhoven)",
+  "fi": "DAF (Eindhoven)",
+  "de": "DAF (Eindhoven)"
+ },
+ "amo-zil": {
+  "en": "ZiL (Moscow)",
+  "no": "Zil (Moskva)",
+  "fi": "ZIL (Moskova)",
+  "de": "Sawod imeni Lichatschowa (Moskau)",
+  "da": "ZIL (Moskva)"
+ },
+ "pagani": {
+  "en": "Pagani Automobili (San Cesario sul Panaro)",
+  "no": "Pagani (San Cesario sul Panaro)",
+  "fi": "Pagani (San Cesario sul Panaro)",
+  "de": "Pagani Automobili (San Cesario sul Panaro)",
+  "da": "Pagani (San Cesario sul Panaro)"
+ },
+ "mahindra": {
+  "en": "Mahindra & Mahindra (Ludhiana)",
+  "no": "Mahindra (Ludhiana)",
+  "fi": "Mahindra & Mahindra (Ludhiana)",
+  "de": "Mahindra & Mahindra Limited (Ludhiana)",
+  "da": "Mahindra & Mahindra (Ludhiana)"
+ },
+ "corona": {
+  "en": "Corona (Mexico City)",
+  "no": "Corona Extra (Mexico by)",
+  "fi": "Corona (México)",
+  "de": "Corona (Mexiko-Stadt)",
+  "da": "Corona (Mexico City)"
+ },
+ "pilsner-urquell": {
+  "en": "Pilsner Urquell (Plzeň)",
+  "no": "Pilsner Urquell (Plzeň)",
+  "fi": "Pilsner Urquell (Plzeň)",
+  "de": "Pilsner Urquell (Pilsen)",
+  "da": "Pilsner Urquell (Plzeň)"
+ },
+ "nsu-motorenwerke-ag": {
+  "en": "NSU Motorenwerke (Neckarsulm)",
+  "no": "NSU Motorenwerke (Neckarsulm)",
+  "fi": "NSU (Neckarsulm)",
+  "de": "NSU Motorenwerke (Neckarsulm)"
+ },
+ "chery": {
+  "en": "Chery (Wuhu)",
+  "no": "Chery (Wuhu)",
+  "fi": "Chery (Wuhu)",
+  "de": "Chery Automobile (Wuhu)",
+  "da": "Chery (Wuhu)"
+ },
+ "studebaker": {
+  "en": "Studebaker (South Bend)",
+  "no": "Studebaker (South Bend)",
+  "fi": "Studebaker (South Bend)",
+  "de": "Studebaker (South Bend)",
+  "da": "Studebaker (South Bend)"
+ },
+ "auto-union": {
+  "en": "Auto Union (Chemnitz)",
+  "no": "Auto Union (Chemnitz)",
+  "fi": "Auto Union (Chemnitz)",
+  "de": "Auto Union AG (Chemnitz)",
+  "da": "Auto Union (Chemnitz)"
+ },
+ "oldsmobile": {
+  "en": "Oldsmobile (Lansing)",
+  "no": "Oldsmobile (Lansing)",
+  "fi": "Oldsmobile (Lansing)",
+  "de": "Oldsmobile (Lansing)"
+ },
+ "uaz": {
+  "en": "UAZ (Ulyanovsk)",
+  "fi": "UAZ (Uljanovsk)",
+  "de": "Uljanowski Awtomobilny Sawod (Uljanowsk)"
+ },
+ "proton": {
+  "en": "Proton (Shah Alam)",
+  "no": "Proton (Shah Alam)",
+  "fi": "Proton (Shah Alam)",
+  "de": "Proton (Shah Alam)",
+  "da": "Proton (Shah Alam)"
+ },
+ "maruti-suzuki": {
+  "en": "Maruti Suzuki (Gurgaon)",
+  "no": "Maruti (Gurgaon)",
+  "fi": "Maruti Suzuki (Gurgaon)",
+  "de": "Maruti Suzuki India (Gurugram)"
+ },
+ "changan-automobile": {
+  "en": "Changan Automobile (Chongqing)",
+  "no": "Changan (Chongqing)",
+  "fi": "Changan Automobile (Chongqing)",
+  "de": "Changan Automobile (Chongqing)",
+  "da": "Changan Automobile (Chongqing)"
+ },
+ "austin-motor-company": {
+  "no": "Austin (Birmingham)",
+  "fi": "Austin Motor Company (Birmingham)",
+  "de": "Austin Motor Company (Birmingham)",
+  "da": "Austin (Birmingham)"
+ },
+ "xpeng": {
+  "en": "XPeng (Guangzhou)",
+  "no": "XPeng (Guangzhou)",
+  "fi": "Xpeng (Kanton)",
+  "de": "Xpeng (Guangzhou)",
+  "da": "Xpeng (Guangzhou)"
+ },
+ "stella-artois": {
+  "en": "Stella Artois (Belgium)",
+  "no": "Stella Artois (Belgia)",
+  "fi": "Stella Artois (Belgia)",
+  "de": "Stella Artois (Belgien)",
+  "da": "Stella Artois (Belgien)"
+ },
+ "nio": {
+  "en": "Nio Inc. (Shanghai)",
+  "no": "NIO (Shanghai)",
+  "fi": "Nio (Shanghai)",
+  "de": "Nio (Shanghai)"
+ },
+ "packard": {
+  "en": "Packard (Warren)",
+  "no": "Packard (Warren)",
+  "fi": "Packard (Warren)",
+  "de": "Packard (Warren)",
+  "da": "Packard (Warren)"
+ },
+ "subaru-corporation": {
+  "en": "Subaru Corporation (Shibuya)",
+  "no": "Subaru Corporation (Shibuya)",
+  "de": "Subaru Corporation (Shibuya)",
+  "da": "Subaru Corporation (Shibuya)"
+ },
+ "spyker": {
+  "en": "Spyker Cars (Zeewolde)",
+  "fi": "Spyker Cars (Zeewolde)",
+  "de": "Spyker Cars (Zeewolde)",
+  "da": "Spyker Cars (Zeewolde)"
+ },
+ "rimac-automobili": {
+  "en": "Rimac Automobili (Sveta Nedelja)",
+  "fi": "Rimac (Sveta Nedelja)",
+  "de": "Rimac Automobili (Sveta Nedelja)"
+ },
+ "zeekr": {
+  "en": "Zeekr (Ningbo)",
+  "no": "Zeekr (Ningbo)",
+  "fi": "Zeekr (Ningbo)",
+  "de": "Zeekr (Ningbo)"
+ },
+ "lambic": {
+  "en": "Lambic (Belgium)",
+  "no": "Lambic (Belgia)",
+  "fi": "Lambic (Belgia)",
+  "de": "Lambic (Belgien)",
+  "da": "Lambic (Belgien)"
+ },
+ "heineken": {
+  "en": "Heineken (Amsterdam)",
+  "de": "Heineken (Amsterdam)"
+ },
+ "british-motor-corporation": {
+  "en": "British Motor Corporation (Birmingham)",
+  "fi": "British Motor Corporation (Birmingham)",
+  "de": "British Motor Corporation (Birmingham)",
+  "da": "British Motor Corporation (Birmingham)"
+ },
+ "caterham": {
+  "en": "Caterham Cars (Crawley)",
+  "no": "Caterham (Crawley)",
+  "de": "Caterham Cars (Crawley)"
+ },
+ "alpina": {
+  "en": "Alpina (Buchloe)",
+  "no": "Alpina (Buchloe)",
+  "fi": "Alpina (Buchloe)",
+  "de": "Alpina (Buchloe)",
+  "da": "Alpina (Buchloe)"
+ },
+ "daimler-motor-company": {
+  "en": "Daimler Company (Coventry)",
+  "no": "Daimler Motor Company (Coventry)",
+  "fi": "Daimler Company (Coventry)",
+  "de": "Daimler (Coventry)"
+ },
+ "panhard": {
+  "en": "Panhard (Paris)",
+  "no": "Panhard (Paris)",
+  "fi": "Panhard (Pariisi)",
+  "de": "Panhard (Paris)"
+ },
+ "zaz": {
+  "en": "ZAZ (Zaporizhzhia)",
+  "no": "ZAZ (Zaporizjzja)",
+  "fi": "ZAZ (Zaporižžja)",
+  "de": "Saporisky Awtomobilebudiwny Sawod (Saporischschja)",
+  "da": "ZAZ (Zaporizjzja)"
+ },
+ "morgan-motor-company": {
+  "en": "Morgan Motor Company (Malvern)",
+  "no": "Morgan Motor Company (Malvern)",
+  "fi": "Morgan Motor Company (Malvern)",
+  "de": "Morgan Motor (Malvern)",
+  "da": "Morgan Motor Company (Malvern)"
+ },
+ "jac-motors": {
+  "en": "JAC Group (Hefei)",
+  "no": "JAC (Hefei)",
+  "de": "Anhui Jianghuai Automobile (Hefei)",
+  "da": "JAC Motors (Hefei)"
+ },
+ "triumph": {
+  "en": "Triumph (Coventry)",
+  "no": "Triumph (Coventry)",
+  "fi": "Triumph (Coventry)",
+  "de": "Triumph (Coventry)",
+  "da": "Triumph Motor Company (Coventry)"
+ },
+ "genesis-motor": {
+  "en": "Genesis Motor (Seoul)",
+  "no": "Genesis Motors (Seoul)",
+  "fi": "Genesis Motors (Soul)",
+  "de": "Genesis Motor (Seoul)"
+ },
+ "leapmotor": {
+  "en": "Leapmotor (Hangzhou)",
+  "fi": "Leapmotor (Hangzhou)",
+  "de": "Leapmotor (Hangzhou)"
+ },
+ "jupiler": {
+  "en": "Jupiler (Belgium)",
+  "fi": "Jupiler (Belgia)",
+  "de": "Jupiler (Belgien)"
+ },
+ "leffe": {
+  "en": "Leffe (Belgium)",
+  "no": "Leffe (Belgia)",
+  "fi": "Leffe (Belgia)",
+  "de": "Leffe (Belgien)",
+  "da": "Leffe (Belgien)"
+ },
+ "adler": {
+  "en": "Adler (Frankfurt)",
+  "de": "Adlerwerke vorm. H. Kleyer (Frankfurt am Main)"
+ },
+ "brilliance-china-auto": {
+  "en": "Brilliance Auto (Shenyang)",
+  "no": "Brilliance China Auto (Shenyang)",
+  "fi": "Brilliance China Automotive (Shenyang)",
+  "de": "Brilliance China Auto (Shenyang)",
+  "da": "Brilliance China Auto (Shenyang)"
+ },
+ "hudson-motor-car-company": {
+  "en": "Hudson Motor Car Company (Detroit)",
+  "no": "Hudson Motor Car Company (Detroit)",
+  "fi": "Hudson Motor Car Company (Detroit)",
+  "de": "Hudson Motor Car Co. (Detroit)"
+ },
+ "hindustan-motors": {
+  "en": "Hindustan Motors (Kolkata)",
+  "no": "Hindustan (Kolkata)",
+  "de": "Hindustan Motors (Kolkata)"
+ },
+ "kriek": {
+  "en": "Kriek (Belgium)",
+  "no": "Kriek (Belgia)",
+  "de": "Kriek (Belgien)"
+ },
+ "bristol-cars": {
+  "en": "Bristol Cars (Filton)",
+  "no": "Bristol (Filton)",
+  "fi": "Bristol (Filton)",
+  "de": "Bristol Cars (Filton)",
+  "da": "Bristol Cars (Filton)"
+ },
+ "tofas": {
+  "en": "Tofaş (Istanbul)",
+  "fi": "Tofaş (Istanbul)",
+  "de": "Tofaş (Istanbul)",
+  "da": "Tofaş (Istanbul)"
+ },
+ "lucid-motors": {
+  "en": "Lucid Motors (Newark)",
+  "de": "Lucid Motors (Newark)"
+ },
+ "mitsuoka-motor": {
+  "en": "Mitsuoka Motor (Toyama)",
+  "no": "Mitsuoka (Toyama)",
+  "de": "Mitsuoka Jidōsha (Toyama)",
+  "da": "Mitsuoka (Toyama)"
+ },
+ "duesenberg": {
+  "en": "Duesenberg (Saint Paul)",
+  "no": "Duesenberg (Saint Paul)",
+  "fi": "Duesenberg (Saint Paul)",
+  "de": "Duesenberg (Saint Paul)"
+ },
+ "ac-cars": {
+  "en": "AC Cars (West Norwood)",
+  "no": "AC Cars (West Norwood)",
+  "fi": "AC (West Norwood)",
+  "de": "AC Cars (West Norwood)"
+ },
+ "ariel": {
+  "en": "Ariel Motor Company (Crewkerne)",
+  "fi": "Ariel Motor Company (Crewkerne)",
+  "de": "Ariel (Crewkerne)"
+ },
+ "mg-motor": {
+  "en": "MG Motor (Longbridge)",
+  "no": "MG Motor (Longbridge)",
+  "de": "MG Motor (Longbridge)"
+ },
+ "isotta-fraschini": {
+  "en": "Isotta Fraschini (Milan)",
+  "no": "Isotta-Fraschini (Milano)",
+  "fi": "Isotta Fraschini (Milano)",
+  "de": "Isotta Fraschini (Mailand)"
+ },
+ "wolseley": {
+  "en": "Wolseley Motor Company (Birmingham)",
+  "no": "Wolseley (Birmingham)",
+  "fi": "Wolseley (Birmingham)",
+  "de": "Wolseley Motor Company (Birmingham)",
+  "da": "Wolseley Motors (Birmingham)"
+ },
+ "reo": {
+  "en": "REO Motor Car Company (Lansing)",
+  "no": "Reo Motor Truck Co (Lansing)",
+  "fi": "REO (Lansing)",
+  "de": "REO Motor Car Company (Lansing)",
+  "da": "Reo (Lansing)"
+ },
+ "alvis": {
+  "en": "Alvis Car and Engineering Company Ltd (Coventry)",
+  "no": "Alvis (Coventry)",
+  "de": "Alvis Cars (Coventry)"
+ },
+ "ruf": {
+  "en": "Ruf Automobile (Pfaffenhausen)",
+  "no": "Ruf (Pfaffenhausen)",
+  "fi": "RUF (Pfaffenhausen)",
+  "de": "Ruf Automobile (Pfaffenhausen)",
+  "da": "Ruf Automobile (Pfaffenhausen)"
+ },
+ "saipa": {
+  "en": "Saipa (Tehran)",
+  "de": "Société Anonyme Iranienne de Production Automobile (Teheran)"
+ },
+ "ascari": {
+  "en": "Ascari Cars (Banbury)",
+  "no": "Ascari (Banbury)",
+  "de": "Ascari Cars (Banbury)"
+ },
+ "hafei-motor-co": {
+  "en": "Hafei Motor Co. (Harbin)",
+  "de": "Harbin Hafei Automobile (Harbin)",
+  "da": "Hafei (Harbin)"
+ },
+ "luaz": {
+  "en": "LuAZ (Lutsk)",
+  "no": "LuAZ (Lutsk)",
+  "de": "LuAS (Luzk)"
+ },
+ "humber": {
+  "en": "Humber Limited (Kingston upon Hull)",
+  "no": "Humber (Kingston upon Hull)",
+  "fi": "Humber Humberette (Kingston upon Hull)",
+  "de": "Humber (Kingston upon Hull)"
+ },
+ "geely-automobile": {
+  "en": "Geely Auto (Taizhou)",
+  "no": "Geely Automobile (Taizhou)",
+  "de": "Geely Automobile (Taizhou)"
+ },
+ "armstrong-siddeley": {
+  "en": "Armstrong Siddeley (Coventry)",
+  "no": "Armstrong Siddeley (Coventry)",
+  "fi": "Armstrong Siddeley (Coventry)",
+  "de": "Armstrong Siddeley (Coventry)"
+ },
+ "panoz": {
+  "en": "Panoz Auto Development (Hoschton)",
+  "fi": "Panoz (Hoschton)",
+  "de": "Panoz Auto Development (Hoschton)"
+ },
+ "shelby": {
+  "en": "Carroll Shelby International (Enterprise)",
+  "fi": "Shelby (Enterprise)",
+  "de": "Carroll Shelby International (Enterprise)"
+ },
+ "emw": {
+  "en": "Eisenacher Motorenwerk (Eisenach)",
+  "no": "Eisenacher Motorenwerk (Eisenach)",
+  "fi": "Eisenacher Motorenwerk (Eisenach)",
+  "de": "Eisenacher Motorenwerk (Eisenach)"
+ },
+ "daewoo-motors": {
+  "en": "Daewoo Motors (Incheon)",
+  "de": "Daewoo Motors (Incheon)"
+ },
+ "pierce-arrow": {
+  "en": "Pierce-Arrow (Buffalo)",
+  "no": "Pierce-Arrow (Buffalo)",
+  "fi": "Pierce-Arrow (Buffalo)",
+  "de": "Pierce-Arrow (Buffalo)"
+ },
+ "zx-auto": {
+  "en": "ZX Auto (Baoding)",
+  "de": "Hebei Zhongxing Automobile Company (Baoding)"
+ },
+ "amphicar": {
+  "en": "Amphicar (Berlin)",
+  "no": "Amphicar (Berlin)",
+  "fi": "Amphicar (Berliini)",
+  "de": "Amphicar (Berlin)"
+ },
+ "fabryka-samochodow-maolitrazowych": {
+  "en": "Fabryka Samochodów Małolitrażowych (Bielsko-Biała)",
+  "fi": "Fabryka Samochodów Małolitrażowych (Bielsko-Biała)",
+  "de": "Fabryka Samochodów Małolitrażowych (Bielitz-Biala)",
+  "da": "Fabryka Samochodów Małolitrażowych (Bielsko-Biała)"
+ },
+ "itala-bilmarke": {
+  "en": "Itala (Turin)",
+  "no": "Itala (Torino)",
+  "fi": "Itala (Torino)",
+  "de": "Itala (Turin)"
+ },
+ "goliath": {
+  "en": "Goliath (Bremen)",
+  "no": "Goliath (Bremen)",
+  "fi": "Goliath (Bremen)",
+  "de": "Goliath (Bremen)"
+ },
+ "monteverdi": {
+  "en": "Monteverdi (Binningen)",
+  "no": "Monteverdi (Binningen)",
+  "de": "Monteverdi (Binningen)"
+ },
+ "gillet": {
+  "en": "Gillet (Gembloux)",
+  "no": "Gillet (Gembloux)",
+  "fi": "Gillet (Gembloux)",
+  "de": "Automobiles Gillet (Gembloux)",
+  "da": "Gillet Automobiles (Gembloux)"
+ },
+ "facel-vega": {
+  "en": "Facel Vega (Paris)",
+  "no": "Facel Vega (Paris)",
+  "fi": "Facel (Pariisi)",
+  "de": "Facel (Paris)"
+ },
+ "imperia": {
+  "en": "Imperia (Liège)",
+  "de": "Automobiles Imperia (Lüttich)",
+  "da": "Imperia (Liège)"
+ },
+ "baw": {
+  "en": "BAW (Beijing)",
+  "de": "Beijing Automobile Works (Peking)",
+  "da": "Beijing Automobile Works (Beijing)"
+ },
+ "austin-healey": {
+  "en": "Austin-Healey (Longbridge)",
+  "no": "Austin-Healey (Longbridge)",
+  "de": "Austin-Healey (Longbridge)",
+  "da": "Austin-Healey (Longbridge)"
+ },
+ "sunbeam": {
+  "en": "Sunbeam (Wolverhampton)",
+  "no": "Sunbeam (Wolverhampton)",
+  "fi": "Sunbeam (automerkki) (Wolverhampton)",
+  "de": "Sunbeam (Wolverhampton)"
+ },
+ "willys": {
+  "en": "Willys (Toledo)",
+  "no": "Willys (Toledo)",
+  "fi": "Willys (Toledo)",
+  "de": "Willys-Overland (Toledo)"
+ },
+ "hillman-bilmarke": {
+  "en": "Hillman (Ryton-on-Dunsmore)",
+  "no": "Hillman (Ryton-on-Dunsmore)",
+  "fi": "Hillman (Ryton-on-Dunsmore)",
+  "de": "Hillman (Ryton-on-Dunsmore)"
+ },
+ "marcos": {
+  "en": "Marcos Engineering (Luton)",
+  "no": "Marcos (Luton)",
+  "de": "Marcos Cars (Luton)"
+ },
+ "kaiser-motors": {
+  "en": "Kaiser Motors (Ypsilanti)",
+  "no": "Kaiser (Ypsilanti)",
+  "fi": "Kaiser (Ypsilanti)",
+  "de": "Kaiser Motors (Ypsilanti)"
+ },
+ "aurus": {
+  "en": "Aurus (Moscow)",
+  "no": "Aurus (Moskva)",
+  "fi": "Aurus (Moskova)"
+ },
+ "reliant": {
+  "en": "Reliant (Tamworth)",
+  "no": "Reliant (Tamworth)",
+  "fi": "Reliant (Tamworth)",
+  "de": "Reliant (Tamworth)"
+ },
+ "nagant": {
+  "en": "Nagant (Liège)",
+  "no": "Fabrique d'armes Émile et Léon Nagant (Liège)",
+  "de": "Nagant Frères (Lüttich)",
+  "da": "Nagant (Liège)"
+ },
+ "iso-rivolta": {
+  "en": "Iso Rivolta (Genoa)",
+  "no": "Iso Rivolta (Genova)",
+  "fi": "Iso (Genova)",
+  "de": "Iso Rivolta (Genua)"
+ },
+ "lanchester-motor-company": {
+  "en": "Lanchester Motor Company (Birmingham)",
+  "no": "Lanchester Motor Company (Birmingham)",
+  "fi": "Lanchester Motor Company (Birmingham)",
+  "de": "Lanchester Motor Company (Birmingham)"
+ },
+ "laraki": {
+  "en": "Laraki (Casablanca)",
+  "de": "Laraki (Casablanca)"
+ },
+ "standard-motor-company": {
+  "en": "Standard Motor Company (Coventry)",
+  "fi": "Standard Motor (Coventry)",
+  "de": "Standard Motor Company (Coventry)"
+ },
+ "soueast": {
+  "en": "Soueast (Fuzhou)",
+  "de": "Soueast (Fuzhou)"
+ },
+ "piech-automotive": {
+  "en": "Piëch Automotive (Zurich)",
+  "de": "Piëch Automotive (Zürich)"
+ },
+ "red-stripe": {
+  "en": "Red Stripe (Kingston)",
+  "no": "Red Stripe (Kingston)",
+  "fi": "Red Stripe (Kingston)"
+ },
+ "la-trappe": {
+  "en": "La Trappe (Berkel-Enschot)",
+  "no": "Bierbrouwerij de Koningshoeven (Berkel-Enschot)",
+  "de": "La Trappe (Berkel-Enschot)"
+ },
+ "china-south-industries-group": {
+  "en": "China South Industries Group (Beijing)",
+  "fi": "China South Industries Group (Peking)",
+  "de": "China South Industries Group (Peking)",
+  "da": "China South Industries Group (Beijing)"
+ },
+ "sagres-ol": {
+  "en": "Sagres beer (Vila Franca de Xira)",
+  "fi": "Sagres (olut) (Vila Franca de Xira)",
+  "de": "Sagres (Biermarke) (Vila Franca de Xira)"
+ },
+ "hqm-sachsenring-gmbh": {
+  "en": "HQM Sachsenring GmbH (Zwickau)",
+  "de": "Sachsenring (Zwickau)"
+ },
+ "allard": {
+  "en": "Allard Motor Company (Clapham)",
+  "no": "Allard (Clapham)",
+  "fi": "Allard (Clapham)",
+  "de": "Allard Motor Company (Clapham)"
+ },
+ "commer": {
+  "en": "Commer (Luton)",
+  "no": "Commer (Luton)",
+  "fi": "Commer (Luton)",
+  "de": "Commer (Luton)"
+ },
+ "jiangling-landwind": {
+  "en": "Jiangling Motors (Nanchang)",
+  "de": "Jiangling Motors (Nanchang)",
+  "da": "Jiangling Landwind (Nanchang)"
+ },
+ "checker": {
+  "en": "Checker Motors Corporation (Kalamazoo)",
+  "no": "Checker Motors Corporation (Kalamazoo)",
+  "fi": "Checker (Kalamazoo)",
+  "de": "Checker Motors Corporation (Kalamazoo)"
+ },
+ "saic-general-motors": {
+  "en": "SAIC General Motors (Shanghai)",
+  "de": "SAIC-GM (Shanghai)"
+ },
+ "force-motors": {
+  "en": "Force Motors (Pune)",
+  "de": "Force Motors (Pune)"
+ },
+ "marmon": {
+  "en": "Marmon Motor Car Company (Indianapolis)",
+  "no": "Marmon Motor Car Company (Indianapolis)",
+  "fi": "Marmon (Indianapolis)",
+  "de": "Marmon (Indianapolis)"
+ },
+ "wallyscar": {
+  "en": "Wallyscar (Ben Arous)",
+  "de": "Wallyscar (Ben Arous)"
+ },
+ "lister-cars": {
+  "en": "Lister Cars (Cambridge)",
+  "no": "Lister Cars (Cambridge)",
+  "fi": "Lister (auto) (Cambridge)",
+  "de": "Lister Cars (Cambridge)"
+ },
+ "gac-aion": {
+  "en": "GAC Aion (Guangzhou)",
+  "fi": "Aion (automerkki) (Kanton)",
+  "de": "Aion (Guangzhou)"
+ },
+ "haima-automobile": {
+  "en": "Haima Automobile (Haikou)",
+  "de": "FAW Haima Automobile Company (Haikou)"
+ },
+ "bitter": {
+  "en": "Bitter Automobile (Schwelm)",
+  "no": "Bitter (Schwelm)",
+  "de": "Bitter Automobile (Schwelm)"
+ },
+ "irmscher": {
+  "en": "Irmscher (Remshalden)",
+  "fi": "Irmscher (Remshalden)",
+  "de": "Irmscher Automobilbau (Remshalden)"
+ },
+ "overland": {
+  "en": "Overland Automobile (Terre Haute)",
+  "fi": "Overland (Terre Haute)",
+  "de": "Overland (Terre Haute)"
+ },
+ "mowag": {
+  "en": "Mowag (Emmishofen)",
+  "no": "MOWAG (Emmishofen)",
+  "de": "Mowag (Emmishofen)",
+  "da": "Mowag (Emmishofen)"
+ },
+ "dr-automobiles-groupe": {
+  "en": "DR Automobiles Groupe (Macchia d'Isernia)",
+  "de": "DR Automobiles Groupe (Macchia d’Isernia)"
+ },
+ "automobiles-l-rosengart": {
+  "en": "Automobiles L. Rosengart (Neuilly-sur-Seine)",
+  "no": "Rosengart (Neuilly-sur-Seine)",
+  "fi": "Rosengart (Neuilly-sur-Seine)",
+  "de": "Automobiles L. Rosengart (Neuilly-sur-Seine)"
+ },
+ "automotive-industries": {
+  "en": "Automotive Industries (Nof HaGalil)",
+  "de": "Automotive Industries (Nof HaGalil)"
+ },
+ "beijing-benz": {
+  "en": "Beijing Benz (Beijing)",
+  "de": "Beijing Benz Automotive (Peking)"
+ },
+ "jiangsu-yueda-kia-motors": {
+  "en": "Jiangsu Yueda Kia Motors (Yancheng)",
+  "de": "Jiangsu Yueda Kia Motors (Yancheng)"
+ },
+ "hennessey-performance-engineering": {
+  "en": "Hennessey Performance Engineering (Houston)",
+  "de": "Hennessey Performance (Houston)"
+ },
+ "automobilwerk-eisenach": {
+  "en": "Automobilwerk Eisenach (Eisenach)",
+  "no": "Eisenacher Motoren Werke (Eisenach)",
+  "de": "Automobilwerk Eisenach (Eisenach)",
+  "da": "Automobilwerk Eisenach (Eisenach)"
+ },
+ "ac-schnitzer": {
+  "en": "AC Schnitzer (Aachen)",
+  "no": "AC Schnitzer (Aachen)",
+  "fi": "AC Schnitzer (Aachen)",
+  "de": "AC Schnitzer (Aachen)"
+ },
+ "microcar": {
+  "en": "Microcar (Les Herbiers)",
+  "fi": "Microcar (Les Herbiers)",
+  "de": "Microcar (Les Herbiers)"
+ },
+ "radical": {
+  "en": "Radical Sportscars (Peterborough)",
+  "no": "Radical Sportscars (Peterborough)",
+  "de": "Radical (Peterborough)",
+  "da": "Radical Sportscars (Peterborough)"
+ },
+ "hupmobile": {
+  "en": "Hupmobile (Detroit)",
+  "no": "Hupmobile (Detroit)",
+  "de": "Hupmobile (Detroit)",
+  "da": "Hupmobile (Detroit)"
+ },
+ "scuderia-cameron-glickenhaus": {
+  "en": "Scuderia Cameron Glickenhaus (Sleepy Hollow)",
+  "de": "Scuderia Cameron Glickenhaus (Sleepy Hollow)"
+ },
+ "fisker-inc": {
+  "en": "Fisker (Los Angeles)",
+  "no": "Fisker (Los Angeles)",
+  "fi": "Fisker Automotive (Los Angeles)",
+  "de": "Fisker (Los Angeles)",
+  "da": "Fisker Inc. (Los Angeles)"
+ },
+ "estrella-galicia": {
+  "en": "Estrella Galicia (A Coruña)",
+  "de": "Estrella Galicia (A Coruña)"
+ },
+ "mors": {
+  "en": "Mors (Paris)",
+  "no": "Mors (Paris)",
+  "de": "Automobiles Mors (Paris)"
+ },
+ "gutbrod": {
+  "en": "Gutbrod (Ludwigsburg)",
+  "no": "Gutbrod (Ludwigsburg)",
+  "fi": "Gutbrod (Ludwigsburg)",
+  "de": "Gutbrod (Ludwigsburg)"
+ },
+ "melkus": {
+  "en": "Melkus (Dresden)",
+  "de": "Melkus (Dresden)"
+ },
+ "gordon-keeble": {
+  "en": "Gordon-Keeble (Slough)",
+  "no": "Gordon-Keeble (Slough)",
+  "de": "Gordon-Keeble (Slough)"
+ },
+ "biscuter": {
+  "en": "Biscúter (Sant Adrià de Besòs)",
+  "de": "Biscúter (Sant Adrià de Besòs)"
+ },
+ "scripps-booth": {
+  "en": "Scripps-Booth (Detroit)",
+  "de": "Scripps-Booth (Detroit)"
+ },
+ "unic": {
+  "en": "Unic (Puteaux)",
+  "no": "UNIC (Puteaux)",
+  "de": "Automobiles Unic (Puteaux)"
+ },
+ "ford-do-brasil": {
+  "en": "Ford do Brasil (São Bernardo do Campo)",
+  "de": "Ford do Brasil (São Bernardo do Campo)"
+ },
+ "peugeot-sport": {
+  "en": "Peugeot Sport (Versailles)",
+  "fi": "Peugeot Sport (Versailles)",
+  "de": "Peuegot Sport (Versailles)"
+ },
+ "desperados": {
+  "en": "Desperados (Schiltigheim)",
+  "de": "Desperados (Schiltigheim)"
+ },
+ "efes-pilsen": {
+  "en": "Efes Pilsen (Istanbul)",
+  "fi": "Efes (Istanbul)",
+  "de": "Efes Pilsen (Istanbul)"
+ },
+ "karhu": {
+  "en": "Karhu (Kerava)",
+  "fi": "Karhu (Kerava)"
+ },
+ "grimbergen": {
+  "en": "Grimbergen (Grimbergen)",
+  "de": "Grimbergen (Bier) (Grimbergen)",
+  "da": "Grimbergen (øl) (Grimbergen)"
+ },
+ "tripel-karmeliet": {
+  "en": "Tripel Karmeliet (Buggenhout)"
+ },
+ "affligem": {
+  "en": "Affligem beer (Opwijk)"
+ },
+ "kamenitza": {
+  "en": "Kamenitza (Plovdiv)",
+  "de": "Kamenitza (Plowdiw)"
+ },
+ "zywiec": {
+  "en": "Żywiec (Żywiec)",
+  "fi": "Żywiec (Żywiec)",
+  "de": "Żywiec (Żywiec)"
+ },
+ "samuel-adams": {
+  "en": "Samuel Adams (Boston)",
+  "no": "Samuel Adams (Boston)",
+  "da": "Samuel Adams (Boston)"
+ },
+ "dos-equis": {
+  "en": "Dos Equis (Monterrey)",
+  "no": "Dos Equis (Monterrey)",
+  "da": "Dos Equis (Monterrey)"
+ },
+ "hertog-jan": {
+  "en": "Hertog Jan (Netherlands)",
+  "no": "Hertog Jan Brouwerij (Nederland)"
+ },
+ "belikin": {
+  "en": "Belikin (Belize)",
+  "no": "Belikin (Belize)",
+  "de": "Belikin (Belize)",
+  "da": "Belikin (Belize)"
+ },
+ "blue-moon": {
+  "en": "Blue Moon (Denver)",
+  "de": "Blue Moon (Denver)"
+ },
+ "london-pride": {
+  "en": "London Pride (London Borough of Hounslow)"
+ },
+ "beamish": {
+  "en": "Beamish (Cork)"
+ },
+ "pabst-blue-ribbon": {
+  "en": "Pabst Blue Ribbon (Chicago)",
+  "de": "Pabst Blue Ribbon (Chicago)"
+ },
+ "peroni-beer": {
+  "en": "Peroni Beer (Rome)",
+  "da": "Peroni-øl (Rom)"
+ },
+ "bernard": {
+  "en": "Bernard (Humpolec)",
+  "no": "Bernard (Humpolec)"
+ },
+ "superior": {
+  "en": "Superior (Monterrey)",
+  "no": "Superior (Monterrey)",
+  "de": "Superior (Monterrey)",
+  "da": "Superior (Monterrey)"
+ },
+ "breznak": {
+  "en": "Březňák (Velké Březno)",
+  "de": "Březňák (Velké Březno)"
+ },
+ "celtia": {
+  "en": "Celtia (Tunis)",
+  "fi": "Celtia (Tunis)"
+ },
+ "ciney": {
+  "en": "Ciney (Belgium)",
+  "de": "Ciney (Belgien)"
+ },
+ "judas-beer": {
+  "en": "Judas beer (Belgium)",
+  "de": "Judas (Belgien)"
+ },
+ "tongerlo": {
+  "en": "Tongerlo (Boortmeerbeek)",
+  "de": "Tongerlo (Bier) (Boortmeerbeek)"
+ },
+ "oranjeboom": {
+  "en": "Oranjeboom (Netherlands)",
+  "de": "Oranjeboom (Niederlande)"
+ },
+ "tecate": {
+  "en": "Tecate (Monterrey)",
+  "no": "Tecate (Monterrey)",
+  "de": "Tecate (Monterrey)",
+  "da": "Tecate (Monterrey)"
+ },
+ "corsendonk": {
+  "en": "Corsendonk (Belgium)",
+  "de": "Corsendonk (Belgien)"
+ },
+ "almaza": {
+  "en": "Almaza (Lebanon)",
+  "no": "Almaza (Libanon)",
+  "fi": "Almaza (Libanon)",
+  "de": "Almaza (Libanon)",
+  "da": "Almaza (Libanon)",
+  "is": "Almaza (Líbanon)"
+ },
+ "brouwerij-de-molen": {
+  "en": "Brouwerij De Molen (Bodegraven)",
+  "no": "Brouwerij De Molen (Bodegraven)",
+  "fi": "Brouwerij De Molen (Bodegraven)",
+  "de": "Brouwerij De Molen (Bodegraven)",
+  "da": "Brouwerij De Molen (Bodegraven)",
+  "is": "Brouwerij De Molen (Bodegraven)"
+ },
+ "noche-buena": {
+  "en": "Noche Buena (Monterrey)",
+  "no": "Noche Buena (Monterrey)",
+  "da": "Noche Buena (Monterrey)"
+ },
+ "zajecarsko-pivo": {
+  "en": "Zaječarsko pivo (Zaječar)"
+ },
+ "grisette": {
+  "en": "Grisette (Le Rœulx)",
+  "de": "Grisette (Le Rœulx)"
+ },
+ "hommelbier": {
+  "en": "Hommelbier (Poperinge)"
+ },
+ "witkap-pater-beer": {
+  "en": "Witkap Pater beer (Ninove)"
+ },
+ "straffe-hendrik": {
+  "en": "Straffe Hendrik (Bruges)"
+ },
+ "brugse-zot": {
+  "en": "Brugse Zot (Bruges)"
+ },
+ "postel": {
+  "en": "Postel (Opwijk)",
+  "de": "Postel (Opwijk)"
+ },
+ "mort-subite": {
+  "en": "Mort Subite (Belgium)"
+ },
+ "bornem": {
+  "en": "Bornem (Ertvelde)"
+ },
+ "karlsquell": {
+  "en": "Karlsquell (Bocholt)",
+  "de": "Karlsquell (Bocholt)"
+ },
+ "st-bernardus-brewery": {
+  "en": "St. Bernardus Brewery (Watou)",
+  "de": "St. Bernardus (Watou)"
+ },
+ "st-idesbald": {
+  "en": "St-Idesbald (Melle)"
+ },
+ "budweiser-budvar": {
+  "en": "Budweiser Budvar (České Budějovice)",
+  "de": "Budweiser Budvar (Budweis)"
+ },
+ "kukko": {
+  "en": "Kukko (Laitila)",
+  "fi": "Kukko (Laitila)",
+  "da": "Kukko (øl) (Letala)"
+ },
+ "brackie": {
+  "en": "Brackie (Cieszyn)",
+  "de": "Brackie (Cieszyn)"
+ },
+ "tatra": {
+  "en": "Tatra (Żywiec)",
+  "de": "Tatra (Żywiec)"
+ },
+ "krusovice": {
+  "en": "Krušovice (Krušovice)"
+ },
+ "sandels": {
+  "en": "Sandels (Iisalmi)",
+  "fi": "Sandels (Iisalmi)"
+ },
+ "mongozo": {
+  "en": "Mongozo (Melle)",
+  "de": "Mongozo (Melle)"
+ },
+ "bon-secours": {
+  "en": "Bon Secours (Péruwelz)"
+ },
+ "olvi": {
+  "en": "Olvi (Iisalmi)",
+  "fi": "Olvi (Iisalmi)"
+ },
+ "heineken-tarwebok": {
+  "en": "Heineken Tarwebok (Amsterdam)"
+ },
+ "arabier": {
+  "en": "Arabier (Esen)"
+ },
+ "la-beninoise": {
+  "en": "La Béninoise (Benin)",
+  "de": "La Béninoise (Benin)"
+ },
+ "master": {
+  "en": "Master (Plzeň)"
+ },
+ "molson-export": {
+  "en": "Molson Export (Montreal)"
+ },
+ "pripps-bla": {
+  "en": "Pripps Blå (Gothenburg)",
+  "no": "Pripps Blå (Göteborg)",
+  "de": "Pripps Blå (Göteborg)",
+  "da": "Pripps Blå (Göteborg)"
+ },
+ "petrus": {
+  "en": "Petrus (Harelbeke)"
+ },
+ "abbaye-de-cambron": {
+  "en": "Abbaye de Cambron (Belgium)"
+ },
+ "tona": {
+  "en": "Toña (Managua)",
+  "no": "Toña (Managua)"
+ },
+ "itaipava": {
+  "en": "Itaipava (Petrópolis)",
+  "no": "Itaipava (Petrópolis)",
+  "da": "Itaipava (Petrópolis)"
+ },
+ "browar-omza": {
+  "en": "Browar Łomża (Łomża)"
+ },
+ "tuborg-red": {
+  "en": "Tuborg Red (Denmark)",
+  "no": "Rød Tuborg (Danmark)",
+  "da": "Rød Tuborg (Danmark)"
+ },
+ "lwowek-ksiazecy": {
+  "en": "Lwówek Książęcy (Lwówek Śląski)",
+  "de": "Lwówek Książęcy (Lwówek Śląski)"
+ },
+ "clausthaler": {
+  "en": "Clausthaler (Frankfurt)",
+  "no": "Clausthaler (Frankfurt)",
+  "de": "Clausthaler (Frankfurt am Main)"
+ },
+ "astika": {
+  "en": "Astika (Haskovo Province)"
+ },
+ "hapkin": {
+  "en": "Hapkin (Belgium)",
+  "de": "Hapkin (Belgien)"
+ },
+ "julbrew": {
+  "en": "Julbrew (Serekunda)",
+  "de": "Julbrew (Serekunda)"
+ },
+ "ferdinand": {
+  "en": "Pivovar Ferdinand (Benešov)",
+  "no": "Ferdinand (Benešov)",
+  "fi": "Ferdinand (Benešov)",
+  "de": "Ferdinand (Benešov)",
+  "da": "Ferdinand (Benešov)"
+ },
+ "gouden-carolus": {
+  "en": "Gouden Carolus (Mechelen)"
+ },
+ "lichtervelds-blond": {
+  "en": "Lichtervelds blond (Esen)"
+ },
+ "kriek-cantillon-100-lambic": {
+  "en": "Kriek Cantillon 100% Lambic (Anderlecht)"
+ },
+ "armand-4": {
+  "en": "Armand'4 (Beersel)",
+  "de": "Armand'4 (Beersel)"
+ },
+ "pink-killer": {
+  "en": "Pink Killer (Silly)"
+ },
+ "saint-lamvinus": {
+  "en": "Saint Lamvinus (Anderlecht)"
+ },
+ "steenuilke": {
+  "en": "Steenuilke (Herzele)"
+ },
+ "kaapse-brouwers": {
+  "en": "Kaapse Brouwers (Netherlands)"
+ },
+ "rene": {
+  "en": "René (Brakel)"
+ },
+ "brouwerij-kees": {
+  "en": "Brouwerij Kees (Middelburg)"
+ },
+ "two-chefs-brewing": {
+  "en": "Two Chefs Brewing (Amsterdam)"
+ },
+ "gouden-carolus-cuvee-van-de-keizer": {
+  "en": "Gouden Carolus Cuvée van de Keizer (Mechelen)"
+ },
+ "leute-bokbier": {
+  "en": "Leute Bokbier (Ertvelde)"
+ },
+ "sloeber": {
+  "en": "Sloeber (Oudenaarde)"
+ },
+ "maneblusser": {
+  "en": "Maneblusser (Mechelen)"
+ },
+ "buffalo": {
+  "en": "Buffalo (Belgium)"
+ },
+ "3-schteng": {
+  "en": "3 Schténg (Plombières)"
+ },
+ "wilderen": {
+  "en": "Wilderen (Sint-Truiden)"
+ },
+ "saint-monon": {
+  "en": "Saint-Monon (Nassogne)",
+  "de": "Saint-Monon (Nassogne)"
+ },
+ "vlaamsche-leeuw": {
+  "en": "Vlaamsche Leeuw (Ertvelde)",
+  "de": "Vlaamsche Leeuw (Ertvelde)"
+ },
+ "thouroutenaere": {
+  "en": "Thouroutenaere (Belgium)"
+ },
+ "aarschotse-bruine": {
+  "en": "Aarschotse Bruine (Aarschot)"
+ },
+ "lindemans-pecheresse": {
+  "en": "Lindemans Pêcheresse (Vlezenbeek)",
+  "de": "Lindemans Pêcheresse (Vlezenbeek)"
+ },
+ "la-biere-du-demon": {
+  "en": "La bière du Démon (Pas-de-Calais)",
+  "de": "La bière du Démon (Département Pas-de-Calais)"
+ },
+ "smisje": {
+  "en": "Smisje (Oudenaarde)"
+ },
+ "duivels-bier": {
+  "en": "Duivels Bier (Halle)",
+  "de": "Duivels Bier (Halle)"
+ },
+ "brouwerij-emelisse": {
+  "en": "Brouwerij Emelisse (Noord-Beveland)",
+  "no": "Brouwerij Emelisse (Noord-Beveland)",
+  "fi": "Brouwerij Emelisse (Noord-Beveland)",
+  "de": "Brouwerij Emelisse (Noord-Beveland)",
+  "da": "Brouwerij Emelisse (Noord-Beveland)",
+  "is": "Brouwerij Emelisse (Noord-Beveland)"
+ },
+ "malheur-beer": {
+  "en": "Malheur beer (Buggenhout)"
+ },
+ "pilaarbijter": {
+  "en": "Pilaarbijter (Harelbeke)",
+  "de": "Pilaarbijter (Harelbeke)"
+ },
+ "wolf": {
+  "en": "Wolf (Mechelen)"
+ },
+ "ginder-ale": {
+  "en": "Ginder Ale (Belgium)",
+  "de": "Ginder Ale (Belgien)"
+ },
+ "grand-cru-bruocsella": {
+  "en": "Grand Cru Bruocsella (Anderlecht)"
+ },
+ "cisk": {
+  "en": "Cisk (Birkirkara)",
+  "de": "Cisk (Birkirkara)"
+ },
+ "macedonian-thrace-brewery": {
+  "en": "Macedonian Thrace Brewery (Komotini Municipality)",
+  "de": "Mazedonische Thrakien Brauerei (Komotini Municipality)"
+ },
+ "kriek-boon": {
+  "en": "Kriek Boon (Halle)"
+ },
+ "emu": {
+  "en": "Emu (City of Perth)"
+ },
+ "bolleke": {
+  "en": "Bolleke (Antwerp)"
+ },
+ "imperial": {
+  "en": "Imperial (Santiago)",
+  "de": "Imperial (Santiago de Chile)"
+ },
+ "hevelius": {
+  "en": "Hevelius (Gdańsk)"
+ },
+ "piast": {
+  "en": "Piast (Wrocław)",
+  "de": "Piast (Breslau)"
+ },
+ "barrilito": {
+  "en": "Barrilito (Mexico City)",
+  "no": "Barrilito (Mexico by)",
+  "de": "Barrilito (Mexiko-Stadt)",
+  "da": "Barrilito (Mexico City)"
+ },
+ "albrecht": {
+  "en": "Albrecht (Liberec)",
+  "de": "Albrecht (Reichenberg)"
+ },
+ "swan": {
+  "en": "Swan (Perth)"
+ },
+ "wieckse": {
+  "en": "Wieckse (Netherlands)"
+ },
+ "marckloff": {
+  "en": "Marckloff (Belgium)"
+ },
+ "a-le-coq": {
+  "en": "A. Le Coq (Tartu)",
+  "fi": "A. Le Coq (Tartto)"
+ },
+ "chisinau-beer": {
+  "en": "Chișinău Beer (Chișinău)",
+  "de": "Chișinău (Kischinau)"
+ },
+ "sarajevo-beer": {
+  "en": "Sarajevo beer (Sarajevo)"
+ },
+ "hoegaarden": {
+  "en": "Hoegaarden (Hoegaarden)"
+ },
+ "stella": {
+  "en": "Stella (Tunis)"
  }
 }
