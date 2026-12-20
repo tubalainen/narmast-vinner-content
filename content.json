@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026.12.20",
+  "contentVersion": "2026.12.20.2",
   "topics": [
     {
       "id": "hela-varlden",
@@ -483,78 +483,6 @@
       ]
     },
     {
-      "id": "fyrar",
-      "name": "Fyrar",
-      "names": {
-        "en": "Lighthouses",
-        "sv": "Fyrar",
-        "no": "Fyrtårn",
-        "fi": "Majakat",
-        "de": "Leuchttürme",
-        "da": "Fyrtårne",
-        "is": "Vitar"
-      },
-      "kind": "theme",
-      "bounds": [
-        [
-          -60,
-          -180
-        ],
-        [
-          78,
-          180
-        ]
-      ]
-    },
-    {
-      "id": "slott-borgar",
-      "name": "Slott och borgar",
-      "names": {
-        "en": "Castles",
-        "sv": "Slott och borgar",
-        "no": "Slott og borger",
-        "fi": "Linnat",
-        "de": "Schlösser und Burgen",
-        "da": "Slotte og borge",
-        "is": "Kastalar"
-      },
-      "kind": "theme",
-      "bounds": [
-        [
-          -60,
-          -180
-        ],
-        [
-          78,
-          180
-        ]
-      ]
-    },
-    {
-      "id": "vulkaner",
-      "name": "Vulkaner",
-      "names": {
-        "en": "Volcanoes",
-        "sv": "Vulkaner",
-        "no": "Vulkaner",
-        "fi": "Tulivuoret",
-        "de": "Vulkane",
-        "da": "Vulkaner",
-        "is": "Eldfjöll"
-      },
-      "kind": "theme",
-      "bounds": [
-        [
-          -60,
-          -180
-        ],
-        [
-          78,
-          180
-        ]
-      ]
-    },
-    {
       "id": "berg",
       "name": "Berg och toppar",
       "names": {
@@ -565,78 +493,6 @@
         "de": "Berge und Gipfel",
         "da": "Bjerge og tinder",
         "is": "Fjöll og tindar"
-      },
-      "kind": "theme",
-      "bounds": [
-        [
-          -60,
-          -180
-        ],
-        [
-          78,
-          180
-        ]
-      ]
-    },
-    {
-      "id": "vattenfall",
-      "name": "Vattenfall",
-      "names": {
-        "en": "Waterfalls",
-        "sv": "Vattenfall",
-        "no": "Fossefall",
-        "fi": "Vesiputoukset",
-        "de": "Wasserfälle",
-        "da": "Vandfald",
-        "is": "Fossar"
-      },
-      "kind": "theme",
-      "bounds": [
-        [
-          -60,
-          -180
-        ],
-        [
-          78,
-          180
-        ]
-      ]
-    },
-    {
-      "id": "grottor",
-      "name": "Grottor",
-      "names": {
-        "en": "Caves",
-        "sv": "Grottor",
-        "no": "Grotter",
-        "fi": "Luolat",
-        "de": "Höhlen",
-        "da": "Grotter",
-        "is": "Hellar"
-      },
-      "kind": "theme",
-      "bounds": [
-        [
-          -60,
-          -180
-        ],
-        [
-          78,
-          180
-        ]
-      ]
-    },
-    {
-      "id": "fornlamningar",
-      "name": "Fornlämningar",
-      "names": {
-        "en": "Ancient monuments",
-        "sv": "Fornlämningar",
-        "no": "Fornminner",
-        "fi": "Muinaisjäännökset",
-        "de": "Bodendenkmäler",
-        "da": "Fortidsminder",
-        "is": "Fornminjar"
       },
       "kind": "theme",
       "bounds": [
@@ -6567,7 +6423,6 @@
       "lon": 31.235833,
       "topics": [
         "afrika",
-        "fornlamningar",
         "historia",
         "huvudstader",
         "stader"
@@ -6799,7 +6654,6 @@
       "lon": 36.292,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia",
         "huvudstader",
         "stader"
@@ -11305,7 +11159,6 @@
       "lon": 108.942222,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "CN",
@@ -11807,7 +11660,6 @@
       "lon": 14.42919,
       "topics": [
         "europa",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -12207,7 +12059,6 @@
       "lon": 6.63935,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia",
         "stader"
       ],
@@ -12609,7 +12460,6 @@
       "lon": 44.42415,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "IQ",
@@ -12635,7 +12485,6 @@
       "lon": 31.13422,
       "topics": [
         "afrika",
-        "fornlamningar",
         "historia"
       ],
       "country": "EG",
@@ -12813,7 +12662,6 @@
       "lon": 14.99322,
       "topics": [
         "europa",
-        "vulkaner",
         "natur"
       ],
       "country": "IT",
@@ -12987,7 +12835,6 @@
       "lon": 14.489722,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia"
       ],
       "country": "IT",
@@ -13038,7 +12885,6 @@
       "lon": 10.312944,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia"
       ],
       "country": "TN",
@@ -13266,7 +13112,6 @@
       "lon": 44.298333,
       "topics": [
         "asien",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -13472,7 +13317,6 @@
       "lon": 38.267222,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -13647,7 +13491,6 @@
       "lon": -16.643611,
       "topics": [
         "afrika",
-        "vulkaner",
         "natur"
       ],
       "country": "ES",
@@ -13822,7 +13665,6 @@
       "lon": 35.2,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "LB",
@@ -14100,7 +13942,6 @@
       "lon": 0.0622,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "FR",
@@ -14604,7 +14445,6 @@
       "lon": 43.88568,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -14683,7 +14523,6 @@
       "lon": 35.375272,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "LB",
@@ -14861,7 +14700,6 @@
       "lon": 22.756111,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia"
       ],
       "country": "GR",
@@ -14962,7 +14800,6 @@
       "lon": 27.424097,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia",
         "kultur-konst"
       ],
@@ -15211,7 +15048,6 @@
       "lon": 36.200556,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -15238,7 +15074,6 @@
       "lon": 22.501667,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia"
       ],
       "country": "GR",
@@ -15363,7 +15198,6 @@
       "lon": 46.104444,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "IQ",
@@ -15389,7 +15223,6 @@
       "lon": 31.250917,
       "topics": [
         "afrika",
-        "fornlamningar",
         "historia"
       ],
       "country": "EG",
@@ -15569,7 +15402,6 @@
       "lon": -0.604444,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -15643,7 +15475,6 @@
       "lon": 35.646846,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -15745,7 +15576,6 @@
       "lon": -78.8175,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -15772,7 +15602,6 @@
       "lon": 106.2875,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "VN",
@@ -16095,7 +15924,6 @@
       "lon": -122.189444,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -16267,7 +16095,6 @@
       "lon": 94.86,
       "topics": [
         "asien",
-        "fornlamningar",
         "unesco"
       ],
       "country": "MM",
@@ -16293,7 +16120,6 @@
       "lon": 32.610278,
       "topics": [
         "afrika",
-        "fornlamningar",
         "historia"
       ],
       "country": "EG",
@@ -16467,7 +16293,6 @@
       "lon": 43.2625,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -16492,8 +16317,7 @@
       "lat": 23.182778,
       "lon": 75.777222,
       "topics": [
-        "asien",
-        "fornlamningar"
+        "asien"
       ],
       "country": "IN",
       "image": "images/ujjain.jpg",
@@ -16641,7 +16465,6 @@
       "lon": 110.446111,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "ID",
@@ -16666,7 +16489,6 @@
       "lon": 52.109167,
       "topics": [
         "asien",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -16815,7 +16637,6 @@
       "lon": 48.256111,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -17023,7 +16844,6 @@
       "lon": -155.6,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "US",
@@ -17302,9 +17122,7 @@
       "lon": 75.179167,
       "topics": [
         "asien",
-        "grottor",
         "natur",
-        "fornlamningar",
         "unesco"
       ],
       "country": "IN",
@@ -17427,7 +17245,6 @@
       "lon": 72.866667,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "PK",
@@ -17452,7 +17269,6 @@
       "lon": 139.547222,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "JP",
@@ -17749,7 +17565,6 @@
       "lon": 21.85,
       "topics": [
         "afrika",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -17774,8 +17589,7 @@
       "lat": 17.222094,
       "lon": -89.623614,
       "topics": [
-        "amerika",
-        "fornlamningar"
+        "amerika"
       ],
       "country": "GT",
       "image": "images/tikal.jpg",
@@ -17799,7 +17613,6 @@
       "lon": 31.171389,
       "topics": [
         "afrika",
-        "fornlamningar",
         "historia"
       ],
       "country": "EG",
@@ -18112,7 +17925,6 @@
       "lon": 85.443828,
       "topics": [
         "asien",
-        "fornlamningar",
         "unesco"
       ],
       "country": "IN",
@@ -18138,7 +17950,6 @@
       "lon": 27.278369,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia"
       ],
       "country": "TR",
@@ -18164,7 +17975,6 @@
       "lon": 27.183333,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia"
       ],
       "country": "TR",
@@ -18240,7 +18050,6 @@
         "asien",
         "byggnader",
         "historia",
-        "fornlamningar",
         "unesco"
       ],
       "country": "IL",
@@ -18266,7 +18075,6 @@
       "lon": -98.623434,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "MX",
@@ -18414,7 +18222,6 @@
       "lon": 62.1925,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -18441,7 +18248,6 @@
       "lon": 14.3475,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia",
         "kultur-konst"
       ],
@@ -18467,7 +18273,6 @@
       "lon": 34.615278,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia"
       ],
       "country": "TR",
@@ -18568,7 +18373,6 @@
       "lon": 123.685,
       "topics": [
         "asien",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -18715,7 +18519,6 @@
       "lon": 9.0,
       "topics": [
         "afrika",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -18741,7 +18544,6 @@
       "lon": 76.462162,
       "topics": [
         "asien",
-        "fornlamningar",
         "unesco"
       ],
       "country": "IN",
@@ -19041,7 +18843,6 @@
       "lon": -68.673333,
       "topics": [
         "amerika",
-        "fornlamningar",
         "unesco"
       ],
       "country": "BO",
@@ -19212,7 +19013,6 @@
       "lon": -121.760278,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -19337,7 +19137,6 @@
       "lon": 14.2922,
       "topics": [
         "afrika",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -19364,7 +19163,6 @@
       "lon": 23.708059,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia",
         "kanda-platser"
       ],
@@ -19462,7 +19260,6 @@
       "lon": -75.135,
       "topics": [
         "amerika",
-        "fornlamningar",
         "unesco"
       ],
       "country": "PE",
@@ -19488,7 +19285,6 @@
       "lon": 45.230833,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "IQ",
@@ -19512,7 +19308,6 @@
       "lon": 35.575,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "IL",
@@ -19536,8 +19331,7 @@
       "lat": -45.57,
       "lon": -72.066111,
       "topics": [
-        "amerika",
-        "fornlamningar"
+        "amerika"
       ],
       "country": "CL",
       "image": "images/region-de-aisen.jpg",
@@ -19779,7 +19573,6 @@
       "lon": 106.222972,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "VN",
@@ -19876,7 +19669,6 @@
       "lon": -92.046389,
       "topics": [
         "amerika",
-        "fornlamningar",
         "unesco"
       ],
       "country": "MX",
@@ -19900,7 +19692,6 @@
       "lon": 53.179444,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -19927,7 +19718,6 @@
       "lon": 32.658333,
       "topics": [
         "afrika",
-        "fornlamningar",
         "historia",
         "byggnader"
       ],
@@ -20074,7 +19864,6 @@
       "lon": 14.4,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "CZ",
@@ -20099,7 +19888,6 @@
       "lon": -78.42889,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -20199,9 +19987,7 @@
       "lon": 94.804167,
       "topics": [
         "asien",
-        "grottor",
         "natur",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -20395,7 +20181,6 @@
       "lon": 103.76925,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "CN",
@@ -20420,7 +20205,6 @@
       "lon": 35.785556,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "SY",
@@ -20446,7 +20230,6 @@
       "lon": 31.233333,
       "topics": [
         "afrika",
-        "fornlamningar",
         "historia"
       ],
       "country": "EG",
@@ -20523,7 +20306,6 @@
       "lon": -155.286762,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "US",
@@ -20696,7 +20478,6 @@
       "lon": 33.493302,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia"
       ],
       "country": "UA",
@@ -21083,7 +20864,6 @@
       "lon": 29.66349,
       "topics": [
         "afrika",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -21108,8 +20888,7 @@
       "lat": 20.359444,
       "lon": -89.771389,
       "topics": [
-        "amerika",
-        "fornlamningar"
+        "amerika"
       ],
       "country": "MX",
       "image": "images/uxmal.jpg",
@@ -21520,7 +21299,6 @@
       "lon": 36.483333,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -21545,7 +21323,6 @@
       "lon": 59.153071,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -21572,7 +21349,6 @@
       "lon": 12.486944,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia",
         "kultur-konst"
       ],
@@ -21867,7 +21643,6 @@
       "topics": [
         "europa",
         "norden",
-        "vulkaner",
         "natur"
       ],
       "country": "IS",
@@ -21894,7 +21669,6 @@
         "europa",
         "berg",
         "natur",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -22599,7 +22373,6 @@
       "lon": 43.328889,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "IQ",
@@ -23035,7 +22808,6 @@
       "lon": 9.1725,
       "topics": [
         "afrika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -23207,7 +22979,6 @@
       "lon": 6.468666,
       "topics": [
         "afrika",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -23231,8 +23002,7 @@
       "lat": 15.4425,
       "lon": 73.883056,
       "topics": [
-        "asien",
-        "fornlamningar"
+        "asien"
       ],
       "country": "IN",
       "image": "images/goa-velha.jpg",
@@ -23255,7 +23025,6 @@
       "lon": 35.234811,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "IL",
@@ -23500,7 +23269,6 @@
         "asien",
         "byggnader",
         "historia",
-        "fornlamningar",
         "unesco"
       ],
       "country": "TR",
@@ -23525,7 +23293,6 @@
       "lon": 14.9658,
       "topics": [
         "europa",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -23552,7 +23319,6 @@
       "lon": 29.25,
       "topics": [
         "afrika",
-        "vulkaner",
         "natur"
       ],
       "country": "CD",
@@ -23822,7 +23588,6 @@
       "lon": 77.614381,
       "topics": [
         "asien",
-        "fornlamningar",
         "unesco"
       ],
       "country": "IN",
@@ -23847,7 +23612,6 @@
       "lon": 28.040286,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia"
       ],
       "country": "TR",
@@ -23871,7 +23635,6 @@
       "lon": 32.639167,
       "topics": [
         "afrika",
-        "fornlamningar",
         "historia",
         "byggnader"
       ],
@@ -23897,7 +23660,6 @@
       "lon": 102.82379,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "MN",
@@ -24189,7 +23951,6 @@
       "lon": 19.027778,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader",
         "unesco"
       ],
@@ -24216,7 +23977,6 @@
       "lon": 115.507778,
       "topics": [
         "asien",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -24241,7 +24001,6 @@
       "lon": 112.916667,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "ID",
@@ -24556,7 +24315,6 @@
       "lon": 22.536667,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia"
       ],
       "country": "GR",
@@ -24581,7 +24339,6 @@
       "lon": 30.905556,
       "topics": [
         "afrika",
-        "fornlamningar",
         "historia"
       ],
       "country": "EG",
@@ -24919,7 +24676,6 @@
       "lon": 125.270833,
       "topics": [
         "asien",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -25089,7 +24845,6 @@
       "lon": -89.142442,
       "topics": [
         "amerika",
-        "fornlamningar",
         "unesco"
       ],
       "country": "HN",
@@ -25113,7 +24868,6 @@
       "lon": 86.094596,
       "topics": [
         "asien",
-        "fornlamningar",
         "byggnader",
         "unesco"
       ],
@@ -25139,7 +24893,6 @@
       "lon": 40.89,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "SY",
@@ -25164,7 +24917,6 @@
       "lon": 15.005556,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia"
       ],
       "country": "IT",
@@ -25189,7 +24941,6 @@
       "lon": 36.798611,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "SY",
@@ -25659,7 +25410,6 @@
       "lon": -70.666667,
       "topics": [
         "amerika",
-        "grottor",
         "natur"
       ],
       "country": "AR",
@@ -25898,7 +25648,6 @@
       "lon": 108.124446,
       "topics": [
         "asien",
-        "fornlamningar",
         "byggnader",
         "unesco"
       ],
@@ -25924,7 +25673,6 @@
       "lon": 5.73667,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -25950,7 +25698,6 @@
       "lon": 31.216667,
       "topics": [
         "afrika",
-        "fornlamningar",
         "historia"
       ],
       "country": "EG",
@@ -25975,7 +25722,6 @@
       "lon": 12.484167,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia"
       ],
       "country": "IT",
@@ -26001,7 +25747,6 @@
       "lon": 20.509306,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia"
       ],
       "country": "SU",
@@ -26269,7 +26014,6 @@
       "lon": 16.365278,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader",
         "kultur-konst"
       ],
@@ -26464,7 +26208,6 @@
       "topics": [
         "europa",
         "natur",
-        "fornlamningar",
         "historia"
       ],
       "country": "SI",
@@ -26562,7 +26305,6 @@
       "lon": -55.531222,
       "topics": [
         "amerika",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -26588,7 +26330,6 @@
       "lon": 10.333319,
       "topics": [
         "afrika",
-        "fornlamningar",
         "unesco"
       ],
       "country": "LY",
@@ -26612,7 +26353,6 @@
       "lon": 35.184444,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "IL",
@@ -26636,8 +26376,7 @@
       "lat": 13.443302,
       "lon": 103.859682,
       "topics": [
-        "asien",
-        "fornlamningar"
+        "asien"
       ],
       "country": "KH",
       "image": "images/angkor-thom.jpg",
@@ -26661,7 +26400,6 @@
       "lon": 67.670833,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "PK",
@@ -26684,7 +26422,6 @@
       "lon": 14.55,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia"
       ],
       "country": "IT",
@@ -26709,7 +26446,6 @@
       "lon": 29.146,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia"
       ],
       "country": "TR",
@@ -27043,7 +26779,6 @@
       "lon": -8.406389,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader",
         "kultur-konst",
         "unesco",
@@ -27192,9 +26927,7 @@
       "lon": 35.110758,
       "topics": [
         "asien",
-        "grottor",
         "natur",
-        "fornlamningar",
         "historia",
         "byggnader"
       ],
@@ -27318,7 +27051,6 @@
       "lon": -90.064444,
       "topics": [
         "amerika",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -27344,7 +27076,6 @@
       "lon": 22.3673,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -27368,7 +27099,6 @@
       "lon": 104.680278,
       "topics": [
         "asien",
-        "fornlamningar",
         "unesco"
       ],
       "country": "KH",
@@ -27394,7 +27124,6 @@
       "lon": 36.566667,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "SY",
@@ -27419,7 +27148,6 @@
       "lon": 29.7195,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia"
       ],
       "country": "TR",
@@ -28300,7 +28028,6 @@
       "lon": -89.810556,
       "topics": [
         "amerika",
-        "fornlamningar",
         "unesco"
       ],
       "country": "MX",
@@ -28325,7 +28052,6 @@
       "lon": -79.075,
       "topics": [
         "amerika",
-        "fornlamningar",
         "unesco"
       ],
       "country": "PE",
@@ -28350,7 +28076,6 @@
       "lon": -5.562687,
       "topics": [
         "afrika",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -28875,7 +28600,6 @@
       "lon": 175.568611,
       "topics": [
         "oceanien",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -28901,7 +28625,6 @@
       "lon": 138.516667,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "JP",
@@ -29949,9 +29672,7 @@
       "lon": 47.234167,
       "topics": [
         "asien",
-        "slott-borgar",
         "byggnader",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -29975,7 +29696,6 @@
       "lon": 14.187933,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "CZ",
@@ -29999,7 +29719,6 @@
       "lon": 50.586111,
       "topics": [
         "asien",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "IR",
@@ -30051,7 +29770,6 @@
       "topics": [
         "europa",
         "norden",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -30248,7 +29966,6 @@
       "lon": -89.040278,
       "topics": [
         "amerika",
-        "fornlamningar",
         "unesco"
       ],
       "country": "GT",
@@ -30273,7 +29990,6 @@
       "lon": 24.284576,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -30299,7 +30015,6 @@
       "lon": 4.793333,
       "topics": [
         "afrika",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -30324,7 +30039,6 @@
       "lon": 50.520556,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -30784,7 +30498,6 @@
       "lon": 25.3671,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "RO",
@@ -30808,7 +30521,6 @@
       "lon": 35.45,
       "topics": [
         "europa",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -31050,7 +30762,6 @@
       "lon": 48.516247,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -31074,7 +30785,6 @@
       "lon": 58.212408,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -31098,7 +30808,6 @@
       "lon": 52.874722,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "IR",
@@ -31550,7 +31259,6 @@
       "lon": 26.472894,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader",
         "unesco"
       ],
@@ -31576,7 +31284,6 @@
       "lon": 24.85,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "LT",
@@ -31626,7 +31333,6 @@
       "lon": 159.251667,
       "topics": [
         "oceanien",
-        "vulkaner",
         "natur"
       ],
       "country": "AU",
@@ -31650,7 +31356,6 @@
       "lon": -90.880833,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -31847,7 +31552,6 @@
       "lon": 33.343719,
       "topics": [
         "afrika",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -31872,7 +31576,6 @@
       "lon": 75.814639,
       "topics": [
         "asien",
-        "fornlamningar",
         "unesco"
       ],
       "country": "IN",
@@ -31896,7 +31599,6 @@
       "lon": 31.88,
       "topics": [
         "afrika",
-        "fornlamningar",
         "historia"
       ],
       "country": "EG",
@@ -31919,7 +31621,6 @@
       "lon": 14.269095,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia",
         "byggnader"
       ],
@@ -31945,7 +31646,6 @@
       "lon": 14.053611,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia"
       ],
       "country": "IT",
@@ -31969,7 +31669,6 @@
       "lon": 31.233333,
       "topics": [
         "afrika",
-        "fornlamningar",
         "historia"
       ],
       "country": "EG",
@@ -31994,7 +31693,6 @@
       "lon": 35.630536,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "IL",
@@ -32018,7 +31716,6 @@
       "lon": 36.546667,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia"
       ],
       "country": "SY",
@@ -32043,7 +31740,6 @@
       "lon": 12.2875,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia"
       ],
       "country": "IT",
@@ -32068,7 +31764,6 @@
       "lon": 37.95,
       "topics": [
         "europa",
-        "fornlamningar",
         "historia"
       ],
       "country": "SY",
@@ -32091,8 +31786,7 @@
       "lat": 22.521389,
       "lon": 72.249444,
       "topics": [
-        "asien",
-        "fornlamningar"
+        "asien"
       ],
       "country": "IN",
       "image": "images/lothal.jpg",
@@ -32709,7 +32403,6 @@
       "lon": 112.953889,
       "topics": [
         "asien",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -32734,7 +32427,6 @@
       "lon": 116.466667,
       "topics": [
         "asien",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -32883,7 +32575,6 @@
       "lon": 8.615833,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "CH",
@@ -32907,7 +32598,6 @@
       "lon": 13.99472,
       "topics": [
         "europa",
-        "grottor",
         "natur",
         "unesco"
       ],
@@ -33027,7 +32717,6 @@
       "lon": 114.318611,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -33053,7 +32742,6 @@
       "lon": 116.185159,
       "topics": [
         "asien",
-        "fornlamningar",
         "historia",
         "unesco"
       ],
@@ -33586,7 +33274,6 @@
       "lon": 8.9674,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader",
         "kultur-konst"
       ],
@@ -33612,7 +33299,6 @@
       "lon": 17.1,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "SK",
@@ -33660,7 +33346,6 @@
       "lon": -78.441667,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -33685,7 +33370,6 @@
       "lon": -77.366667,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -33713,7 +33397,6 @@
       "topics": [
         "europa",
         "norden",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -33739,7 +33422,6 @@
       "lon": -98.64183,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "MX",
@@ -33763,7 +33445,6 @@
       "lon": 101.264444,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "ID",
@@ -33865,7 +33546,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -33892,7 +33572,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -34890,7 +34569,6 @@
       "lon": -1.57558,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -35629,7 +35307,6 @@
       "lon": 36.057222,
       "topics": [
         "asien",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "SY",
@@ -35749,7 +35426,6 @@
       "lon": 29.2,
       "topics": [
         "afrika",
-        "vulkaner",
         "natur"
       ],
       "country": "CD",
@@ -35776,7 +35452,6 @@
       "topics": [
         "europa",
         "norden",
-        "vulkaner",
         "natur"
       ],
       "country": "NO",
@@ -35826,7 +35501,6 @@
       "lon": 25.206389,
       "topics": [
         "afrika",
-        "vattenfall",
         "natur"
       ],
       "country": "CD",
@@ -35850,7 +35524,6 @@
       "lon": 101.683906,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "MY",
@@ -36501,7 +36174,6 @@
       "lon": 26.498333,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader",
         "historia"
       ],
@@ -36550,7 +36222,6 @@
       "lon": 34.5265,
       "topics": [
         "afrika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -37597,7 +37268,6 @@
       "lon": 21.014167,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader",
         "kultur-konst"
       ],
@@ -37621,7 +37291,6 @@
       "lon": 119.75357,
       "topics": [
         "asien",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "CN",
@@ -37646,7 +37315,6 @@
       "lon": 24.737222,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "EE",
@@ -37693,7 +37361,6 @@
       "lon": -69.141611,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -37719,7 +37386,6 @@
       "lon": 18.551111,
       "topics": [
         "afrika",
-        "vulkaner",
         "natur"
       ],
       "country": "TD",
@@ -37743,7 +37409,6 @@
       "lon": -121.695833,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -37766,7 +37431,6 @@
       "lon": -71.1675,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "AR",
@@ -37791,7 +37455,6 @@
       "lon": -122.194889,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -39009,7 +38672,6 @@
       "lon": 137.480556,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "JP",
@@ -39375,7 +39037,6 @@
       "lon": 28.8941,
       "topics": [
         "afrika",
-        "vattenfall",
         "natur"
       ],
       "country": "ZA",
@@ -39399,7 +39060,6 @@
       "lon": 74.812778,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "IN",
@@ -40273,7 +39933,6 @@
       "lon": 24.100636,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "LV",
@@ -40298,7 +39957,6 @@
       "lon": 2.435833,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "FR",
@@ -40417,7 +40075,6 @@
       "lon": -78.340833,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -40492,7 +40149,6 @@
       "lon": -119.597297,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "US",
@@ -40519,7 +40175,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -41752,7 +41407,6 @@
       "lon": 7.336667,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader",
         "kultur-konst"
       ],
@@ -41778,7 +41432,6 @@
       "lon": 8.715833,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader",
         "kultur-konst"
       ],
@@ -41804,7 +41457,6 @@
       "lon": 13.0473,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader",
         "historia",
         "kultur-konst"
@@ -41832,7 +41484,6 @@
       "lon": -3.825629,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -41910,7 +41561,6 @@
       "topics": [
         "europa",
         "norden",
-        "vulkaner",
         "natur"
       ],
       "country": "IS",
@@ -41936,7 +41586,6 @@
       "lon": -121.813201,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -41961,7 +41610,6 @@
       "lon": 174.064722,
       "topics": [
         "oceanien",
-        "vulkaner",
         "natur"
       ],
       "country": "NZ",
@@ -42033,7 +41681,6 @@
       "lon": 105.986667,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "LA",
@@ -42963,7 +42610,6 @@
       "lon": 34.12851,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "UA",
@@ -42987,7 +42633,6 @@
       "lon": 22.47929,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "EE",
@@ -43081,7 +42726,6 @@
       "lon": -71.939167,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -43107,7 +42751,6 @@
       "lon": -91.9,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "GT",
@@ -43130,7 +42773,6 @@
       "lon": -72.493056,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -44238,7 +43880,6 @@
       "lon": 13.712318,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "IT",
@@ -44265,7 +43906,6 @@
         "europa",
         "sverige",
         "norden",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "SE",
@@ -44339,7 +43979,6 @@
       "lon": 175.635833,
       "topics": [
         "oceanien",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -44364,7 +44003,6 @@
       "lon": -83.8525,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "CR",
@@ -44388,7 +44026,6 @@
       "lon": -77.9888,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -44532,7 +44169,6 @@
       "lon": 14.5,
       "topics": [
         "afrika",
-        "vattenfall",
         "natur"
       ],
       "country": "CG",
@@ -44557,7 +44193,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -44582,7 +44217,6 @@
       "lon": -59.482278,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "GY",
@@ -45752,7 +45386,6 @@
       "lon": 22.870921,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GR",
@@ -45777,7 +45410,6 @@
       "topics": [
         "europa",
         "norden",
-        "slott-borgar",
         "byggnader",
         "historia",
         "kultur-konst"
@@ -45803,7 +45435,6 @@
       "lon": 24.933056,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "LT",
@@ -45898,7 +45529,6 @@
       "lon": -62.183333,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -46015,7 +45645,6 @@
       "lon": 8.183056,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "CH",
@@ -46042,7 +45671,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -46066,7 +45694,6 @@
       "lon": -5.342395,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "GB",
@@ -47366,7 +46993,6 @@
       "lon": 22.8883,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "RO",
@@ -47391,7 +47017,6 @@
       "lon": 1.323503,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader",
         "historia"
       ],
@@ -47461,7 +47086,6 @@
       "lon": 121.82,
       "topics": [
         "asien",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -47487,7 +47111,6 @@
       "lon": -72.117222,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -48904,7 +48527,6 @@
       "lon": 17.393056,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "CZ",
@@ -48928,7 +48550,6 @@
       "lon": 14.656667,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "CZ",
@@ -48953,7 +48574,6 @@
       "lon": -1.58561,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -48975,7 +48595,6 @@
       "lon": -1.348211,
       "topics": [
         "afrika",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GH",
@@ -49025,7 +48644,6 @@
       "lon": -148.066667,
       "topics": [
         "oceanien",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -49048,7 +48666,6 @@
       "lon": -78.598889,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -50741,7 +50358,6 @@
       "lon": 16.291667,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "PL",
@@ -50765,7 +50381,6 @@
       "lon": -4.920556,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -50904,7 +50519,6 @@
       "lon": -71.730445,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -50929,7 +50543,6 @@
       "lon": -72.611111,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -50957,7 +50570,6 @@
       "topics": [
         "europa",
         "norden",
-        "vulkaner",
         "natur",
         "berg"
       ],
@@ -50981,7 +50593,6 @@
       "lon": -6.718889,
       "topics": [
         "afrika",
-        "vattenfall",
         "natur"
       ],
       "country": "MA",
@@ -51005,7 +50616,6 @@
       "lon": 105.666,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "CN",
@@ -51027,7 +50637,6 @@
       "lon": 20.340833,
       "topics": [
         "afrika",
-        "vattenfall",
         "natur"
       ],
       "country": "ZA",
@@ -52357,7 +51966,6 @@
         "europa",
         "sverige",
         "norden",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "SE",
@@ -52381,7 +51989,6 @@
       "lon": -0.553611,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -52405,7 +52012,6 @@
       "lon": 0.63,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -52430,7 +52036,6 @@
       "topics": [
         "europa",
         "norden",
-        "slott-borgar",
         "byggnader",
         "kultur-konst"
       ],
@@ -52456,7 +52061,6 @@
       "lon": 30.337639,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "RU",
@@ -52572,7 +52176,6 @@
       "lon": -110.975,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "MX",
@@ -52593,7 +52196,6 @@
       "lon": -71.8875,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "AR",
@@ -52615,7 +52217,6 @@
       "lon": 140.072222,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "JP",
@@ -52639,7 +52240,6 @@
       "lon": 25.178637,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "EE",
@@ -52663,7 +52263,6 @@
       "lon": 12.715222,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "IT",
@@ -52686,7 +52285,6 @@
       "lon": 84.676206,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "RU",
@@ -52709,7 +52307,6 @@
       "lon": -105.496389,
       "topics": [
         "amerika",
-        "grottor",
         "natur"
       ],
       "country": "MX",
@@ -53882,7 +53479,6 @@
       "lon": -1.173325,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader",
         "unesco"
       ],
@@ -53906,7 +53502,6 @@
       "lon": 14.45241,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "AT",
@@ -53929,7 +53524,6 @@
       "lon": 16.270361,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader",
         "kultur-konst"
       ],
@@ -54073,7 +53667,6 @@
       "lon": 93.858333,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "IN",
@@ -54095,7 +53688,6 @@
       "lon": -63.239167,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "image": "images/mount-scenery.jpg",
@@ -54119,7 +53711,6 @@
       "lon": -84.230298,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "CR",
@@ -54142,7 +53733,6 @@
       "lon": -99.755608,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "MX",
@@ -55440,7 +55030,6 @@
       "topics": [
         "europa",
         "norden",
-        "slott-borgar",
         "byggnader",
         "kultur-konst"
       ],
@@ -55464,7 +55053,6 @@
       "lon": 23.538611,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "EE",
@@ -55487,7 +55075,6 @@
       "lon": -4.7608,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -55557,7 +55144,6 @@
       "lon": -71.503057,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "AR",
@@ -55579,7 +55165,6 @@
       "lon": -72.657222,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "PE",
@@ -55605,7 +55190,6 @@
       "lon": -85.616667,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "NI",
@@ -55629,7 +55213,6 @@
       "lon": -61.6634,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "FR",
@@ -55653,7 +55236,6 @@
       "lon": 36.456944,
       "topics": [
         "afrika",
-        "vulkaner",
         "natur"
       ],
       "country": "KE",
@@ -55676,7 +55258,6 @@
       "lon": 123.131944,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "PH",
@@ -55698,7 +55279,6 @@
       "lon": 115.375,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "ID",
@@ -55720,7 +55300,6 @@
       "lon": 61.133333,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "IR",
@@ -55743,7 +55322,6 @@
       "lon": -71.690833,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "PE",
@@ -55765,7 +55343,6 @@
       "lon": -78.140833,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "EC",
@@ -55791,7 +55368,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -55814,7 +55390,6 @@
       "lon": 24.294725,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "EE",
@@ -57116,7 +56691,6 @@
       "topics": [
         "europa",
         "norden",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "FI",
@@ -57141,7 +56715,6 @@
       "lon": -4.109164,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -57166,7 +56739,6 @@
       "lon": -2.19677,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -57189,7 +56761,6 @@
       "lon": -7.89,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader",
         "kanda-platser"
       ],
@@ -57214,7 +56785,6 @@
       "lon": -1.711003,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -57304,7 +56874,6 @@
       "lon": 42.82959,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "TR",
@@ -57327,7 +56896,6 @@
       "lon": -78.897286,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "EC",
@@ -57349,7 +56917,6 @@
       "lon": 110.44,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "ID",
@@ -57371,7 +56938,6 @@
       "lon": -78.713611,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "EC",
@@ -57394,7 +56960,6 @@
       "lon": 16.003333,
       "topics": [
         "afrika",
-        "vattenfall",
         "natur"
       ],
       "country": "AO",
@@ -57419,7 +56984,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -58461,7 +58025,6 @@
       "lon": 13.679611,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "DE",
@@ -58483,7 +58046,6 @@
       "lon": -0.611944,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "ES",
@@ -58507,7 +58069,6 @@
       "lon": 24.9835,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "UA",
@@ -58529,7 +58090,6 @@
       "lon": 14.315278,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "CZ",
@@ -58622,7 +58182,6 @@
       "lon": 169.441667,
       "topics": [
         "oceanien",
-        "vulkaner",
         "natur"
       ],
       "country": "VU",
@@ -58644,7 +58203,6 @@
       "lon": 103.13,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "ID",
@@ -58667,7 +58225,6 @@
       "lon": -62.8,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "KN",
@@ -58690,7 +58247,6 @@
       "lon": 8.766667,
       "topics": [
         "afrika",
-        "vulkaner",
         "natur"
       ],
       "country": "GQ",
@@ -58735,7 +58291,6 @@
       "lon": 22.600278,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "BG",
@@ -59861,7 +59416,6 @@
       "lon": 14.247656,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "IT",
@@ -59886,7 +59440,6 @@
       "lon": -3.181106,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -59909,7 +59462,6 @@
       "lon": 20.929167,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader",
         "historia"
       ],
@@ -59981,7 +59533,6 @@
       "lon": -87.006217,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "NI",
@@ -60008,7 +59559,6 @@
       "topics": [
         "europa",
         "norden",
-        "vulkaner",
         "natur"
       ],
       "country": "IS",
@@ -61432,7 +60982,6 @@
       "lon": 16.598889,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader",
         "historia"
       ],
@@ -61455,7 +61004,6 @@
       "lon": 2.980278,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "FR",
@@ -61479,7 +61027,6 @@
       "lon": -0.18353,
       "topics": [
         "afrika",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GH",
@@ -61504,7 +61051,6 @@
       "lon": -1.706078,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -61528,7 +61074,6 @@
       "lon": -3.0024,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -61552,7 +61097,6 @@
       "lon": -4.442,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -61575,7 +61119,6 @@
       "lon": 28.728889,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "RU",
@@ -61688,7 +61231,6 @@
       "lon": -109.288889,
       "topics": [
         "oceanien",
-        "vulkaner",
         "natur"
       ],
       "country": "CL",
@@ -61710,7 +61252,6 @@
       "lon": 127.333889,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "ID",
@@ -61731,7 +61272,6 @@
       "lon": -68.256111,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "AR",
@@ -61755,7 +61295,6 @@
       "lon": 14.216944,
       "topics": [
         "afrika",
-        "vattenfall",
         "natur"
       ],
       "country": "NA",
@@ -61781,7 +61320,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -61827,7 +61365,6 @@
       "lon": 26.544444,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "GR",
@@ -63274,7 +62811,6 @@
       "lon": 0.50163,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -63297,7 +62833,6 @@
       "lon": 13.18851,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader",
         "historia"
       ],
@@ -63321,7 +62856,6 @@
       "lon": 33.281083,
       "topics": [
         "afrika",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "CY",
@@ -63344,7 +62878,6 @@
       "lon": 19.358056,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "SK",
@@ -63367,7 +62900,6 @@
       "lon": 19.493,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "AL",
@@ -63708,7 +63240,6 @@
       "lon": 36.05,
       "topics": [
         "afrika",
-        "vulkaner",
         "natur"
       ],
       "country": "KE",
@@ -63730,7 +63261,6 @@
       "lon": 107.715703,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "ID",
@@ -63753,7 +63283,6 @@
       "lon": 107.6,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "ID",
@@ -63778,7 +63307,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -63803,7 +63331,6 @@
       "lon": 17.60833,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "BA",
@@ -63828,7 +63355,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -63852,7 +63378,6 @@
       "lon": 101.991667,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "LA",
@@ -65183,7 +64708,6 @@
       "lon": 19.129144,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "PL",
@@ -65348,7 +64872,6 @@
       "lon": -78.411111,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "EC",
@@ -65370,7 +64893,6 @@
       "lon": 106.981667,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "ID",
@@ -65393,7 +64915,6 @@
       "lon": -68.179167,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "BO",
@@ -65419,7 +64940,6 @@
       "topics": [
         "europa",
         "norden",
-        "vulkaner",
         "natur"
       ],
       "country": "IS",
@@ -65445,7 +64965,6 @@
       "topics": [
         "europa",
         "norden",
-        "vulkaner",
         "natur"
       ],
       "country": "IS",
@@ -65468,7 +64987,6 @@
       "lon": 25.4,
       "topics": [
         "europa",
-        "vulkaner",
         "natur"
       ],
       "country": "GR",
@@ -65491,7 +65009,6 @@
       "lon": -109.379444,
       "topics": [
         "oceanien",
-        "vulkaner",
         "natur"
       ],
       "country": "CL",
@@ -65514,7 +65031,6 @@
       "lon": -65.028076,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "CA",
@@ -65540,7 +65056,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -65563,7 +65078,6 @@
       "lon": 7.905506,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "CH",
@@ -65589,7 +65103,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "NO",
@@ -65612,7 +65125,6 @@
       "lon": 14.528028,
       "topics": [
         "afrika",
-        "grottor",
         "natur"
       ],
       "country": "MT",
@@ -65634,7 +65146,6 @@
       "lon": 40.353611,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "GE",
@@ -66246,7 +65757,6 @@
       "lon": -5.35,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -66270,7 +65780,6 @@
       "lon": 6.08694,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "LU",
@@ -66295,7 +65804,6 @@
       "lon": 16.51928,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "AT",
@@ -66318,7 +65826,6 @@
       "lon": -0.5409,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -66341,7 +65848,6 @@
       "lon": 10.455789,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "IT",
@@ -66367,7 +65873,6 @@
       "topics": [
         "europa",
         "norden",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "FI",
@@ -66394,7 +65899,6 @@
         "europa",
         "sverige",
         "norden",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "SE",
@@ -66416,7 +65920,6 @@
       "lon": 32.406959,
       "topics": [
         "afrika",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "CY",
@@ -66439,7 +65942,6 @@
       "lon": 21.678485,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader",
         "historia"
       ],
@@ -66649,7 +66151,6 @@
       "lon": 125.4075,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "ID",
@@ -66671,7 +66172,6 @@
       "lon": -70.760833,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "CL",
@@ -66692,7 +66192,6 @@
       "lon": 98.505556,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "ID",
@@ -66714,7 +66213,6 @@
       "lon": -71.351111,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "CL",
@@ -66741,7 +66239,6 @@
         "europa",
         "sverige",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "SE",
@@ -66790,7 +66287,6 @@
       "lon": -104.503308,
       "topics": [
         "amerika",
-        "grottor",
         "natur"
       ],
       "country": "US",
@@ -67215,7 +66711,6 @@
       "lon": 8.904636,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "IT",
@@ -67239,7 +66734,6 @@
       "lon": 22.199683,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "EE",
@@ -67261,7 +66755,6 @@
       "lon": 26.516667,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "UA",
@@ -67283,7 +66776,6 @@
       "lon": 12.169139,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader",
         "historia"
       ],
@@ -67309,7 +66801,6 @@
       "lon": -3.46425,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -67333,7 +66824,6 @@
       "lon": -3.46461,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -67359,7 +66849,6 @@
         "europa",
         "sverige",
         "norden",
-        "slott-borgar",
         "byggnader",
         "narke"
       ],
@@ -67511,7 +67000,6 @@
       "lon": -68.3614,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "AR",
@@ -67533,7 +67021,6 @@
       "lon": -68.483889,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "AR",
@@ -67556,7 +67043,6 @@
       "lon": -109.435278,
       "topics": [
         "oceanien",
-        "vulkaner",
         "natur"
       ],
       "country": "CL",
@@ -67578,7 +67064,6 @@
       "lon": -143.439297,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "US",
@@ -67600,7 +67085,6 @@
       "lon": 36.066667,
       "topics": [
         "afrika",
-        "vulkaner",
         "natur"
       ],
       "country": "KE",
@@ -67622,7 +67106,6 @@
       "lon": 141.241922,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "JP",
@@ -67646,7 +67129,6 @@
       "lon": -98.031944,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "MX",
@@ -67669,7 +67151,6 @@
       "lon": -68.468333,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "CL",
@@ -67691,7 +67172,6 @@
       "lon": 29.448333,
       "topics": [
         "afrika",
-        "vulkaner",
         "natur"
       ],
       "country": "CD",
@@ -67713,7 +67193,6 @@
       "lon": 143.913493,
       "topics": [
         "oceanien",
-        "vattenfall",
         "natur"
       ],
       "country": "AU",
@@ -67737,7 +67216,6 @@
       "lon": 7.914983,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "CH",
@@ -67760,7 +67238,6 @@
       "lon": 25.44506,
       "topics": [
         "afrika",
-        "grottor",
         "natur"
       ],
       "country": "GR",
@@ -67783,7 +67260,6 @@
       "lon": 16.734167,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "CZ",
@@ -68158,7 +67634,6 @@
       "lon": 33.637686,
       "topics": [
         "afrika",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "CY",
@@ -68180,7 +67655,6 @@
       "lon": 46.980833,
       "topics": [
         "asien",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "IR",
@@ -68202,7 +67676,6 @@
       "lon": -9.389597,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "PT",
@@ -68224,7 +67697,6 @@
       "lon": 16.331689,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "AT",
@@ -68246,7 +67718,6 @@
       "lon": 6.463889,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "FR",
@@ -68271,7 +67742,6 @@
       "lon": -1.32026,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -68294,7 +67764,6 @@
       "lon": -1.59111,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -68321,7 +67790,6 @@
         "europa",
         "sverige",
         "norden",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "SE",
@@ -68348,7 +67816,6 @@
         "europa",
         "sverige",
         "norden",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "SE",
@@ -68547,7 +68014,6 @@
       "lon": -70.433,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "AR",
@@ -68570,7 +68036,6 @@
       "lon": -90.65,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "EC",
@@ -68593,7 +68058,6 @@
       "lon": 141.12,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "JP",
@@ -68615,7 +68079,6 @@
       "lon": -69.864514,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "AR",
@@ -68638,7 +68101,6 @@
       "lon": 100.6925,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "ID",
@@ -68662,7 +68124,6 @@
       "lon": -61.675278,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "GD",
@@ -68684,7 +68145,6 @@
       "lon": -78.666667,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "EC",
@@ -68707,7 +68167,6 @@
       "lon": -72.445833,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "CL",
@@ -68732,7 +68191,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -68757,7 +68215,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -68782,7 +68239,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "NO",
@@ -68807,7 +68263,6 @@
       "lon": -13.438686,
       "topics": [
         "afrika",
-        "grottor",
         "natur"
       ],
       "country": "ES",
@@ -68829,7 +68284,6 @@
       "lon": 45.203611,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "AM",
@@ -69342,7 +68796,6 @@
       "lon": 21.841111,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "EE",
@@ -69365,7 +68818,6 @@
       "lon": -1.31389,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -69389,7 +68841,6 @@
       "lon": -1.59351,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -69411,7 +68862,6 @@
       "lon": 15.651083,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "HR",
@@ -69434,7 +68884,6 @@
       "lon": 39.07111,
       "topics": [
         "asien",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "SY",
@@ -69459,7 +68908,6 @@
       "lon": 3.15583,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "FR",
@@ -69481,7 +68929,6 @@
       "lon": 32.934167,
       "topics": [
         "afrika",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "CY",
@@ -69507,7 +68954,6 @@
         "europa",
         "sverige",
         "norden",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "SE",
@@ -69529,7 +68975,6 @@
       "lon": 36.010278,
       "topics": [
         "asien",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "JO",
@@ -69644,7 +69089,6 @@
       "lon": 39.82904,
       "topics": [
         "europa",
-        "vulkaner",
         "natur"
       ],
       "country": "TR",
@@ -69667,7 +69111,6 @@
       "lon": -69.5075,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "CL",
@@ -69692,7 +69135,6 @@
       "topics": [
         "europa",
         "norden",
-        "vulkaner",
         "natur"
       ],
       "country": "IS",
@@ -69714,7 +69156,6 @@
       "lon": -62.959722,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "image": "images/the-quill.jpg",
@@ -69735,7 +69176,6 @@
       "lon": 44.947256,
       "topics": [
         "asien",
-        "vulkaner",
         "natur"
       ],
       "country": "AM",
@@ -69757,7 +69197,6 @@
       "lon": -68.5,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "AR",
@@ -69779,7 +69218,6 @@
       "lon": -68.698333,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "BO",
@@ -69801,7 +69239,6 @@
       "lon": -68.833333,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "CL",
@@ -69823,7 +69260,6 @@
       "lon": 13.606389,
       "topics": [
         "afrika",
-        "vattenfall",
         "natur"
       ],
       "country": "CD",
@@ -69893,7 +69329,6 @@
       "lon": 16.084167,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "IT",
@@ -70219,7 +69654,6 @@
       "lon": 16.3089,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "AT",
@@ -70243,7 +69677,6 @@
       "lon": 9.416111,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "DE",
@@ -70266,7 +69699,6 @@
       "lon": -0.78256,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -70289,7 +69721,6 @@
       "lon": -1.093397,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader",
         "kultur-konst"
       ],
@@ -70315,7 +69746,6 @@
       "lon": -4.050253,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -70338,7 +69768,6 @@
       "lon": -1.61178,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -70365,7 +69794,6 @@
         "europa",
         "sverige",
         "norden",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "SE",
@@ -70388,7 +69816,6 @@
       "lon": 15.303611,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "PL",
@@ -70415,7 +69842,6 @@
         "europa",
         "sverige",
         "norden",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "SE",
@@ -70439,7 +69865,6 @@
       "lon": -1.35475,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -70461,7 +69886,6 @@
       "lon": 16.2475,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "HR",
@@ -70869,7 +70293,6 @@
       "lon": -123.004722,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "CA",
@@ -70891,7 +70314,6 @@
       "lon": -78.75,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "EC",
@@ -70914,7 +70336,6 @@
       "lon": -91.265833,
       "topics": [
         "amerika",
-        "vulkaner",
         "natur"
       ],
       "country": "GT",
@@ -70936,7 +70357,6 @@
       "lon": 29.416817,
       "topics": [
         "afrika",
-        "vulkaner",
         "natur"
       ],
       "country": "CD",
@@ -70961,7 +70381,6 @@
       "topics": [
         "europa",
         "norden",
-        "vulkaner",
         "natur"
       ],
       "country": "IS",
@@ -70986,7 +70405,6 @@
       "topics": [
         "europa",
         "norden",
-        "vulkaner",
         "natur"
       ],
       "country": "IS",
@@ -71011,7 +70429,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -71034,7 +70451,6 @@
       "lon": 110.443889,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "CN",
@@ -71059,7 +70475,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "NO",
@@ -71084,7 +70499,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "NO",
@@ -71108,7 +70522,6 @@
       "lon": -88.862353,
       "topics": [
         "amerika",
-        "grottor",
         "natur"
       ],
       "country": "BZ",
@@ -71131,7 +70544,6 @@
       "lon": 20.495325,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "SK",
@@ -71154,7 +70566,6 @@
       "lon": 21.68191,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "GR",
@@ -71543,7 +70954,6 @@
       "lon": 8.63992,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "DE",
@@ -71568,7 +70978,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -71591,7 +71000,6 @@
       "lon": 0.903047,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -71613,7 +71021,6 @@
       "lon": 19.79071,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "AL",
@@ -71636,7 +71043,6 @@
       "lon": 2.36222,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "FR",
@@ -71657,7 +71063,6 @@
       "lon": 12.754438,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "CZ",
@@ -71683,7 +71088,6 @@
       "topics": [
         "europa",
         "norden",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "FI",
@@ -71709,7 +71113,6 @@
       "topics": [
         "europa",
         "norden",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "FI",
@@ -71732,7 +71135,6 @@
       "lon": -1.26248,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -71756,7 +71158,6 @@
       "lon": -3.08972,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -71778,7 +71179,6 @@
       "lon": 15.652814,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "IT",
@@ -71800,7 +71200,6 @@
       "lon": 15.528,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "HR",
@@ -72019,7 +71418,6 @@
       "lon": -72.383333,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "CL",
@@ -72043,7 +71441,6 @@
       "lon": -74.293389,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "CO",
@@ -72067,7 +71464,6 @@
       "lon": -92.11595,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "MX",
@@ -72092,7 +71488,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "NO",
@@ -72113,7 +71508,6 @@
       "lon": -50.854444,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "BR",
@@ -72161,7 +71555,6 @@
       "lon": 8.788389,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "CH",
@@ -72187,7 +71580,6 @@
       "topics": [
         "europa",
         "norden",
-        "grottor",
         "natur"
       ],
       "country": "IS",
@@ -72522,7 +71914,6 @@
       "lon": -4.089504,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -72545,7 +71936,6 @@
       "lon": 26.352222,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "EE",
@@ -72567,7 +71957,6 @@
       "lon": 16.318889,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "CZ",
@@ -72589,7 +71978,6 @@
       "lon": 8.668333,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "DE",
@@ -72612,7 +72000,6 @@
       "lon": -1.115,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -72636,7 +72023,6 @@
       "lon": -1.804722,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -72660,7 +72046,6 @@
       "lon": -2.6757,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -72684,7 +72069,6 @@
       "lon": -2.718118,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -72706,7 +72090,6 @@
       "lon": -6.56125,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "IE",
@@ -72729,7 +72112,6 @@
       "lon": -0.388034,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -72753,7 +72135,6 @@
       "lon": 24.850278,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "LV",
@@ -72775,7 +72156,6 @@
       "lon": 36.827428,
       "topics": [
         "asien",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "JO",
@@ -72800,7 +72180,6 @@
       "lon": 1.34661,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -72824,7 +72203,6 @@
       "lon": -4.018476,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -72847,7 +72225,6 @@
       "lon": -5.94232,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -73029,7 +72406,6 @@
       "lon": -117.883767,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "CA",
@@ -73076,7 +72452,6 @@
       "lon": 117.981,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "PH",
@@ -73098,7 +72473,6 @@
       "lon": -5.939167,
       "topics": [
         "afrika",
-        "grottor",
         "natur"
       ],
       "country": "MA",
@@ -73651,7 +73025,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -73676,7 +73049,6 @@
       "lon": -1.7772,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -73699,7 +73071,6 @@
       "lon": 17.090843,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "PL",
@@ -73722,7 +73093,6 @@
       "lon": -3.85754,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -73744,7 +73114,6 @@
       "lon": 8.743381,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "CH",
@@ -73767,7 +73136,6 @@
       "lon": 24.173611,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "LV",
@@ -73790,7 +73158,6 @@
       "lon": 13.471376,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "DE",
@@ -73812,7 +73179,6 @@
       "lon": 7.765833,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "DE",
@@ -73839,7 +73205,6 @@
         "europa",
         "sverige",
         "norden",
-        "slott-borgar",
         "byggnader",
         "historia"
       ],
@@ -73866,7 +73231,6 @@
         "europa",
         "sverige",
         "norden",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "SE",
@@ -73892,7 +73256,6 @@
         "europa",
         "sverige",
         "norden",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "SE",
@@ -73915,7 +73278,6 @@
       "lon": 15.940765,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "HR",
@@ -73938,7 +73300,6 @@
       "lon": 11.144793,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "IT",
@@ -73963,7 +73324,6 @@
       "lon": -1.49063,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -73987,7 +73347,6 @@
       "lon": 24.103875,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "EE",
@@ -74013,7 +73372,6 @@
         "europa",
         "sverige",
         "norden",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "SE",
@@ -74036,7 +73394,6 @@
       "lon": 2.16617,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "ES",
@@ -74061,7 +73418,6 @@
       "lon": -2.850063,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -74085,7 +73441,6 @@
       "lon": -2.71802,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -74107,7 +73462,6 @@
       "lon": -4.90833,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader",
         "kultur-konst"
       ],
@@ -74131,7 +73485,6 @@
       "lon": 0.333114,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -74154,7 +73507,6 @@
       "lon": -1.610356,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -74312,7 +73664,6 @@
       "lon": 27.606389,
       "topics": [
         "afrika",
-        "vattenfall",
         "natur"
       ],
       "country": "CD",
@@ -74337,7 +73688,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "NO",
@@ -74361,7 +73711,6 @@
       "lon": -71.1475,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "CA",
@@ -74554,7 +73903,6 @@
       "lon": -4.41,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "ES",
@@ -74577,7 +73925,6 @@
       "lon": 35.317998,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "IL",
@@ -75295,7 +74642,6 @@
       "lon": -4.756389,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "FR",
@@ -75317,7 +74663,6 @@
       "lon": 15.59465,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "AT",
@@ -75339,7 +74684,6 @@
       "lon": -0.478,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "ES",
@@ -75362,7 +74706,6 @@
       "lon": -3.14089,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -75384,7 +74727,6 @@
       "lon": 13.8969,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "AT",
@@ -75407,7 +74749,6 @@
       "lon": 15.9325,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "AT",
@@ -75430,7 +74771,6 @@
       "lon": 26.544222,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "EE",
@@ -75454,7 +74794,6 @@
       "lon": -3.908333,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -75478,7 +74817,6 @@
       "lon": -1.78475,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -75500,7 +74838,6 @@
       "lon": 19.854,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "AL",
@@ -75523,7 +74860,6 @@
       "lon": -2.80562,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -75545,7 +74881,6 @@
       "lon": 14.3263,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "CZ",
@@ -75569,7 +74904,6 @@
       "lon": -2.6157,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -75748,7 +75082,6 @@
       "lon": 0.333056,
       "topics": [
         "afrika",
-        "vattenfall",
         "natur"
       ],
       "country": "GH",
@@ -75770,7 +75103,6 @@
       "lon": -79.07,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "US",
@@ -75794,7 +75126,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -75819,7 +75150,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -75844,7 +75174,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "NO",
@@ -75870,7 +75199,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -75892,7 +75220,6 @@
       "lon": -5.328889,
       "topics": [
         "europa",
-        "grottor",
         "natur",
         "kultur-konst"
       ],
@@ -75915,7 +75242,6 @@
       "lon": 48.303881,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "IR",
@@ -75937,7 +75263,6 @@
       "lon": -5.067778,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "ES",
@@ -76776,7 +76101,6 @@
       "lon": 28.606979,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "BG",
@@ -76798,7 +76122,6 @@
       "lon": -75.53806,
       "topics": [
         "amerika",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "CO",
@@ -76822,7 +76145,6 @@
       "lon": 6.4925,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "FR",
@@ -76844,7 +76166,6 @@
       "lon": 16.3581,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "AT",
@@ -76868,7 +76189,6 @@
       "lon": -1.94991,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -76891,7 +76211,6 @@
       "lon": 12.152122,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "DE",
@@ -76913,7 +76232,6 @@
       "lon": 11.463869,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "DE",
@@ -76935,7 +76253,6 @@
       "lon": 16.424439,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "AT",
@@ -76957,7 +76274,6 @@
       "lon": 14.192405,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "CZ",
@@ -76980,7 +76296,6 @@
       "lon": -4.2325,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -77005,7 +76320,6 @@
       "lon": 0.60153,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -77028,7 +76342,6 @@
       "lon": 1.4039,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader",
         "historia"
       ],
@@ -77053,7 +76366,6 @@
       "lon": -5.654941,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -77080,7 +76392,6 @@
         "europa",
         "sverige",
         "norden",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "SE",
@@ -77104,7 +76415,6 @@
       "lon": -4.305735,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -77126,7 +76436,6 @@
       "lon": -0.2039,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "FR",
@@ -77149,7 +76458,6 @@
       "lon": -2.439917,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -77170,7 +76478,6 @@
       "lon": -0.860833,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader",
         "kultur-konst"
       ],
@@ -77195,7 +76502,6 @@
       "lon": 19.581842,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "PL",
@@ -77218,7 +76524,6 @@
       "lon": 0.526857,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -77509,7 +76814,6 @@
       "lon": -96.276004,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "MX",
@@ -77532,7 +76836,6 @@
       "lon": -11.1025,
       "topics": [
         "afrika",
-        "vattenfall",
         "natur"
       ],
       "country": "ML",
@@ -77554,7 +76857,6 @@
       "lon": 151.769558,
       "topics": [
         "oceanien",
-        "vattenfall",
         "natur"
       ],
       "country": "AU",
@@ -77575,7 +76877,6 @@
       "lon": 81.865278,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "IN",
@@ -77600,7 +76901,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "FI",
@@ -77622,7 +76922,6 @@
       "lon": 18.448842,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "BA",
@@ -77643,7 +76942,6 @@
       "lon": -5.05635,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "ES",
@@ -77665,7 +76963,6 @@
       "lon": 82.6784,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "CN",
@@ -77687,7 +76984,6 @@
       "lon": 73.481945,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "IN",
@@ -77710,7 +77006,6 @@
       "lon": -0.058508,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "FR",
@@ -77732,7 +77027,6 @@
       "lon": 40.85,
       "topics": [
         "afrika",
-        "grottor",
         "natur"
       ],
       "country": "ET",
@@ -77753,7 +77047,6 @@
       "lon": 54.408622,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "IR",
@@ -77775,7 +77068,6 @@
       "lon": 45.232296,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "AZ",
@@ -77797,7 +77089,6 @@
       "lon": -5.27007,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "ES",
@@ -78463,7 +77754,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -78489,7 +77779,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -78511,7 +77800,6 @@
       "lon": 7.44306,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "DE",
@@ -78534,7 +77822,6 @@
       "lon": 19.687158,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GR",
@@ -78556,7 +77843,6 @@
       "lon": 7.72414,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "DE",
@@ -78578,7 +77864,6 @@
       "lon": -5.023711,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "ES",
@@ -78601,7 +77886,6 @@
       "lon": -1.956111,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -78625,7 +77909,6 @@
       "lon": -3.420726,
       "topics": [
         "europa",
-        "slott-borgar",
         "byggnader"
       ],
       "country": "GB",
@@ -78788,7 +78071,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "NO",
@@ -78812,7 +78094,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -78837,7 +78118,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -78860,7 +78140,6 @@
       "lon": 44.446111,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "IQ",
@@ -78925,7 +78204,6 @@
       "lon": 14.283,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "MT",
@@ -78947,7 +78225,6 @@
       "lon": 23.493731,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "BG",
@@ -78974,7 +78251,6 @@
         "europa",
         "sverige",
         "norden",
-        "grottor",
         "natur"
       ],
       "country": "SE",
@@ -80059,7 +79335,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -80301,7 +79576,6 @@
       "lon": 80.5,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "LK",
@@ -80323,7 +79597,6 @@
       "lon": 130.7158,
       "topics": [
         "oceanien",
-        "vattenfall",
         "natur"
       ],
       "country": "AU",
@@ -80345,7 +79618,6 @@
       "lon": -61.6522,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "FR",
@@ -80366,7 +79638,6 @@
       "lon": 30.08,
       "topics": [
         "afrika",
-        "vattenfall",
         "natur"
       ],
       "country": "BI",
@@ -80457,7 +79728,6 @@
       "topics": [
         "europa",
         "norden",
-        "grottor",
         "natur"
       ],
       "country": "IS",
@@ -80481,7 +79751,6 @@
       "lon": -89.4564,
       "topics": [
         "amerika",
-        "grottor",
         "natur"
       ],
       "country": "MX",
@@ -80507,7 +79776,6 @@
       "lon": -86.1,
       "topics": [
         "amerika",
-        "grottor",
         "natur"
       ],
       "country": "US",
@@ -80530,7 +79798,6 @@
       "lon": 35.218264,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "IL",
@@ -80556,7 +79823,6 @@
       "lon": 77.772117,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "IN",
@@ -80579,7 +79845,6 @@
       "lon": 106.300362,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "VN",
@@ -81399,7 +80664,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -81421,7 +80685,6 @@
       "lon": 18.679139,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader",
         "historia"
       ],
@@ -81444,7 +80707,6 @@
       "lon": 30.760056,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "UA",
@@ -81468,7 +80730,6 @@
       "lon": 26.679722,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "RU",
@@ -81841,7 +81102,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -81862,7 +81122,6 @@
       "lon": 16.0047,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "BA",
@@ -81884,7 +81143,6 @@
       "lon": 80.366667,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "LK",
@@ -81906,7 +81164,6 @@
       "lon": 153.270906,
       "topics": [
         "oceanien",
-        "vattenfall",
         "natur"
       ],
       "country": "AU",
@@ -81927,7 +81184,6 @@
       "lon": 51.89372,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "IR",
@@ -81997,7 +81253,6 @@
       "lon": 34.9275,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "IL",
@@ -82020,7 +81275,6 @@
       "lon": -3.503,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "GB",
@@ -82041,7 +81295,6 @@
       "lon": 121.18659,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "PH",
@@ -82063,7 +81316,6 @@
       "lon": 75.311944,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "IN",
@@ -83041,7 +82293,6 @@
       "lon": 8.081667,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "DE",
@@ -83062,7 +82313,6 @@
       "lon": 32.311667,
       "topics": [
         "afrika",
-        "fyrar",
         "byggnader"
       ],
       "country": "EG",
@@ -83084,7 +82334,6 @@
       "lon": 28.985431,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "TR",
@@ -83109,7 +82358,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -83441,7 +82689,6 @@
       "lon": -11.345278,
       "topics": [
         "afrika",
-        "vattenfall",
         "natur"
       ],
       "country": "ML",
@@ -83464,7 +82711,6 @@
       "lon": 8.065,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "CH",
@@ -83486,7 +82732,6 @@
       "lon": 13.796417,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "SI",
@@ -83507,7 +82752,6 @@
       "lon": -79.980897,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "CA",
@@ -83528,7 +82772,6 @@
       "lon": 80.629722,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "LK",
@@ -83549,7 +82792,6 @@
       "lon": 80.06714,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "IN",
@@ -83570,7 +82812,6 @@
       "lon": 81.302761,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "IN",
@@ -83593,7 +82834,6 @@
       "lon": -2.2898,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "GB",
@@ -83614,7 +82854,6 @@
       "lon": 153.124722,
       "topics": [
         "oceanien",
-        "vattenfall",
         "natur"
       ],
       "country": "AU",
@@ -83635,7 +82874,6 @@
       "lon": -3.9915,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "GB",
@@ -83656,7 +82894,6 @@
       "lon": 34.7509,
       "topics": [
         "afrika",
-        "vattenfall",
         "natur"
       ],
       "country": "MW",
@@ -83680,7 +82917,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -83704,7 +82940,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -83725,7 +82960,6 @@
       "lon": -41.4551,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "BR",
@@ -83858,7 +83092,6 @@
       "lon": 7.535556,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "IT",
@@ -83880,7 +83113,6 @@
       "lon": 15.3796,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "AT",
@@ -83906,7 +83138,6 @@
       "lon": 10.4503,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "DE",
@@ -83927,7 +83158,6 @@
       "lon": -6.370893,
       "topics": [
         "europa",
-        "grottor",
         "natur",
         "kultur-konst"
       ],
@@ -83949,7 +83179,6 @@
       "lon": 126.770139,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "KR",
@@ -83971,7 +83200,6 @@
       "lon": 45.58917,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "AZ",
@@ -84791,7 +84019,6 @@
       "lon": 14.198889,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "IT",
@@ -84817,7 +84044,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -84839,7 +84065,6 @@
       "lon": -4.566944,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "FR",
@@ -84860,7 +84085,6 @@
       "lon": -9.604944,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "IE",
@@ -84883,7 +84107,6 @@
       "lon": 24.5106,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "EE",
@@ -84904,7 +84127,6 @@
       "lon": 20.009,
       "topics": [
         "afrika",
-        "fyrar",
         "byggnader"
       ],
       "country": "ZA",
@@ -84926,7 +84148,6 @@
       "lon": -15.59893,
       "topics": [
         "afrika",
-        "fyrar",
         "byggnader",
         "kultur-konst"
       ],
@@ -84949,7 +84170,6 @@
       "lon": -71.857091,
       "topics": [
         "amerika",
-        "fyrar",
         "byggnader"
       ],
       "country": "US",
@@ -85671,7 +84891,6 @@
       "lon": 13.495604,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "SI",
@@ -85694,7 +84913,6 @@
       "lon": -3.378941,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "GB",
@@ -85715,7 +84933,6 @@
       "lon": -108.212778,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "MX",
@@ -85742,7 +84959,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -85765,7 +84981,6 @@
       "lon": -5.2892,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "GB",
@@ -85787,7 +85002,6 @@
       "lon": 15.935278,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "AT",
@@ -85809,7 +85023,6 @@
       "lon": 10.02962,
       "topics": [
         "afrika",
-        "vattenfall",
         "natur"
       ],
       "country": "CM",
@@ -85830,7 +85043,6 @@
       "lon": 45.66831,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "AM",
@@ -85964,7 +85176,6 @@
       "lon": 11.42,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "DE",
@@ -85987,7 +85198,6 @@
       "lon": 35.342914,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "IL",
@@ -86011,7 +85221,6 @@
       "topics": [
         "europa",
         "norden",
-        "grottor",
         "natur"
       ],
       "country": "NO",
@@ -86033,7 +85242,6 @@
       "lon": 15.3956,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "AT",
@@ -86056,7 +85264,6 @@
       "lon": -68.94824,
       "topics": [
         "amerika",
-        "grottor",
         "natur"
       ],
       "country": "CW",
@@ -86078,7 +85285,6 @@
       "lon": 35.385278,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "IL",
@@ -86101,7 +85307,6 @@
       "lon": 35.023056,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "IL",
@@ -86123,7 +85328,6 @@
       "lon": 15.3794,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "AT",
@@ -87266,7 +86470,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -87288,7 +86491,6 @@
       "lon": -66.950472,
       "topics": [
         "amerika",
-        "fyrar",
         "byggnader"
       ],
       "country": "US",
@@ -87309,7 +86511,6 @@
       "lon": -5.12901,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "FR",
@@ -87334,7 +86535,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -87355,7 +86555,6 @@
       "lon": 36.638889,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "UA",
@@ -87381,7 +86580,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -87407,7 +86605,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -87433,7 +86630,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -87455,7 +86651,6 @@
       "lon": 32.4063,
       "topics": [
         "afrika",
-        "fyrar",
         "byggnader"
       ],
       "country": "CY",
@@ -87479,7 +86674,6 @@
       "lon": 8.35458,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "DE",
@@ -88113,7 +87307,6 @@
       "lon": 9.167028,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "CH",
@@ -88136,7 +87329,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "NO",
@@ -88163,7 +87355,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -88357,7 +87548,6 @@
       "lon": -13.432052,
       "topics": [
         "afrika",
-        "grottor",
         "natur"
       ],
       "country": "ES",
@@ -88379,7 +87569,6 @@
       "lon": 115.087778,
       "topics": [
         "oceanien",
-        "grottor",
         "natur"
       ],
       "country": "AU",
@@ -88402,7 +87591,6 @@
       "lon": 150.475278,
       "topics": [
         "oceanien",
-        "grottor",
         "natur"
       ],
       "country": "AU",
@@ -88425,7 +87613,6 @@
       "lon": 22.380029,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "GR",
@@ -88446,7 +87633,6 @@
       "lon": -64.728056,
       "topics": [
         "amerika",
-        "grottor",
         "natur"
       ],
       "country": "GB",
@@ -88468,7 +87654,6 @@
       "lon": 49.849819,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "IR",
@@ -88489,7 +87674,6 @@
       "lon": 129.006111,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "KR",
@@ -89199,7 +88383,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -89224,7 +88407,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -89249,7 +88431,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -89274,7 +88455,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -89299,7 +88479,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -89323,7 +88502,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -89349,7 +88527,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -89374,7 +88551,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -89397,7 +88573,6 @@
       "lon": -70.207778,
       "topics": [
         "amerika",
-        "fyrar",
         "byggnader"
       ],
       "country": "US",
@@ -89422,7 +88597,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -89447,7 +88621,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -89470,7 +88643,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "IS",
@@ -89495,7 +88667,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -89517,7 +88688,6 @@
       "lon": 18.399942,
       "topics": [
         "afrika",
-        "fyrar",
         "byggnader"
       ],
       "country": "ZA",
@@ -89542,7 +88712,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -89564,7 +88733,6 @@
       "lon": -34.796641,
       "topics": [
         "amerika",
-        "fyrar",
         "byggnader"
       ],
       "country": "BR",
@@ -89585,7 +88753,6 @@
       "lon": -5.159167,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "GB",
@@ -89607,7 +88774,6 @@
       "lon": 120.852778,
       "topics": [
         "asien",
-        "fyrar",
         "byggnader"
       ],
       "country": "TW",
@@ -89628,7 +88794,6 @@
       "lon": -1.2979,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "GB",
@@ -89651,7 +88816,6 @@
       "lon": 2.623632,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "ES",
@@ -89673,7 +88837,6 @@
       "lon": 29.6165,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "TR",
@@ -89694,7 +88857,6 @@
       "lon": -1.24428,
       "topics": [
         "afrika",
-        "fyrar",
         "byggnader"
       ],
       "country": "GH",
@@ -90130,7 +89292,6 @@
       "lon": 145.815847,
       "topics": [
         "oceanien",
-        "vattenfall",
         "natur"
       ],
       "country": "AU",
@@ -90154,7 +89315,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -90175,7 +89335,6 @@
       "lon": 152.283333,
       "topics": [
         "oceanien",
-        "vattenfall",
         "natur"
       ],
       "country": "AU",
@@ -90325,7 +89484,6 @@
       "lon": -2.36795,
       "topics": [
         "europa",
-        "grottor",
         "natur",
         "kultur-konst"
       ],
@@ -90352,7 +89510,6 @@
       "lon": 11.2169,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "DE",
@@ -90374,7 +89531,6 @@
       "lon": 9.622779,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "IT",
@@ -90395,7 +89551,6 @@
       "lon": 23.876944,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "GR",
@@ -90417,7 +89572,6 @@
       "lon": -2.72814,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "ES",
@@ -90438,7 +89592,6 @@
       "lon": 6.90607,
       "topics": [
         "afrika",
-        "grottor",
         "natur"
       ],
       "country": "NG",
@@ -90924,7 +90077,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -90949,7 +90101,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -90973,7 +90124,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -90998,7 +90148,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -91023,7 +90172,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -91045,7 +90193,6 @@
       "lon": -4.770833,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "FR",
@@ -91069,7 +90216,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -91092,7 +90238,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -91115,7 +90260,6 @@
       "lon": 8.495833,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "DE",
@@ -91139,7 +90283,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -91163,7 +90306,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -91185,7 +90327,6 @@
       "lon": 2.364167,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "FR",
@@ -91207,7 +90348,6 @@
       "lon": 18.4617,
       "topics": [
         "afrika",
-        "fyrar",
         "byggnader"
       ],
       "country": "ZA",
@@ -91232,7 +90372,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -91254,7 +90393,6 @@
       "lon": 29.014881,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "TR",
@@ -91277,7 +90415,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -91301,7 +90438,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -91328,7 +90464,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -91351,7 +90486,6 @@
       "lon": 21.974444,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "LV",
@@ -91373,7 +90507,6 @@
       "lon": 14.436667,
       "topics": [
         "afrika",
-        "fyrar",
         "byggnader"
       ],
       "country": "NA",
@@ -91397,7 +90530,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -91418,7 +90550,6 @@
       "lon": 0.96928,
       "topics": [
         "afrika",
-        "fyrar",
         "byggnader"
       ],
       "country": "GH",
@@ -91439,7 +90570,6 @@
       "lon": 34.843497,
       "topics": [
         "asien",
-        "fyrar",
         "byggnader"
       ],
       "country": "EG",
@@ -92007,7 +91137,6 @@
       "lon": 150.456389,
       "topics": [
         "oceanien",
-        "vattenfall",
         "natur"
       ],
       "country": "AU",
@@ -92028,7 +91157,6 @@
       "lon": -9.11682,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "ES",
@@ -92055,7 +91183,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -92078,7 +91205,6 @@
       "lon": -114.357,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "US",
@@ -92104,7 +91230,6 @@
         "europa",
         "sverige",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "SE",
@@ -92131,7 +91256,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -92154,7 +91278,6 @@
       "lon": 15.963177,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "HR",
@@ -92181,7 +91304,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -92204,7 +91326,6 @@
       "lon": -4.035336,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "GB",
@@ -92225,7 +91346,6 @@
       "lon": 80.5,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "LK",
@@ -92246,7 +91366,6 @@
       "lon": 45.494,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "IR",
@@ -92268,7 +91387,6 @@
       "lon": 18.11653,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "HU",
@@ -92290,7 +91408,6 @@
       "lon": -0.985739,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "ES",
@@ -92310,7 +91427,6 @@
       "lon": -7.211222,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "ES",
@@ -92331,7 +91447,6 @@
       "lon": -98.999525,
       "topics": [
         "amerika",
-        "grottor",
         "natur"
       ],
       "country": "MX",
@@ -92352,7 +91467,6 @@
       "lon": -72.09,
       "topics": [
         "amerika",
-        "grottor",
         "natur"
       ],
       "country": "CA",
@@ -92377,7 +91491,6 @@
       "lon": 34.966261,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "IL",
@@ -92398,7 +91511,6 @@
       "lon": 23.386931,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "BG",
@@ -92419,7 +91531,6 @@
       "lon": 28.297,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "TR",
@@ -92441,7 +91552,6 @@
       "lon": 16.698611,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "BA",
@@ -92462,7 +91572,6 @@
       "lon": 81.935,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "IN",
@@ -92485,7 +91594,6 @@
       "lon": -3.5,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "ES",
@@ -92507,7 +91615,6 @@
       "lon": 13.7186,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "AT",
@@ -93218,7 +92325,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -93240,7 +92346,6 @@
       "lon": -3.227114,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "FR",
@@ -93264,7 +92369,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -93288,7 +92392,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -93310,7 +92413,6 @@
       "lon": 11.019167,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "DE",
@@ -93332,7 +92434,6 @@
       "lon": -61.259972,
       "topics": [
         "amerika",
-        "fyrar",
         "byggnader"
       ],
       "country": "AR",
@@ -93356,7 +92457,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -93380,7 +92480,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -93403,7 +92502,6 @@
       "lon": 27.641167,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "RU",
@@ -93428,7 +92526,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -93452,7 +92549,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -93473,7 +92569,6 @@
       "lon": -75.5633,
       "topics": [
         "amerika",
-        "fyrar",
         "byggnader"
       ],
       "country": "US",
@@ -93495,7 +92590,6 @@
       "lon": 32.494167,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "UA",
@@ -93518,7 +92612,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -93541,7 +92634,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -93564,7 +92656,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -93588,7 +92679,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -93611,7 +92701,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -93634,7 +92723,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -93656,7 +92744,6 @@
       "lon": 115.503994,
       "topics": [
         "oceanien",
-        "fyrar",
         "byggnader"
       ],
       "country": "AU",
@@ -93683,7 +92770,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -93707,7 +92793,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader",
         "historia"
       ],
@@ -93730,7 +92815,6 @@
       "lon": 120.511,
       "topics": [
         "asien",
-        "fyrar",
         "byggnader"
       ],
       "country": "TW",
@@ -93754,7 +92838,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -93777,7 +92860,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -93801,7 +92883,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -93825,7 +92906,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -93849,7 +92929,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -93871,7 +92950,6 @@
       "lon": -4.85719,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "GB",
@@ -93895,7 +92973,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -93916,7 +92993,6 @@
       "lon": -0.211975,
       "topics": [
         "afrika",
-        "fyrar",
         "byggnader"
       ],
       "country": "GH",
@@ -94331,7 +93407,6 @@
         "europa",
         "sverige",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "SE",
@@ -94353,7 +93428,6 @@
       "lon": -7.0775,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "FO",
@@ -94375,7 +93449,6 @@
       "lon": 10.9476,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "AT",
@@ -94399,7 +93472,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -94426,7 +93498,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -94452,7 +93523,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -94473,7 +93543,6 @@
       "lon": 45.28888,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "AM",
@@ -94494,7 +93563,6 @@
       "lon": -2.501667,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "ES",
@@ -94515,7 +93583,6 @@
       "lon": 114.0175,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "CN",
@@ -94537,7 +93604,6 @@
       "lon": 19.964722,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "AL",
@@ -94558,7 +93624,6 @@
       "lon": 45.205795,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "AM",
@@ -94580,7 +93645,6 @@
       "lon": 21.657169,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "GR",
@@ -94602,7 +93666,6 @@
       "lon": 21.28453,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "GR",
@@ -94623,7 +93686,6 @@
       "lon": 35.509272,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "IL",
@@ -95151,7 +94213,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -95175,7 +94236,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -95199,7 +94259,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -95223,7 +94282,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -95248,7 +94306,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -95271,7 +94328,6 @@
       "lon": 11.238056,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "DE",
@@ -95298,7 +94354,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -95320,7 +94375,6 @@
       "lon": 10.8794,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "DE",
@@ -95342,7 +94396,6 @@
       "lon": 152.937,
       "topics": [
         "oceanien",
-        "fyrar",
         "byggnader"
       ],
       "country": "AU",
@@ -95364,7 +94417,6 @@
       "lon": -1.804769,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "FR",
@@ -95388,7 +94440,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -95410,7 +94461,6 @@
       "lon": -1.62733,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "GB",
@@ -95434,7 +94484,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -95456,7 +94505,6 @@
       "lon": 3.05342,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "ES",
@@ -95478,7 +94526,6 @@
       "lon": -85.4795,
       "topics": [
         "amerika",
-        "fyrar",
         "byggnader"
       ],
       "country": "US",
@@ -95499,7 +94546,6 @@
       "lon": -81.2886,
       "topics": [
         "amerika",
-        "fyrar",
         "byggnader"
       ],
       "country": "US",
@@ -95522,7 +94568,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -95545,7 +94590,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -95569,7 +94613,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -95596,7 +94639,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -95620,7 +94662,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -95644,7 +94685,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -95667,7 +94707,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -95690,7 +94729,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -95714,7 +94752,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -95739,7 +94776,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -95763,7 +94799,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -95786,7 +94821,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -95811,7 +94845,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -95835,7 +94868,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -95857,7 +94889,6 @@
       "lon": 14.524041,
       "topics": [
         "afrika",
-        "fyrar",
         "byggnader"
       ],
       "country": "NA",
@@ -95878,7 +94909,6 @@
       "lon": 31.088389,
       "topics": [
         "afrika",
-        "fyrar",
         "byggnader"
       ],
       "country": "ZA",
@@ -95902,7 +94932,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -95925,7 +94954,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -95949,7 +94977,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -95971,7 +94998,6 @@
       "lon": 10.33406,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "IT",
@@ -95992,7 +95018,6 @@
       "lon": -2.04858,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "GB",
@@ -96016,7 +95041,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -96040,7 +95064,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -96062,7 +95085,6 @@
       "lon": 34.990833,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "UA",
@@ -96085,7 +95107,6 @@
       "lon": 30.68095,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "UA",
@@ -96108,7 +95129,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -96134,7 +95154,6 @@
       "lon": 13.114167,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "DE",
@@ -96161,7 +95180,6 @@
         "europa",
         "sverige",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "SE",
@@ -96183,7 +95201,6 @@
       "lon": -124.352,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "CA",
@@ -96204,7 +95221,6 @@
       "lon": 145.586389,
       "topics": [
         "oceanien",
-        "vattenfall",
         "natur"
       ],
       "country": "AU",
@@ -96225,7 +95241,6 @@
       "lon": 2.314722,
       "topics": [
         "afrika",
-        "vattenfall",
         "natur"
       ],
       "country": "BF",
@@ -96246,7 +95261,6 @@
       "lon": 15.2171,
       "topics": [
         "afrika",
-        "vattenfall",
         "natur"
       ],
       "country": "CM",
@@ -96268,7 +95282,6 @@
       "lon": -61.35,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "DM",
@@ -96293,7 +95306,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -96315,7 +95327,6 @@
       "lon": -6.78075,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "FO",
@@ -96339,7 +95350,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -96366,7 +95376,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -96390,7 +95399,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -96414,7 +95422,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -96435,7 +95442,6 @@
       "lon": 107.618149,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "ID",
@@ -96462,7 +95468,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -96486,7 +95491,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -96507,7 +95511,6 @@
       "lon": -73.831111,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "CA",
@@ -96530,7 +95533,6 @@
         "europa",
         "sverige",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "SE",
@@ -96552,7 +95554,6 @@
       "lon": 13.0844,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "AT",
@@ -96574,7 +95575,6 @@
       "lon": -4.016667,
       "topics": [
         "afrika",
-        "grottor",
         "natur"
       ],
       "country": "MA",
@@ -96595,7 +95595,6 @@
       "lon": 115.0342,
       "topics": [
         "oceanien",
-        "grottor",
         "natur"
       ],
       "country": "AU",
@@ -96617,7 +95616,6 @@
       "topics": [
         "europa",
         "norden",
-        "grottor",
         "natur"
       ],
       "country": "IS",
@@ -96639,7 +95637,6 @@
       "lon": 14.517583,
       "topics": [
         "afrika",
-        "grottor",
         "natur"
       ],
       "country": "MT",
@@ -96781,7 +95778,6 @@
       "lon": -1.41028,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "FR",
@@ -96803,7 +95799,6 @@
       "lon": 8.559953,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "DE",
@@ -96825,7 +95820,6 @@
       "lon": 11.095616,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "DE",
@@ -96849,7 +95843,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -96871,7 +95864,6 @@
       "lon": 8.57493,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "DE",
@@ -96893,7 +95885,6 @@
       "lon": 10.153896,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "DE",
@@ -96915,7 +95906,6 @@
       "lon": 11.310833,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "DE",
@@ -96937,7 +95927,6 @@
       "lon": 11.09024,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "DE",
@@ -96959,7 +95948,6 @@
       "lon": 11.6936,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "DE",
@@ -96981,7 +95969,6 @@
       "lon": 10.273611,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "DE",
@@ -97002,7 +95989,6 @@
       "lon": -69.424167,
       "topics": [
         "amerika",
-        "fyrar",
         "byggnader"
       ],
       "country": "CA",
@@ -97025,7 +96011,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -97045,7 +96030,6 @@
       "lon": -82.872222,
       "topics": [
         "amerika",
-        "fyrar",
         "byggnader"
       ],
       "country": "US",
@@ -97068,7 +96052,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -97091,7 +96074,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -97112,7 +96094,6 @@
       "lon": -1.303963,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "GB",
@@ -97135,7 +96116,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -97158,7 +96138,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -97183,7 +96162,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -97205,7 +96183,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -97228,7 +96205,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -97253,7 +96229,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -97277,7 +96252,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "NO",
@@ -97301,7 +96275,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -97324,7 +96297,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -97348,7 +96320,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -97372,7 +96343,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -97395,7 +96365,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -97419,7 +96388,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -97440,7 +96408,6 @@
       "lon": -2.37592,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "GB",
@@ -97463,7 +96430,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "FI",
@@ -97484,7 +96450,6 @@
       "lon": 2.18806,
       "topics": [
         "europa",
-        "fyrar",
         "byggnader"
       ],
       "country": "DZ",
@@ -97507,7 +96472,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -97530,7 +96494,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -97551,7 +96514,6 @@
       "lon": 39.303333,
       "topics": [
         "afrika",
-        "fyrar",
         "byggnader"
       ],
       "country": "TZ",
@@ -97573,7 +96535,6 @@
       "lon": -38.470409,
       "topics": [
         "amerika",
-        "fyrar",
         "byggnader"
       ],
       "country": "BR",
@@ -97597,7 +96558,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -97622,7 +96582,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -97648,7 +96607,6 @@
         "europa",
         "sverige",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "SE",
@@ -97672,7 +96630,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "FI",
@@ -97696,7 +96653,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "NO",
@@ -97717,7 +96673,6 @@
       "lon": 106.816667,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "ID",
@@ -97738,7 +96693,6 @@
       "lon": 107.616667,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "ID",
@@ -97761,7 +96715,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "NO",
@@ -97783,7 +96736,6 @@
       "lon": 13.796111,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "AT",
@@ -97805,7 +96757,6 @@
       "lon": 13.752306,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "AT",
@@ -97827,7 +96778,6 @@
       "lon": 14.1668,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "AT",
@@ -97849,9 +96799,7 @@
       "lon": 15.487394,
       "topics": [
         "europa",
-        "vattenfall",
-        "natur",
-        "grottor"
+        "natur"
       ],
       "country": "AT",
       "image": "images/wasserfall-zum-toten-weib.jpg",
@@ -97877,7 +96825,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -97898,7 +96845,6 @@
       "lon": 146.36931,
       "topics": [
         "oceanien",
-        "vattenfall",
         "natur"
       ],
       "country": "AU",
@@ -97925,7 +96871,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -97946,7 +96891,6 @@
       "lon": 20.061389,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "HU",
@@ -97967,7 +96911,6 @@
       "lon": 35.58006,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "IL",
@@ -97990,7 +96933,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -98016,7 +96958,6 @@
       "lon": 10.694782,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "DE",
@@ -98038,7 +96979,6 @@
       "lon": 13.7642,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "AT",
@@ -98063,7 +97003,6 @@
         "europa",
         "sverige",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "SE",
@@ -98089,7 +97028,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -98110,7 +97048,6 @@
       "lon": -4.51893,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "GB",
@@ -98131,7 +97068,6 @@
       "lon": 144.737,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "US",
@@ -98158,7 +97094,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -98184,7 +97119,6 @@
       "lon": 11.0881,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "DE",
@@ -98206,7 +97140,6 @@
       "lon": 15.625771,
       "topics": [
         "afrika",
-        "grottor",
         "natur"
       ],
       "country": "NA",
@@ -98228,7 +97161,6 @@
       "lon": 16.2551,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "AT",
@@ -98250,7 +97182,6 @@
       "lon": 16.2354,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "AT",
@@ -98272,7 +97203,6 @@
       "lon": 15.5497,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "AT",
@@ -98294,7 +97224,6 @@
       "lon": 15.9822,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "AT",
@@ -98316,7 +97245,6 @@
       "lon": 13.7204,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "AT",
@@ -98338,7 +97266,6 @@
       "lon": 16.2007,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "AT",
@@ -98360,7 +97287,6 @@
       "lon": 9.65969,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "IT",
@@ -98382,7 +97308,6 @@
       "lon": -4.828834,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "ES",
@@ -98404,7 +97329,6 @@
       "lon": -4.127421,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "ES",
@@ -98425,7 +97349,6 @@
       "lon": -76.643974,
       "topics": [
         "amerika",
-        "grottor",
         "natur"
       ],
       "country": "PE",
@@ -98446,7 +97369,6 @@
       "lon": -5.354077,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "GB",
@@ -98467,7 +97389,6 @@
       "lon": -99.027611,
       "topics": [
         "amerika",
-        "grottor",
         "natur"
       ],
       "country": "MX",
@@ -98488,7 +97409,6 @@
       "lon": -79.7116,
       "topics": [
         "amerika",
-        "grottor",
         "natur"
       ],
       "country": "US",
@@ -98509,7 +97429,6 @@
       "lon": 5.76466,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "FR",
@@ -98530,7 +97449,6 @@
       "lon": 2.873611,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "ES",
@@ -98551,7 +97469,6 @@
       "lon": 21.33637,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "MK",
@@ -98572,7 +97489,6 @@
       "lon": 18.29755,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "BA",
@@ -98593,7 +97509,6 @@
       "lon": 5.518333,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "DZ",
@@ -98614,7 +97529,6 @@
       "lon": -81.55,
       "topics": [
         "amerika",
-        "grottor",
         "natur"
       ],
       "country": "CU",
@@ -98635,7 +97549,6 @@
       "lon": 34.886667,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "IL",
@@ -98656,7 +97569,6 @@
       "lon": 35.030639,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "IL",
@@ -98677,7 +97589,6 @@
       "lon": 34.9675,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "IL",
@@ -98699,7 +97610,6 @@
       "lon": 20.44917,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "XK",
@@ -98720,7 +97630,6 @@
       "lon": 91.956111,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "MN",
@@ -98742,7 +97651,6 @@
       "lon": 16.0758,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "AT",
@@ -98764,7 +97672,6 @@
       "lon": 15.3486,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "AT",
@@ -99422,7 +98329,6 @@
       "topics": [
         "europa",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "DK",
@@ -99446,7 +98352,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -99469,7 +98374,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -99490,7 +98394,6 @@
       "lon": -79.84325,
       "topics": [
         "amerika",
-        "fyrar",
         "byggnader"
       ],
       "country": "US",
@@ -99512,7 +98415,6 @@
         "europa",
         "sverige",
         "norden",
-        "fyrar",
         "byggnader"
       ],
       "country": "SE",
@@ -99533,7 +98435,6 @@
       "lon": -122.905,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "US",
@@ -99558,7 +98459,6 @@
       "lon": 4.268333,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "FR",
@@ -99583,7 +98483,6 @@
       "lon": 1.84884,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "FR",
@@ -99609,7 +98508,6 @@
       "lon": 8.438889,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "DE",
@@ -99635,7 +98533,6 @@
       "lon": 9.8395,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "DE",
@@ -99659,7 +98556,6 @@
         "europa",
         "sverige",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "SE",
@@ -99681,7 +98577,6 @@
       "lon": 12.264722,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "AT",
@@ -99701,7 +98596,6 @@
       "lon": 118.5502,
       "topics": [
         "oceanien",
-        "vattenfall",
         "natur"
       ],
       "country": "AU",
@@ -99722,7 +98616,6 @@
       "lon": -112.606111,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "CA",
@@ -99742,7 +98635,6 @@
       "lon": -75.736194,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "CU",
@@ -99767,7 +98659,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "NO",
@@ -99794,7 +98685,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -99820,7 +98710,6 @@
       "lon": -76.610833,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "US",
@@ -99842,7 +98731,6 @@
       "lon": 7.909857,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "CH",
@@ -99869,7 +98757,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -99896,7 +98783,6 @@
       "topics": [
         "europa",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "IS",
@@ -99917,7 +98803,6 @@
       "lon": -3.87162,
       "topics": [
         "europa",
-        "vattenfall",
         "natur"
       ],
       "country": "GB",
@@ -99945,7 +98830,6 @@
         "europa",
         "sverige",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "SE",
@@ -99966,7 +98850,6 @@
       "lon": 59.676389,
       "topics": [
         "asien",
-        "vattenfall",
         "natur"
       ],
       "country": "IR",
@@ -99991,7 +98874,6 @@
       "lon": -45.6444,
       "topics": [
         "amerika",
-        "vattenfall",
         "natur"
       ],
       "country": "BR",
@@ -100018,7 +98900,6 @@
         "europa",
         "sverige",
         "norden",
-        "vattenfall",
         "natur"
       ],
       "country": "SE",
@@ -100044,7 +98925,6 @@
       "lon": 11.259277,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "DE",
@@ -100070,7 +98950,6 @@
       "lon": 11.2964,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "DE",
@@ -100092,7 +98971,6 @@
       "lon": 15.640163,
       "topics": [
         "afrika",
-        "grottor",
         "natur"
       ],
       "country": "NA",
@@ -100118,7 +98996,6 @@
       "lon": 11.3758,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "DE",
@@ -100139,7 +99016,6 @@
       "lon": 25.92504,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "GR",
@@ -100160,7 +99036,6 @@
       "lon": 51.271833,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "IR",
@@ -100184,7 +99059,6 @@
       "topics": [
         "europa",
         "norden",
-        "grottor",
         "natur"
       ],
       "country": "FI",
@@ -100205,7 +99079,6 @@
       "lon": -72.0828,
       "topics": [
         "amerika",
-        "grottor",
         "natur"
       ],
       "country": "CA",
@@ -100227,7 +99100,6 @@
       "lon": 13.709444,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "AT",
@@ -100249,7 +99121,6 @@
       "lon": 16.93604,
       "topics": [
         "europa",
-        "grottor",
         "natur"
       ],
       "country": "AT",
@@ -100271,7 +99142,6 @@
       "lon": 57.452778,
       "topics": [
         "asien",
-        "grottor",
         "natur"
       ],
       "country": "RU",

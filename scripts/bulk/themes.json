@@ -1,13 +1,7 @@
 {
-  "contentVersion": "2026.12.20",
+  "contentVersion": "2026.12.20.2",
   "names": {
-    "fyrar": "Fyrar",
-    "slott-borgar": "Slott och borgar",
-    "vulkaner": "Vulkaner",
     "berg": "Berg och toppar",
-    "vattenfall": "Vattenfall",
-    "grottor": "Grottor",
-    "fornlamningar": "Fornlämningar",
     "huvudstader": "Huvudstäder",
     "svenska-orter": "Svenska orter",
     "arenor": "Arenor och stadion",
@@ -31,7 +25,6 @@
         "Q39715"
       ],
       "topics": [
-        "fyrar",
         "byggnader"
       ]
     },
@@ -41,7 +34,6 @@
         "Q23413"
       ],
       "topics": [
-        "slott-borgar",
         "byggnader"
       ]
     },
@@ -75,7 +67,6 @@
         "Q190869"
       ],
       "topics": [
-        "vulkaner",
         "natur"
       ]
     },
@@ -96,7 +87,6 @@
         "Q34038"
       ],
       "topics": [
-        "vattenfall",
         "natur"
       ]
     },
@@ -106,7 +96,6 @@
         "Q35509"
       ],
       "topics": [
-        "grottor",
         "natur"
       ]
     },
@@ -148,7 +137,6 @@
       ],
       "minSitelinks": 8,
       "topics": [
-        "fornlamningar",
         "historia"
       ]
     },
