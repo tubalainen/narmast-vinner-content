@@ -159,30 +159,6 @@
   "da": "Historiske begivenheder",
   "is": "Sögulegir atburðir"
  },
- "fyrar": {
-  "en": "Lighthouses",
-  "no": "Fyrtårn",
-  "fi": "Majakat",
-  "de": "Leuchttürme",
-  "da": "Fyrtårne",
-  "is": "Vitar"
- },
- "slott-borgar": {
-  "en": "Castles",
-  "no": "Slott og borger",
-  "fi": "Linnat",
-  "de": "Schlösser und Burgen",
-  "da": "Slotte og borge",
-  "is": "Kastalar"
- },
- "vulkaner": {
-  "en": "Volcanoes",
-  "no": "Vulkaner",
-  "fi": "Tulivuoret",
-  "de": "Vulkane",
-  "da": "Vulkaner",
-  "is": "Eldfjöll"
- },
  "berg": {
   "en": "Mountains and peaks",
   "no": "Fjell og topper",
@@ -190,30 +166,6 @@
   "de": "Berge und Gipfel",
   "da": "Bjerge og tinder",
   "is": "Fjöll og tindar"
- },
- "vattenfall": {
-  "en": "Waterfalls",
-  "no": "Fossefall",
-  "fi": "Vesiputoukset",
-  "de": "Wasserfälle",
-  "da": "Vandfald",
-  "is": "Fossar"
- },
- "grottor": {
-  "en": "Caves",
-  "no": "Grotter",
-  "fi": "Luolat",
-  "de": "Höhlen",
-  "da": "Grotter",
-  "is": "Hellar"
- },
- "fornlamningar": {
-  "en": "Ancient monuments",
-  "no": "Fornminner",
-  "fi": "Muinaisjäännökset",
-  "de": "Bodendenkmäler",
-  "da": "Fortidsminder",
-  "is": "Fornminjar"
  },
  "huvudstader": {
   "en": "Capitals",
