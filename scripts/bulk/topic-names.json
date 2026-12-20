@@ -80,12 +80,12 @@
   "is": "Frægir staðir"
  },
  "byggnader": {
-  "en": "Buildings",
-  "no": "Bygninger",
-  "fi": "Rakennukset",
-  "de": "Gebäude",
-  "da": "Bygninger",
-  "is": "Byggingar"
+  "en": "Iconic buildings",
+  "no": "Ikoniske bygninger",
+  "fi": "Ikoniset rakennukset",
+  "de": "Ikonische Gebäude",
+  "da": "Ikoniske bygninger",
+  "is": "Þekktar byggingar"
  },
  "unesco": {
   "en": "UNESCO World Heritage",
