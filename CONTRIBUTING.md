@@ -77,6 +77,25 @@ maintainer tool: CI does not run it. It needs Python 3.11+ and Pillow (`pip inst
 Only JPEG photos at least 1000×600 with an allowed licence and a named author are used;
 file names that look like maps, logos, flags or signs are skipped.
 
+### Dishes, pastries and animals
+
+Things that are not places themselves go to the place most strongly associated with them,
+e.g. "Sachertårta (Wien)". `scripts/bulk/associated.py fetch|images|merge` does this from
+`scripts/bulk/associated.json`: each spec lists Wikidata classes, the properties that name the
+item's own place (`via`, e.g. P183 endemic to, P1071 location of creation), and otherwise
+takes its single country of origin (P495). Wrong or vague places, bottles with a brand label
+and photos that give the answer away go in `exclude`; desserts that are not baked go in
+`notBaked` (they stay in Mat & dryck only). Its titles and names are written to
+`names-manual.json`.
+
+### Downloading the photos
+
+Wikimedia rate-limits bulk downloads (HTTP 429, "robot policy"), and cloud machines are
+refused almost entirely. `bulk.py images` and `associated.py images` download one photo at
+a time with a pause; from a home connection that works. A themes.json theme can leave
+labels out with `excludeLabel` (a pattern, e.g. metro stations whose photos show the
+station's name) and `exclude` (labels removed after a look at the contact sheet).
+
 ## Names in other languages
 
 The game is played in English, Swedish, Norwegian, Finnish, German, Danish and Icelandic

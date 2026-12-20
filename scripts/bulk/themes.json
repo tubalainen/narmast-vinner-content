@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.19.4",
+  "contentVersion": "2026.12.20",
   "names": {
     "fyrar": "Fyrar",
     "slott-borgar": "Slott och borgar",
@@ -361,11 +361,16 @@
       "exclude": [
         "Attentatet i Stockholm 2017",
         "Filmstaden",
+        "Fruängen",
         "Gamla Enskede",
         "Kälvesta",
         "Skansen",
         "Stockholm",
-        "Tekniska museet"
+        "Stockholmsmässan",
+        "Tallkrogen",
+        "Tekniska museet",
+        "Tensta",
+        "Vårberg"
       ]
     },
     {

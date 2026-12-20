@@ -193,6 +193,8 @@ def select() -> list[dict]:
     # bottles with a logo, things that are not a dish.
     excluded = {x.lower() if not re.fullmatch(r"Q\d+", x) else x
                 for x in json.loads(SPECS.read_text(encoding="utf-8")).get("exclude", [])}
+    # Desserts that are not baked (ice cream, puddings, sweets) go to Mat & dryck only.
+    not_baked = {x.lower() for x in json.loads(SPECS.read_text(encoding="utf-8")).get("notBaked", [])}
     per_spec: dict[str, int] = {}
     chosen, reasons = [], {}
 
@@ -203,7 +205,7 @@ def select() -> list[dict]:
         spec_ids = [s for s in item["specs"] if s in specs]
         if not spec_ids or item["qid"] in excluded:
             continue
-        name_sv = data["labels"].get(item["qid"], {}).get("sv", "")
+        name_sv = data["labels"].get(item["qid"], {}).get("sv") or data["labels"].get(item["qid"], {}).get("en", "")
         if name_sv.lower() in excluded:
             skip("excluded by hand")
             continue
@@ -211,10 +213,13 @@ def select() -> list[dict]:
         if per_spec.get(spec["id"], 0) >= spec.get("take", 100):
             continue
         item_labels = data["labels"].get(item["qid"], {})
-        if "sv" not in item_labels:
+        # A dish's own name is often the same in Swedish (Pandoro, Linzertorte): a spec may
+        # fall back to the English label when Wikidata has no Swedish one.
+        name = item_labels.get("sv") or (item_labels.get("en") if spec.get("englishFallback") else None)
+        if not name:
             skip("no Swedish label")
             continue
-        name = upper_first(item_labels["sv"])
+        name = upper_first(name)
         if name.lower() in taken_names:
             skip("already in the game")
             continue
@@ -248,7 +253,7 @@ def select() -> list[dict]:
             continue
         iso = where["iso"] if where["iso"] and re.fullmatch(r"[A-Z]{2}", where["iso"]) else None
         wanted = [region] + (["sverige"] if iso == "SE" else []) + (["norden"] if iso in bulk.NORDIC else [])
-        wanted += spec["topics"]
+        wanted += [t for t in spec["topics"] if not (t == "bakverk" and name.lower() in not_baked)]
         place_topics = []
         for t in wanted:
             if t not in place_topics and (t not in topics or bulk.in_bounds(topics[t]["bounds"], lat, lon) or t in spec["topics"]):
