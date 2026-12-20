@@ -175,22 +175,6 @@
   "da": "Slotte og borge",
   "is": "Kastalar"
  },
- "palats": {
-  "en": "Palaces",
-  "no": "Palasser",
-  "fi": "Palatsit",
-  "de": "Paläste",
-  "da": "Paladser",
-  "is": "Hallir"
- },
- "fastningar": {
-  "en": "Fortresses",
-  "no": "Festninger",
-  "fi": "Linnoitukset",
-  "de": "Festungen",
-  "da": "Fæstninger",
-  "is": "Virki"
- },
  "vulkaner": {
   "en": "Volcanoes",
   "no": "Vulkaner",
@@ -223,30 +207,6 @@
   "da": "Grotter",
   "is": "Hellar"
  },
- "oar": {
-  "en": "Islands",
-  "no": "Øyer",
-  "fi": "Saaret",
-  "de": "Inseln",
-  "da": "Øer",
-  "is": "Eyjar"
- },
- "sjoar": {
-  "en": "Lakes",
-  "no": "Innsjøer",
-  "fi": "Järvet",
-  "de": "Seen",
-  "da": "Søer",
-  "is": "Stöðuvötn"
- },
- "nationalparker": {
-  "en": "National parks",
-  "no": "Nasjonalparker",
-  "fi": "Kansallispuistot",
-  "de": "Nationalparks",
-  "da": "Nationalparker",
-  "is": "Þjóðgarðar"
- },
  "fornlamningar": {
   "en": "Ancient monuments",
   "no": "Fornminner",
@@ -254,54 +214,6 @@
   "de": "Bodendenkmäler",
   "da": "Fortidsminder",
   "is": "Fornminjar"
- },
- "kyrkor": {
-  "en": "Churches and cathedrals",
-  "no": "Kirker og katedraler",
-  "fi": "Kirkot ja katedraalit",
-  "de": "Kirchen und Kathedralen",
-  "da": "Kirker og katedraler",
-  "is": "Kirkjur og dómkirkjur"
- },
- "tempel-moskeer": {
-  "en": "Temples and mosques",
-  "no": "Templer og moskeer",
-  "fi": "Temppelit ja moskeijat",
-  "de": "Tempel und Moscheen",
-  "da": "Templer og moskeer",
-  "is": "Hof og moskur"
- },
- "kloster": {
-  "en": "Monasteries",
-  "no": "Klostre",
-  "fi": "Luostarit",
-  "de": "Klöster",
-  "da": "Klostre",
-  "is": "Klaustur"
- },
- "skyskrapor": {
-  "en": "Skyscrapers",
-  "no": "Skyskrapere",
-  "fi": "Pilvenpiirtäjät",
-  "de": "Wolkenkratzer",
-  "da": "Skyskrabere",
-  "is": "Skýjakljúfar"
- },
- "museer": {
-  "en": "Museums",
-  "no": "Museer",
-  "fi": "Museot",
-  "de": "Museen",
-  "da": "Museer",
-  "is": "Söfn"
- },
- "statyer-monument": {
-  "en": "Statues and monuments",
-  "no": "Statuer og monumenter",
-  "fi": "Patsaat ja muistomerkit",
-  "de": "Statuen und Denkmäler",
-  "da": "Statuer og monumenter",
-  "is": "Styttur og minnisvarðar"
  },
  "huvudstader": {
   "en": "Capitals",
@@ -326,14 +238,6 @@
   "de": "Arenen und Stadien",
   "da": "Arenaer og stadioner",
   "is": "Leikvangar"
- },
- "teatrar": {
-  "en": "Theatres and opera houses",
-  "no": "Teatre og operahus",
-  "fi": "Teatterit ja oopperatalot",
-  "de": "Theater und Opernhäuser",
-  "da": "Teatre og operahuse",
-  "is": "Leikhús og óperuhús"
  },
  "narke": {
   "en": "Närke",

@@ -3,26 +3,14 @@
   "names": {
     "fyrar": "Fyrar",
     "slott-borgar": "Slott och borgar",
-    "palats": "Palats",
-    "fastningar": "Fästningar",
     "vulkaner": "Vulkaner",
     "berg": "Berg och toppar",
     "vattenfall": "Vattenfall",
     "grottor": "Grottor",
-    "oar": "Öar",
-    "sjoar": "Sjöar",
-    "nationalparker": "Nationalparker",
     "fornlamningar": "Fornlämningar",
-    "kyrkor": "Kyrkor och katedraler",
-    "tempel-moskeer": "Tempel och moskéer",
-    "kloster": "Kloster",
-    "skyskrapor": "Skyskrapor",
-    "museer": "Museer",
-    "statyer-monument": "Statyer och monument",
     "huvudstader": "Huvudstäder",
     "svenska-orter": "Svenska orter",
     "arenor": "Arenor och stadion",
-    "teatrar": "Teatrar och operahus",
     "narke": "Närke",
     "stockholm": "Stockholm"
   },
@@ -63,7 +51,6 @@
         "Q16560"
       ],
       "topics": [
-        "palats",
         "byggnader"
       ]
     },
@@ -75,7 +62,6 @@
         "Q1785071"
       ],
       "topics": [
-        "fastningar",
         "byggnader",
         "historia"
       ]
@@ -131,7 +117,6 @@
       ],
       "minSitelinks": 10,
       "topics": [
-        "oar",
         "natur"
       ]
     },
@@ -142,7 +127,6 @@
       ],
       "minSitelinks": 10,
       "topics": [
-        "sjoar",
         "natur"
       ]
     },
@@ -152,7 +136,6 @@
         "Q46169"
       ],
       "topics": [
-        "nationalparker",
         "natur"
       ]
     },
@@ -179,7 +162,6 @@
       ],
       "minSitelinks": 12,
       "topics": [
-        "kyrkor",
         "byggnader"
       ]
     },
@@ -194,7 +176,6 @@
         "Q697295"
       ],
       "topics": [
-        "tempel-moskeer",
         "byggnader"
       ]
     },
@@ -206,7 +187,6 @@
         "Q2750108"
       ],
       "topics": [
-        "kloster",
         "byggnader"
       ]
     },
@@ -216,7 +196,6 @@
         "Q11303"
       ],
       "topics": [
-        "skyskrapor",
         "byggnader"
       ]
     },
@@ -229,7 +208,6 @@
       ],
       "minSitelinks": 8,
       "topics": [
-        "museer",
         "kultur-konst"
       ]
     },
@@ -242,7 +220,6 @@
       ],
       "minSitelinks": 6,
       "topics": [
-        "statyer-monument",
         "kultur-konst"
       ]
     },
@@ -254,7 +231,6 @@
         "Q1060829"
       ],
       "topics": [
-        "teatrar",
         "kultur-konst"
       ]
     },
