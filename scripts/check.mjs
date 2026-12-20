@@ -6,9 +6,20 @@ export const SCHEMA_VERSION = 1;
 export const MIN_PLACES_PER_TOPIC = 100;
 /**
  * Topics allowed fewer places, because good photos are rare (the owner calls 100 a guideline
- * for new topics). Wrecks: most Commons photos of wrecks are taken under water.
+ * for new topics). Wrecks: most Commons photos of wrecks are taken under water. The others
+ * shrank when photos that do not show a recognisable place were removed (issue #17).
  */
-export const SMALL_TOPICS = { vrak: 40 };
+export const SMALL_TOPICS = {
+  vrak: 40,
+  oceanien: 50,
+  stader: 95,
+  berg: 15,
+  huvudstader: 50,
+  narke: 65,
+  stockholm: 65,
+  norge: 30,
+  'topp-100': 85,
+};
 /** The game's languages: optional `names` on topics and places hold a name per language. */
 export const LANGS = ['en', 'sv', 'no', 'fi', 'de', 'da', 'is'];
 
