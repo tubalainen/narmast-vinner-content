@@ -254,5 +254,13 @@
   "de": "Wassertürme mit Charakter",
   "da": "Vandtårne med karakter",
   "is": "Vatnsturnar með karakter"
+ },
+ "topp-100": {
+  "en": "100 places you must visit",
+  "no": "100 steder du må besøke",
+  "fi": "100 paikkaa, joissa sinun on käytävä",
+  "de": "100 Orte, die du besuchen musst",
+  "da": "100 steder du skal besøge",
+  "is": "100 staðir sem þú verður að heimsækja"
  }
 }
