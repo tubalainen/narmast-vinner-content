@@ -6,7 +6,7 @@ players race to drop a pin on a map on their phones. Closest wins.
 This repository holds the game's topics (ämnen) and questions (places with a photo), so they
 can be updated and extended without a new release of the game.
 
-- `content.json`: 43 topics and 4 279 places ([format](schema/content.schema.json))
+- `content.json`: 32 topics and 3 421 places ([format](schema/content.schema.json))
 - `images/`: the photos, from [Wikimedia Commons](https://commons.wikimedia.org/)
 
 ## Using the content
