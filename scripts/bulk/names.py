@@ -242,12 +242,15 @@ def merge() -> None:
     count = 0
     for place in content["places"]:
         qid = qids.get(place["id"])
-        place.pop("names", None)
+        # A place that is neither matched nor hand-translated keeps the names it has.
+        kept = place.pop("names", None)
         if place["id"] in manual:
             names = {"sv": place["title"], **manual[place["id"]]}
             place["names"] = {l: names[l] for l in LANGS if names.get(l)}
         elif qid and qid in all_labels:
             place["names"] = names_for(place, all_labels[qid])
+        elif kept:
+            place["names"] = kept
         else:
             continue
         count += 1

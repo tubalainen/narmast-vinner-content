@@ -918,5 +918,2227 @@
   "de": "Rackstad-Museum (Arvika)",
   "fi": "Rackstadin museo (Arvika)",
   "is": "Rackstad-safnið (Arvika)"
+ },
+ "tysk-schaferhund": {
+  "en": "German Shepherd (Germany)",
+  "no": "Schäferhund (Tyskland)",
+  "fi": "Saksanpaimenkoira (Saksa)",
+  "de": "Deutscher Schäferhund (Deutschland)",
+  "da": "Schæferhund (Tyskland)",
+  "is": "Þýskur fjárhundur (Þýskaland)"
+ },
+ "biryani": {
+  "en": "Biryani (Hyderabad)",
+  "no": "Biryani (Hyderabad)",
+  "fi": "Biryani (Hyderabad)",
+  "de": "Biryani (Hyderabad)",
+  "da": "Biryani (Hyderabad)"
+ },
+ "lasagne": {
+  "en": "Lasagna (Italy)",
+  "no": "Lasagne (Italia)",
+  "fi": "Lasagne (Italia)",
+  "de": "Lasagne (Italien)",
+  "da": "Lasagne (Italien)",
+  "is": "Lasanja (Ítalía)"
+ },
+ "panterlo": {
+  "en": "Iberian lynx (Iberian Peninsula)",
+  "no": "Pantergaupe (Den iberiske halvøy)",
+  "fi": "Iberianilves (Pyreneiden niemimaa)",
+  "de": "Pardelluchs (Iberische Halbinsel)",
+  "da": "Spansk los (Den Iberiske Halvø)",
+  "is": "Íberíugaupa (Íberíuskaginn)"
+ },
+ "mozzarella": {
+  "en": "Mozzarella (Italy)",
+  "no": "Mozzarella (Italia)",
+  "fi": "Mozzarella (Italia)",
+  "de": "Mozzarella (Italien)",
+  "da": "Mozzarella (Italien)",
+  "is": "Mozzarella (Ítalía)"
+ },
+ "ratatouille": {
+  "en": "Ratatouille (France)",
+  "no": "Ratatouille (Frankrike)",
+  "fi": "Ratatouille (Ranska)",
+  "de": "Ratatouille (Frankreich)",
+  "da": "Ratatouille (Frankrig)",
+  "is": "Ratatouille (Frakkland)"
+ },
+ "moussaka": {
+  "en": "Moussaka (Greece)",
+  "no": "Moussaka (Hellas)",
+  "fi": "Musaka (Kreikka)",
+  "de": "Mousakas (Griechenland)",
+  "da": "Musaka (Grækenland)"
+ },
+ "fattiga-riddare": {
+  "en": "French toast (France)",
+  "no": "Arme riddere (Frankrike)",
+  "fi": "Köyhät ritarit (Ranska)",
+  "de": "Arme Ritter (Frankreich)",
+  "da": "Arme riddere (Frankrig)"
+ },
+ "taco": {
+  "en": "Taco (Mexico)",
+  "no": "Taco (Mexico)",
+  "fi": "Taco (Meksiko)",
+  "de": "Taco (Mexiko)",
+  "da": "Taco (Mexico)"
+ },
+ "beagle": {
+  "en": "Beagle (United Kingdom)",
+  "no": "Beagle (Storbritannia)",
+  "fi": "Beagle (Yhdistynyt kuningaskunta)",
+  "de": "Beagle (Vereinigtes Königreich)",
+  "da": "Beagle (Storbritannien)",
+  "is": "Beagle (Bretland)"
+ },
+ "arabiskt-fullblod": {
+  "en": "Arabian horse (Arabian Peninsula)",
+  "no": "Araberhest (Den arabiske halvøy)",
+  "fi": "Arabianhevonen (Arabian niemimaa)",
+  "de": "Araber (Arabische Halbinsel)",
+  "da": "Araber hest (Arabiske Halvø)"
+ },
+ "chihuahua": {
+  "en": "Chihuahua (Mexico)",
+  "no": "Chihuahua (Mexico)",
+  "fi": "Chihuahua (Meksiko)",
+  "de": "Chihuahua (Mexiko)",
+  "da": "Chihuahua (Mexico)",
+  "is": "Chihuahua (hundategund) (Mexíkó)"
+ },
+ "guacamole": {
+  "en": "Guacamole (Mexico)",
+  "no": "Guacamole (Mexico)",
+  "fi": "Guacamole (Meksiko)",
+  "de": "Guacamole (Mexiko)",
+  "da": "Guacamole (Mexico)"
+ },
+ "engelsk-bulldogg": {
+  "en": "Bulldog (United Kingdom)",
+  "no": "Engelsk bulldog (Storbritannia)",
+  "fi": "Englanninbulldoggi (Yhdistynyt kuningaskunta)",
+  "de": "Englische Bulldogge (Vereinigtes Königreich)",
+  "da": "Engelsk bulldog (Storbritannien)",
+  "is": "Enskur bolabítur (Bretland)"
+ },
+ "vaffla": {
+  "en": "Waffle (France)",
+  "no": "Vaffel (Frankrike)",
+  "fi": "Vohveli (Ranska)",
+  "de": "Waffel (Frankreich)",
+  "da": "Vaffel (Frankrig)",
+  "is": "Vaffla (Frakkland)"
+ },
+ "gazpacho": {
+  "en": "Gazpacho (Spain)",
+  "no": "Gazpacho (Spania)",
+  "fi": "Gazpacho (Espanja)",
+  "de": "Gazpacho (Spanien)",
+  "da": "Gazpacho (Spanien)"
+ },
+ "nasapa": {
+  "en": "Nasalis larvatus (Borneo)",
+  "no": "Neseape (Borneo)",
+  "fi": "Nenäapina (Borneo)",
+  "de": "Nasenaffe (Borneo)",
+  "da": "Næseabe (Borneo)"
+ },
+ "fish-and-chips": {
+  "en": "Fish and chips (England)",
+  "no": "Fish and chips (England)",
+  "fi": "Fish and chips (Englanti)",
+  "de": "Fish and Chips (England)",
+  "da": "Fish and chips (England)",
+  "is": "Fiskur og franskar (England)"
+ },
+ "camembert": {
+  "en": "Camembert (Normandy)",
+  "no": "Camembert (Normandie)",
+  "fi": "Camembert (Normandia)",
+  "de": "Camembert (Normandie)",
+  "da": "Camembert (Normandie)"
+ },
+ "risotto": {
+  "en": "Risotto (Italy)",
+  "no": "Risotto (Italia)",
+  "fi": "Risotto (Italia)",
+  "de": "Risotto (Italien)",
+  "da": "Risotto (Italien)",
+  "is": "Risotto (Ítalía)"
+ },
+ "chapati": {
+  "en": "Chapati (India)",
+  "no": "Chapati (India)",
+  "fi": "Chapati (Intia)",
+  "de": "Chapati (Indien)",
+  "da": "Chapati (Indien)"
+ },
+ "crepes": {
+  "en": "Crêpe (France)",
+  "no": "Crêpe (Frankrike)",
+  "fi": "Ohukainen (Ranska)",
+  "de": "Crêpe (Frankreich)",
+  "da": "Crepe (Frankrig)",
+  "is": "Crêpe (Frakkland)"
+ },
+ "palmvin": {
+  "en": "Palm wine (Indonesia)",
+  "no": "Palmevin (Indonesia)",
+  "fi": "Palmuviini (Indonesia)",
+  "de": "Palmwein (Indonesien)"
+ },
+ "tempura": {
+  "en": "Tempura (Tokyo)",
+  "no": "Tempura (Tokyo)",
+  "fi": "Tempura (Tokio)",
+  "de": "Tempura (Tokio)",
+  "da": "Tempura (Tokyo)"
+ },
+ "perser": {
+  "en": "Persian cat (Iran)",
+  "no": "Perser (Iran)",
+  "fi": "Persialainen (Iran)",
+  "de": "Perserkatze (Iran)",
+  "da": "Perser (Iran)",
+  "is": "Persneskur köttur (Íran)"
+ },
+ "fondue": {
+  "en": "Fondue (Switzerland)",
+  "no": "Fondue (Sveits)",
+  "fi": "Fondue (Sveitsi)",
+  "de": "Fondue (Schweiz)",
+  "da": "Fondue (Schweiz)"
+ },
+ "tzatziki": {
+  "en": "Tzatziki (Greece)",
+  "no": "Tzatziki (Hellas)",
+  "fi": "Tsatsiki (Kreikka)",
+  "de": "Tsatsiki (Griechenland)",
+  "da": "Tzatziki (Grækenland)"
+ },
+ "roquefortost": {
+  "en": "Roquefort cheese (Roquefort-sur-Soulzon)",
+  "no": "Roquefort (Roquefort-sur-Soulzon)",
+  "fi": "Roquefort (Roquefort-sur-Soulzon)",
+  "de": "Roquefort (Roquefort-sur-Soulzon)",
+  "da": "Roquefort (Roquefort-sur-Soulzon)"
+ },
+ "burrito": {
+  "en": "Burrito (Mexico)",
+  "no": "Burrito (Mexico)",
+  "fi": "Burrito (Meksiko)",
+  "de": "Burrito (Mexiko)",
+  "da": "Burrito (Mexico)"
+ },
+ "storre-gultofskakadua": {
+  "en": "Sulphur-crested Cockatoo (New Guinea)",
+  "no": "Gultoppkakadu (Ny-Guinea)",
+  "fi": "Kultatöyhtökakadu (Uusi-Guinea)",
+  "de": "Gelbhaubenkakadu (Neuguinea)",
+  "da": "Stor Gultoppet Kakadu (Ny Guinea)"
+ },
+ "bajkalsal": {
+  "en": "Baikal Seal (Lake Baikal)",
+  "no": "Bajkalsel (Bajkalsjøen)",
+  "fi": "Baikalinhylje (Baikaljärvi)",
+  "de": "Baikalrobbe (Baikalsee)",
+  "da": "Bajkalsæl (Bajkalsøen)"
+ },
+ "chow-chow": {
+  "en": "Chow Chow (People's Republic of China)",
+  "no": "Chow-chow (Kina)",
+  "fi": "Chow chow (Kiinan kansantasavalta)",
+  "de": "Chow-Chow (Volksrepublik China)",
+  "da": "Chow Chow (Kina)"
+ },
+ "nachos": {
+  "en": "Nachos (Mexico)",
+  "no": "Nacho (Mexico)",
+  "fi": "Nacho (Meksiko)",
+  "de": "Nachos (Mexiko)",
+  "da": "Nachos (Mexico)"
+ },
+ "eclair": {
+  "en": "Éclair (France)",
+  "no": "Eclair (Frankrike)",
+  "fi": "Éclair (Ranska)",
+  "de": "Éclair (Frankreich)",
+  "da": "Éclair (Frankrig)"
+ },
+ "misosoppa": {
+  "en": "Miso soup (Japan)",
+  "no": "Misosuppe (Japan)",
+  "fi": "Misokeitto (Japani)",
+  "de": "Misosuppe (Japan)",
+  "da": "Misosuppe (Japan)"
+ },
+ "chatjapuri": {
+  "en": "Khachapuri (Georgia)",
+  "fi": "Hatšapuri (Georgia)",
+  "de": "Chatschapuri (Georgien)"
+ },
+ "falklandsrav": {
+  "en": "Falkland Islands wolf (Falkland Islands)",
+  "no": "Falklandsulv (Falklandsøyene)",
+  "fi": "Falklandinkettu (Falklandinsaaret)",
+  "de": "Falklandfuchs (Falklandinseln)",
+  "da": "Dusicyon australis (Falklandsøerne)"
+ },
+ "greyhound": {
+  "en": "Greyhound (United Kingdom)",
+  "no": "Greyhound (Storbritannia)",
+  "fi": "Englanninvinttikoira (Yhdistynyt kuningaskunta)",
+  "de": "Greyhound (Vereinigtes Königreich)",
+  "da": "Greyhound (Storbritannien)"
+ },
+ "afghanhund": {
+  "en": "Afghan Hound (Afghanistan)",
+  "no": "Afghansk mynde (Afghanistan)",
+  "fi": "Afgaaninvinttikoira (Afganistan)",
+  "de": "Afghanischer Windhund (Afghanistan)",
+  "da": "Afghansk mynde (Afghanistan)"
+ },
+ "tosa": {
+  "en": "Tosa (Japan)",
+  "no": "Tosa (Japan)",
+  "fi": "Tosa (Japani)",
+  "de": "Tosa (Japan)",
+  "da": "Tosa (Japan)"
+ },
+ "pappadam": {
+  "en": "Papad (India)",
+  "no": "Papadam (India)",
+  "fi": "Papadum (Intia)",
+  "de": "Papadam (Indien)",
+  "da": "Papadum (Indien)"
+ },
+ "boza": {
+  "en": "Boza (Turkey)",
+  "no": "Boza (Tyrkia)",
+  "fi": "Boza (Turkki)",
+  "de": "Boza (Türkei)"
+ },
+ "bigos": {
+  "en": "Bigos (Poland)",
+  "no": "Bigos (Polen)",
+  "fi": "Bigos (Puola)",
+  "de": "Bigos (Polen)",
+  "is": "Bigos (Pólland)"
+ },
+ "basenji": {
+  "en": "Basenji (Democratic Republic of the Congo)",
+  "no": "Basenji (Kongo)",
+  "fi": "Basenji (Kongon demokraattinen tasavalta)",
+  "de": "Basenji (Demokratische Republik Kongo)",
+  "da": "Basenji (Demokratiske Republik Congo)"
+ },
+ "injera": {
+  "en": "Injera (Ethiopia)",
+  "no": "Injera (Etiopia)",
+  "de": "Injera (Äthiopien)",
+  "da": "Injera (Etiopien)"
+ },
+ "maine-coon": {
+  "en": "Maine coon (United States)",
+  "no": "Maine coon (USA)",
+  "fi": "Maine coon (Yhdysvallat)",
+  "de": "Maine-Coon-Katze (Vereinigte Staaten)",
+  "da": "Maine Coon (USA)"
+ },
+ "engelskt-fullblod": {
+  "en": "Thoroughbred (United Kingdom)",
+  "no": "Thoroughbred (Storbritannia)",
+  "fi": "Englannintäysiverinen (Yhdistynyt kuningaskunta)",
+  "de": "Englisches Vollblut (Vereinigtes Königreich)",
+  "da": "Engelsk fuldblod (Storbritannien)"
+ },
+ "dosa": {
+  "en": "Dosa (India)",
+  "no": "Dosa (India)",
+  "de": "Dosa (Indien)",
+  "da": "Dosa (Indien)"
+ },
+ "chili-con-carne": {
+  "en": "Chili (Mexico)",
+  "no": "Chili con carne (Mexico)",
+  "fi": "Chili con carne (Meksiko)",
+  "de": "Chili con Carne (Mexiko)",
+  "da": "Chili con carne (Mexico)"
+ },
+ "vithuvad-kakadua": {
+  "en": "White Cockatoo (North Maluku)",
+  "no": "Hvittoppkakadu (Nord Maluku provins)",
+  "fi": "Valkokakadu (Pohjois-Molukit)",
+  "de": "Weißhaubenkakadu (Nordmolukken)",
+  "da": "Hvidtoppet Kakadu (Nordmaluku)"
+ },
+ "celebesmakak": {
+  "en": "Macaca nigra (Sulawesi)",
+  "no": "Celebesmakak (Sulawesi)",
+  "fi": "Sulawesinmakaki (Sulawesi)",
+  "de": "Schopfaffe (Sulawesi)",
+  "da": "Topbavian (Sulawesi)"
+ },
+ "bullterrier": {
+  "en": "Bull Terrier (England)",
+  "no": "Bull terrier (England)",
+  "fi": "Bullterrieri (Englanti)",
+  "de": "Bullterrier (England)",
+  "da": "Bullterrier (England)"
+ },
+ "tagine": {
+  "en": "Tajine (Morocco)",
+  "no": "Tagine (Marokko)",
+  "fi": "Tajine (Marokko)",
+  "de": "Tajine (Marokko)",
+  "da": "Tagine (Marokko)"
+ },
+ "sherbet": {
+  "en": "Sherbet (Iran)",
+  "no": "Sjerbett (Iran)",
+  "de": "Scharbat (Iran)"
+ },
+ "balistare": {
+  "en": "Bali Myna (Bali Island)",
+  "no": "Balistær (Bali)",
+  "fi": "Balinkottarainen (Bali)",
+  "de": "Balistar (Bali)",
+  "da": "Balistær (Bali)"
+ },
+ "shiba": {
+  "en": "Shiba Inu (Japan)",
+  "no": "Shiba (Japan)",
+  "fi": "Shiba (Japani)",
+  "de": "Shiba (Japan)",
+  "da": "Shiba (Japan)"
+ },
+ "pekingese": {
+  "en": "Pekingese (People's Republic of China)",
+  "no": "Pekingeser (Kina)",
+  "fi": "Kiinanpalatsikoira (Kiinan kansantasavalta)",
+  "de": "Pekingese (Volksrepublik China)",
+  "da": "Pekingeser (Kina)"
+ },
+ "bengal": {
+  "en": "Bengal cat (United States)",
+  "no": "Bengalkatt (USA)",
+  "fi": "Bengali (Yhdysvallat)",
+  "de": "Bengal (Vereinigte Staaten)",
+  "da": "Bengalkat (USA)",
+  "is": "Bengalköttur (Bandaríkin)"
+ },
+ "satay": {
+  "en": "Satay (Indonesia)",
+  "de": "Sate (Indonesien)"
+ },
+ "kagu": {
+  "en": "Kagu (New Caledonia)",
+  "no": "Kagu (Ny-Caledonia)",
+  "fi": "Kagu (Uusi-Kaledonia)",
+  "de": "Kagu (Neukaledonien)",
+  "da": "Kagu (Ny Kaledonien)"
+ },
+ "kaliforniatumlare": {
+  "en": "Vaquita (Gulf of California)",
+  "no": "Phocoena sinus (Californiabukta)",
+  "fi": "Kalifornianpyöriäinen (Kalifornianlahti)",
+  "de": "Kalifornischer Schweinswal (Golf von Kalifornien)",
+  "da": "Golfmarsvin (Californiske Bugt)"
+ },
+ "frieserhast": {
+  "en": "Friesian horse (Netherlands)",
+  "no": "Frieser (Nederland)",
+  "fi": "Friisiläinen (Alankomaat)",
+  "de": "Friese (Niederlande)",
+  "da": "Frieser (Holland)",
+  "is": "Frísneskur hestur (Holland)"
+ },
+ "fransk-bulldogg": {
+  "en": "French Bulldog (France)",
+  "no": "Fransk bulldog (Frankrike)",
+  "fi": "Ranskanbulldoggi (Ranska)",
+  "de": "Französische Bulldogge (Frankreich)",
+  "da": "Fransk bulldog (Frankrig)",
+  "is": "Franskur bolabítur (Frakkland)"
+ },
+ "puri": {
+  "en": "Puri (India)",
+  "fi": "Puri (Intia)",
+  "de": "Puri (Indien)"
+ },
+ "mantu": {
+  "en": "Manti (Xinjiang)",
+  "no": "Mantı (Xinjiang)",
+  "fi": "Manti (Xinjiang)",
+  "de": "Mantı (Xinjiang)"
+ },
+ "sphynx": {
+  "en": "Sphynx (Canada)",
+  "no": "Sphynx (Canada)",
+  "fi": "Sfinx (Kanada)",
+  "de": "Sphynx-Katze (Kanada)"
+ },
+ "brittiskt-korthar": {
+  "en": "British Shorthair (United Kingdom)",
+  "fi": "Brittiläinen (Yhdistynyt kuningaskunta)",
+  "de": "Britisch Kurzhaar (Vereinigtes Königreich)",
+  "da": "British shorthair (Storbritannien)"
+ },
+ "quiche-lorraine": {
+  "en": "Quiche (France)",
+  "no": "Quiche (Frankrike)",
+  "fi": "Quiche (Ranska)",
+  "de": "Quiche (Frankreich)",
+  "da": "Quiche (Frankrig)"
+ },
+ "currywurst": {
+  "en": "Currywurst (Germany)",
+  "no": "Currywurst (Tyskland)",
+  "fi": "Currywurst (Saksa)",
+  "de": "Currywurst (Deutschland)",
+  "da": "Currywurst (Tyskland)"
+ },
+ "hawaiigas": {
+  "en": "Nene (Hawaii)",
+  "no": "Hawaiigås (Hawaii)",
+  "fi": "Havaijinhanhi (Havaiji)",
+  "de": "Hawaiigans (Hawaii)",
+  "da": "Hawaiigås (Hawaii)"
+ },
+ "laddu": {
+  "en": "Laddu (India)",
+  "de": "Laddu (Indien)"
+ },
+ "quesadilla": {
+  "en": "Quesadilla (Mexico)",
+  "no": "Quesadilla (Mexico)",
+  "fi": "Quesadilla (Meksiko)",
+  "de": "Quesadilla (Mexiko)",
+  "da": "Quesadilla (Mexico)"
+ },
+ "irlandsk-varghund": {
+  "en": "Irish wolfhound (Ireland)",
+  "no": "Irsk ulvehund (Irland)",
+  "fi": "Irlanninsusikoira (Irlanti)",
+  "de": "Irischer Wolfshund (Irland)",
+  "da": "Irsk Ulvehund (Irland)",
+  "is": "Írskur úlfhundur (Írland)"
+ },
+ "dogo-argentino": {
+  "en": "Dogo Argentino (Argentina)",
+  "no": "Argentinsk dogge (Argentina)",
+  "fi": "Dogo argentino (Argentiina)",
+  "de": "Dogo Argentino (Argentinien)",
+  "da": "Dogo Argentino (Argentina)"
+ },
+ "ragdoll": {
+  "en": "Ragdoll (United States)",
+  "no": "Ragdoll (USA)",
+  "fi": "Ragdoll (Yhdysvallat)",
+  "de": "Ragdoll-Katze (Vereinigte Staaten)"
+ },
+ "west-highland-white-terrier": {
+  "en": "West Highland White Terrier (Scotland)",
+  "no": "West highland white terrier (Skottland)",
+  "fi": "Valkoinen länsiylämaanterrieri (Skotlanti)",
+  "de": "West Highland White Terrier (Schottland)",
+  "da": "West highland white-terrier (Skotland)"
+ },
+ "langos": {
+  "en": "Lángos (Hungary)",
+  "fi": "Lángos (Unkari)",
+  "de": "Lángos (Ungarn)"
+ },
+ "pecorino": {
+  "en": "Pecorino (Italy)",
+  "no": "Pecorino (Italia)",
+  "fi": "Pecorino (Italia)",
+  "de": "Pecorino (Italien)"
+ },
+ "enchiladas": {
+  "en": "Enchilada (Mexico)",
+  "no": "Enchilada (Mexico)",
+  "fi": "Enchilada (Meksiko)",
+  "de": "Enchilada (Mexiko)"
+ },
+ "hawaiikraka": {
+  "en": "Hawaiian Crow (Hawaii)",
+  "no": "Hawaiikråke (Hawaii)",
+  "fi": "Havaijinvaris (Havaiji)",
+  "de": "Hawaiikrähe (Hawaii)",
+  "da": "Hawaiikrage (Hawaii)"
+ },
+ "helig-birma": {
+  "en": "Birman cat (France)",
+  "no": "Hellig birma (Frankrike)",
+  "fi": "Pyhä birma (Ranska)",
+  "de": "Birma-Katze (Frankreich)",
+  "da": "Hellig Birma (Frankrig)"
+ },
+ "cane-corso": {
+  "en": "Cane Corso (Italy)",
+  "no": "Cane corso (Italia)",
+  "fi": "Cane corso (Italia)",
+  "de": "Cane Corso Italiano (Italien)",
+  "da": "Cane Corso Italiano (Italien)"
+ },
+ "australian-cattledog": {
+  "en": "Australian Cattle Dog (Australia)",
+  "no": "Australian cattledog (Australia)",
+  "fi": "Australiankarjakoira (Australia)",
+  "de": "Australian Cattle Dog (Australien)"
+ },
+ "mille-feuille": {
+  "en": "Mille-feuille (France)",
+  "no": "Mille-feuille (Frankrike)",
+  "fi": "Mille-feuille (Ranska)",
+  "de": "Mille-feuille (Frankreich)"
+ },
+ "yakitori": {
+  "en": "Yakitori (Japan)",
+  "fi": "Yakitori (Japani)",
+  "de": "Yakitori (Japan)",
+  "da": "Yakitori (Japan)"
+ },
+ "amamikanin": {
+  "en": "Amami rabbit (Amami Islands)",
+  "fi": "Riukiunkaniini (Amamisaaret)",
+  "de": "Ryukyu-Kaninchen (Amami-Inseln)"
+ },
+ "cavalier-king-charles-spaniel": {
+  "en": "Cavalier King Charles Spaniel (United Kingdom)",
+  "no": "Cavalier king charles spaniel (Storbritannia)",
+  "fi": "Cavalierkingcharlesinspanieli (Yhdistynyt kuningaskunta)",
+  "de": "Cavalier King Charles Spaniel (Vereinigtes Königreich)",
+  "da": "Cavalier King Charles Spaniel (Storbritannien)"
+ },
+ "saluki": {
+  "en": "Saluki (Arabian Peninsula)",
+  "no": "Saluki (Den arabiske halvøy)",
+  "fi": "Saluki (Arabian niemimaa)",
+  "de": "Saluki (Arabische Halbinsel)",
+  "da": "Saluki (Arabiske Halvø)"
+ },
+ "burma": {
+  "en": "Burmese (Myanmar)",
+  "no": "Burmeser (Myanmar)",
+  "fi": "Burma (Myanmar)",
+  "de": "Burma-Katze (Myanmar)",
+  "da": "Burmeserkat (Myanmar)"
+ },
+ "shetlandsponny": {
+  "en": "Shetland pony (Scotland)",
+  "no": "Shetlandsponni (Skottland)",
+  "fi": "Shetlanninponi (Skotlanti)",
+  "de": "Shetlandpony (Schottland)",
+  "da": "Shetlandspony (Skotland)",
+  "is": "Hjaltlandseyjahestur (Skotland)"
+ },
+ "islandshast": {
+  "en": "Icelandic horse (Iceland)",
+  "no": "Islandshest (Island)",
+  "fi": "Islanninhevonen (Islanti)",
+  "de": "Islandpferd (Island)",
+  "da": "Islandsk hest (Island)",
+  "is": "Íslenski hesturinn (Ísland)"
+ },
+ "wonton": {
+  "en": "Wonton (People's Republic of China)",
+  "no": "Wonton (Kina)",
+  "fi": "Wonton (Kiinan kansantasavalta)",
+  "de": "Wan Tan (Volksrepublik China)",
+  "da": "Wonton (Kina)"
+ },
+ "taiwanblaskata": {
+  "en": "Taiwan Blue Magpie (Taiwan Island)",
+  "no": "Taiwanskjære (Taiwan)",
+  "fi": "Taiwaninloistoharakka (Taiwaninsaari)",
+  "de": "Urocissa caerulea (Taiwan)",
+  "da": "Taiwankitta (Taiwan)"
+ },
+ "kortnabbad-kraka": {
+  "en": "New Caledonian Crow (New Caledonia)",
+  "no": "Kortnebbkråke (Ny-Caledonia)",
+  "fi": "Uudenkaledonianvaris (Uusi-Kaledonia)",
+  "de": "Geradschnabelkrähe (Neukaledonien)",
+  "da": "Ny Caledonisk Krage (Ny Kaledonien)"
+ },
+ "cairnterrier": {
+  "en": "Cairn Terrier (Scotland)",
+  "no": "Cairn terrier (Skottland)",
+  "fi": "Cairnterrieri (Skotlanti)",
+  "de": "Cairn Terrier (Schottland)",
+  "da": "Cairnterrier (Skotland)"
+ },
+ "amerikansk-pitbullterrier": {
+  "en": "American Pit Bull Terrier (United States)",
+  "no": "Amerikansk pitbullterrier (USA)",
+  "fi": "Amerikanpitbullterrieri (Yhdysvallat)",
+  "de": "Pitbull (Vereinigte Staaten)",
+  "da": "Amerikansk pitbullterrier (USA)"
+ },
+ "clydesdale": {
+  "en": "Clydesdale horse (Scotland)",
+  "no": "Clydesdale (Skottland)",
+  "fi": "Clydesdalenhevonen (Skotlanti)",
+  "de": "Clydesdale (Schottland)",
+  "da": "Clydesdale (Skotland)"
+ },
+ "falooda": {
+  "en": "Falooda (Iran)",
+  "no": "Falooda (Iran)"
+ },
+ "savoiardikex": {
+  "en": "Savoiarde PAT (Sicily)",
+  "de": "Savoiarde PAT (Sizilien)",
+  "da": "Ladyfinger (Sicilien)"
+ },
+ "dondurma": {
+  "en": "Dondurma (Kahramanmaraş)",
+  "no": "Dondurma (Kahramanmaraş)",
+  "de": "Dondurma (Kahramanmaraş)"
+ },
+ "hawaiipizza": {
+  "en": "Hawaiian pizza (Canada)",
+  "no": "Hawaiipizza (Canada)",
+  "fi": "Kinkku-ananaspizza (Kanada)",
+  "de": "Pizza Hawaii (Kanada)",
+  "da": "Hawaii pizza (Canada)"
+ },
+ "silvergibbon": {
+  "en": "Silvery gibbon (Java)",
+  "no": "Sølvgibbon (Java)",
+  "fi": "Hopeagibboni (Jaava)",
+  "de": "Silbergibbon (Java)",
+  "da": "Sølvgibbon (Java)"
+ },
+ "lhasa-apso": {
+  "en": "Lhasa Apso (Tibet)",
+  "no": "Lhasa apso (Tibet)",
+  "fi": "Lhasa apso (Tiibet)",
+  "de": "Lhasa Apso (Tibet)",
+  "da": "Lhasa Apso (Tibet)"
+ },
+ "old-english-sheepdog": {
+  "en": "Old English sheepdog (England)",
+  "no": "Old english sheepdog (England)",
+  "fi": "Vanhaenglanninlammaskoira (Englanti)",
+  "de": "Bobtail (England)",
+  "da": "Old English Sheepdog (England)"
+ },
+ "dvargpinscher": {
+  "en": "Miniature Pinscher (Germany)",
+  "no": "Dvergpinsjer (Tyskland)",
+  "fi": "Kääpiöpinseri (Saksa)",
+  "de": "Zwergpinscher (Deutschland)",
+  "da": "Dværgpinscher (Tyskland)"
+ },
+ "belgisk-vallhund": {
+  "en": "Belgian Shepherd (Belgium)",
+  "no": "Belgisk fårehund (Belgia)",
+  "fi": "Belgianpaimenkoira (Belgia)",
+  "de": "Belgischer Schäferhund (Belgien)",
+  "da": "Belgisk hyrdehund (Belgien)"
+ },
+ "dobostarta": {
+  "en": "Dobos torte (Hungary)",
+  "fi": "Dobos torta (Unkari)",
+  "de": "Dobostorte (Ungarn)"
+ },
+ "lyckokaka": {
+  "en": "Fortune cookie (United States)",
+  "no": "Fortune cookie (USA)",
+  "fi": "Onnenkeksi (Yhdysvallat)",
+  "de": "Glückskeks (Vereinigte Staaten)",
+  "da": "Lykkekage (USA)"
+ },
+ "ossobuco": {
+  "en": "Ossobuco (Italy)",
+  "no": "Ossobuco (Italia)",
+  "fi": "Osso buco (Italia)",
+  "de": "Ossobuco alla milanese (Italien)",
+  "da": "Ossobuco (Italien)"
+ },
+ "puertoricoamazon": {
+  "en": "Puerto Rican Amazon (Puerto Rico)",
+  "no": "Puertoricoamazon (Puerto Rico)",
+  "fi": "Puertoriconamatsoni (Puerto Rico)",
+  "de": "Puerto-Rico-Amazone (Puerto Rico)",
+  "da": "Puerto Rico-amazone (Puerto Rico)"
+ },
+ "mastiff": {
+  "en": "English Mastiff (England)",
+  "no": "Engelsk mastiff (England)",
+  "fi": "Mastiffi (Englanti)",
+  "de": "Mastiff (England)",
+  "da": "Mastiff (England)",
+  "is": "Enskur mastiff (England)"
+ },
+ "azawakh": {
+  "en": "Azawakh (Mali)",
+  "no": "Azawakh (Mali)",
+  "fi": "Azawakh (Mali)",
+  "de": "Azawach (Mali)",
+  "da": "Azawakh (Mali)"
+ },
+ "bostonterrier": {
+  "en": "Boston Terrier (United States)",
+  "no": "Bostonterrier (USA)",
+  "fi": "Bostoninterrieri (Yhdysvallat)",
+  "de": "Boston Terrier (Vereinigte Staaten)"
+ },
+ "petit-chou": {
+  "en": "Profiterole (France)",
+  "no": "Vannbakkels (Frankrike)",
+  "fi": "Tuulihattu (Ranska)",
+  "de": "Profiterole (Frankreich)",
+  "da": "Flødebolle (kage) (Frankrig)"
+ },
+ "zabaglione": {
+  "en": "Zabaione (Italy)",
+  "no": "Zabaglione (Italia)",
+  "fi": "Zabaglione (Italia)",
+  "de": "Zabaglione (Italien)"
+ },
+ "pandoro": {
+  "en": "Pandoro (Italy)",
+  "no": "Pandoro (Italia)",
+  "fi": "Pandoro (Italia)",
+  "de": "Pandoro (Italien)"
+ },
+ "koshari": {
+  "en": "Koshari (Egypt)",
+  "no": "Koshari (Egypt)",
+  "fi": "Kushari (Egypti)",
+  "de": "Kuschari (Ägypten)"
+ },
+ "jambalaya": {
+  "en": "Jambalaya (New Orleans)",
+  "no": "Jambalaya (New Orleans)",
+  "fi": "Jambalaya (New Orleans)",
+  "de": "Jambalaya (New Orleans)",
+  "da": "Jambalaya (New Orleans)"
+ },
+ "ful-medames": {
+  "en": "Ful medames (Egypt)",
+  "de": "Ful medames (Ägypten)"
+ },
+ "calamianhjort": {
+  "en": "Axis calamianensis (Calamian Islands)",
+  "no": "Filippinsk svinehjort (Calamianøyene)",
+  "fi": "Calamiansaartenkauris (Calamian Islands)",
+  "de": "Calamian-Hirsch (Calamian-Inseln)"
+ },
+ "ungersk-vizsla": {
+  "en": "Vizsla (Hungary)",
+  "no": "Ungarsk vizsla (Ungarn)",
+  "fi": "Unkarinvizsla (Unkari)",
+  "de": "Vizsla (Ungarn)",
+  "da": "Korthåret vizsla (Ungarn)"
+ },
+ "foxterrier": {
+  "en": "Fox Terrier (United Kingdom)",
+  "no": "Foxterrier (Storbritannia)",
+  "fi": "Kettuterrieri (Yhdistynyt kuningaskunta)",
+  "de": "Foxterrier (Vereinigtes Königreich)",
+  "da": "Foxterrier (Storbritannien)"
+ },
+ "dvargschnauzer": {
+  "en": "Miniature Schnauzer (Germany)",
+  "no": "Dvergschnauzer (Tyskland)",
+  "fi": "Kääpiösnautseri (Saksa)",
+  "de": "Zwergschnauzer (Deutschland)",
+  "da": "Dværgschnauzer (Tyskland)"
+ },
+ "korat": {
+  "en": "Korat (Thailand)",
+  "no": "Korat (Thailand)",
+  "fi": "Korat (Thaimaa)",
+  "de": "Korat-Katze (Thailand)"
+ },
+ "chartreux": {
+  "en": "Chartreux (France)",
+  "no": "Chartreux (Frankrike)",
+  "fi": "Kartusiaani (Ranska)",
+  "de": "Chartreux (Frankreich)",
+  "da": "Chartreux (Frankrig)"
+ },
+ "granita": {
+  "en": "Granita PAT (Calabria)",
+  "no": "Granita (Calabria)",
+  "de": "Granita PAT (Kalabrien)"
+ },
+ "ghormeh-sabzi": {
+  "en": "Ghormeh sabzi (Iran)",
+  "no": "Ghormeh sabzi (Iran)",
+  "de": "Ghorme sabzi (Iran)"
+ },
+ "gumbo": {
+  "en": "Gumbo (United States)",
+  "no": "Gumbo (USA)",
+  "fi": "Gumbo (Yhdysvallat)",
+  "de": "Gumbo (Vereinigte Staaten)",
+  "da": "Gumbo (USA)"
+ },
+ "ketupat": {
+  "en": "Ketupat (Malaysia)",
+  "no": "Ketupat (Malaysia)",
+  "de": "Ketupat (Malaysia)"
+ },
+ "pastrma": {
+  "en": "Pastırma (Turkey)",
+  "de": "Pastırma (Türkei)"
+ },
+ "formosaserov": {
+  "en": "Taiwan serow (Taiwan Island)",
+  "no": "Taiwanserov (Taiwan)",
+  "fi": "Taiwaninserovi (Taiwaninsaari)",
+  "de": "Taiwan-Serau (Taiwan)"
+ },
+ "javaorn": {
+  "en": "Javan hawk-eagle (Java)",
+  "no": "Javaskogørn (Java)",
+  "fi": "Jaavanjalokotka (Jaava)",
+  "de": "Javahaubenadler (Java)",
+  "da": "Javahøgeørn (Java)"
+ },
+ "galapagosskarv": {
+  "en": "Flightless Cormorant (Galapagos Islands)",
+  "no": "Galapagosskarv (Galápagosøyene)",
+  "fi": "Galapagosinmerimetso (Galápagossaaret)",
+  "de": "Galapagosscharbe (Galapagosinseln)",
+  "da": "Galapagosskarv (Galápagosøerne)"
+ },
+ "faraohund": {
+  "en": "Pharaoh Hound (Egypt)",
+  "no": "Faraohund (Egypt)",
+  "fi": "Faaraokoira (Egypti)",
+  "de": "Pharaonenhund (Ägypten)",
+  "da": "Faraohund (Egypten)"
+ },
+ "bombay": {
+  "en": "Bombay (United States)",
+  "fi": "Bombay (Yhdysvallat)",
+  "de": "Bombay-Katze (Vereinigte Staaten)"
+ },
+ "quarterhast": {
+  "en": "American Quarter Horse (United States)",
+  "no": "Quarter Horse (USA)",
+  "fi": "Quarterhevonen (Yhdysvallat)",
+  "de": "American Quarter Horse (Vereinigte Staaten)",
+  "da": "Quarter horse (USA)"
+ },
+ "amerikansk-travare": {
+  "en": "Standardbred (United States)",
+  "fi": "Amerikanravuri (Yhdysvallat)",
+  "de": "American Standardbred (Vereinigte Staaten)"
+ },
+ "dorayaki": {
+  "en": "Dorayaki (Japan)",
+  "de": "Dorayaki (Japan)",
+  "da": "Dorayaki (Japan)"
+ },
+ "imam-bayld": {
+  "en": "Imam Bayıldı (Turkey)",
+  "no": "İmam bayıldı (Tyrkia)",
+  "fi": "Imaami pyörtyi (Turkki)",
+  "de": "Imam Bayıldı (Türkei)",
+  "da": "İmambayıldı (Tyrkiet)"
+ },
+ "fajita": {
+  "en": "Fajita (Mexico)",
+  "fi": "Fajita (Meksiko)",
+  "de": "Fajita (Mexiko)"
+ },
+ "taiwanfasan": {
+  "en": "Swinhoe’s Pheasant (Taiwan Island)",
+  "no": "Fagerfasan (Taiwan)",
+  "fi": "Taiwaninfasaani (Taiwaninsaari)",
+  "de": "Swinhoefasan (Taiwan)",
+  "da": "Swinhoesfasan (Taiwan)"
+ },
+ "korsikansk-notvacka": {
+  "en": "Corsican Nuthatch (Corsica)",
+  "no": "Korsikaspettmeis (Korsika)",
+  "fi": "Korsikannakkeli (Korsika)",
+  "de": "Korsenkleiber (Korsika)",
+  "da": "Korsikansk Spætmejse (Korsika)"
+ },
+ "flaggbarare": {
+  "en": "King of Saxony Bird-of-paradise (New Guinea)",
+  "no": "Vimpelparadisfugl (Ny-Guinea)",
+  "fi": "Viiriparatiisilintu (Uusi-Guinea)",
+  "de": "Wimpelträger (Neuguinea)",
+  "da": "Vimpelbærer (Ny Guinea)"
+ },
+ "junindopping": {
+  "en": "Podiceps taczanowskii (Lake Junín)",
+  "no": "Junindykker (Junínsjøen)",
+  "fi": "Junininuikku (Lake Junín)",
+  "de": "Punataucher (Junín-See)",
+  "da": "Junínlappedykker (Lake Junín)"
+ },
+ "canaan-dog": {
+  "en": "Canaan Dog (Palestine)",
+  "no": "Canaanhund (Palestina)",
+  "fi": "Kaanaankoira (Palestiina)",
+  "de": "Canaan Dog (Palästina)",
+  "da": "Canaanhund (Palæstina)"
+ },
+ "mexikansk-nakenhund": {
+  "en": "Xoloitzcuintle (Mexico)",
+  "no": "Meksikansk nakenhund (Mexico)",
+  "fi": "Meksikonkarvatonkoira (Meksiko)",
+  "de": "Xoloitzcuintle (Mexiko)",
+  "da": "Mexicansk hårløs hund (Mexico)"
+ },
+ "briard": {
+  "en": "Briard (France)",
+  "no": "Briard (Frankrike)",
+  "fi": "Brienpaimenkoira (Ranska)",
+  "de": "Briard (Frankreich)",
+  "da": "Briard (Frankrig)"
+ },
+ "chinese-crested-dog": {
+  "en": "Chinese Crested Dog (People's Republic of China)",
+  "no": "Chinese crested (Kina)",
+  "fi": "Kiinanharjakoira (Kiinan kansantasavalta)",
+  "de": "Chinesischer Schopfhund (Volksrepublik China)",
+  "is": "Kínverskur faxhundur (Alþýðulýðveldið Kína)"
+ },
+ "devon-rex": {
+  "en": "Devon Rex (England)",
+  "no": "Devon rex (England)",
+  "fi": "Devon rex (Englanti)",
+  "de": "Devon Rex (England)"
+ },
+ "bearded-collie": {
+  "en": "Bearded Collie (Scotland)",
+  "no": "Bearded collie (Skottland)",
+  "fi": "Partacollie (Skotlanti)",
+  "de": "Bearded Collie (Schottland)"
+ },
+ "vitloksbrod": {
+  "en": "Garlic bread (Italy)",
+  "no": "Hvitløksbrød (Italia)",
+  "fi": "Valkosipulileipä (Italia)",
+  "de": "Knoblauchbrot (Italien)",
+  "da": "Hvidløgsbrød (Italien)"
+ },
+ "tarte-tatin": {
+  "en": "Tarte Tatin (France)",
+  "fi": "Tarte Tatin (Ranska)",
+  "de": "Tarte Tatin (Frankreich)",
+  "da": "Tarte Tatin (Frankrig)"
+ },
+ "corned-beef": {
+  "en": "Corned beef (Republic of Ireland)",
+  "no": "Corned beef (Irland)",
+  "de": "Corned Beef (Irland)"
+ },
+ "rostbiff": {
+  "en": "Roast beef (England)",
+  "no": "Roastbiff (England)",
+  "fi": "Paahtopaisti (Englanti)",
+  "de": "Roastbeef (England)",
+  "da": "Roastbeef (England)"
+ },
+ "sulawesiduva": {
+  "en": "Sombre Pigeon (Sulawesi)",
+  "no": "Tåkedue (Sulawesi)",
+  "fi": "Celebesinharmaakyyhky (Sulawesi)",
+  "de": "Fleckenbauch-Fruchttaube (Sulawesi)",
+  "da": "Sulawesidue (Sulawesi)"
+ },
+ "knolnashornsfagel": {
+  "en": "Knobbed Hornbill (Sulawesi)",
+  "no": "Knopphornfugl (Sulawesi)",
+  "fi": "Celebesinsarvinokka (Sulawesi)",
+  "de": "Helmhornvogel (Sulawesi)",
+  "da": "Hvidhalet Rynkenæb (Sulawesi)"
+ },
+ "kragparadisfagel": {
+  "en": "Superb Bird-of-paradise (Western New Guinea)",
+  "no": "Fabelparadisfugl (Vest-Papua)",
+  "fi": "Rusettiparatiisilintu (Länsi-Uusi-Guinea)",
+  "de": "Kragenparadiesvogel (Westneuguinea)",
+  "da": "Kraveparadisfugl (West Papua)"
+ },
+ "langnabbad-sotkakadua": {
+  "en": "Baudin's Black Cockatoo (Western Australia)",
+  "fi": "Pitkänokkakakadu (Länsi-Australia)",
+  "de": "Zanda baudinii (Western Australia)",
+  "da": "Hvidhalet ravnekakadu (Western Australia)"
+ },
+ "japansk-bulbyl": {
+  "en": "Brown-eared Bulbul (Taiwan Island)",
+  "no": "Brunørebylbyl (Taiwan)",
+  "fi": "Japaninbulbuli (Taiwaninsaari)",
+  "de": "Hypsipetes amaurotis (Taiwan)",
+  "da": "Kastanjeøret Bulbul (Taiwan)"
+ },
+ "norfolk-kaka": {
+  "en": "Norfolk Kaka (Norfolk Island)",
+  "no": "Gullkaka (Norfolkøya)",
+  "fi": "Norfolkinsaarenkaka (Norfolkinsaari)",
+  "de": "Dünnschnabelnestor (Norfolkinsel)",
+  "da": "Norfolkkaka (Norfolk Island)"
+ },
+ "tofsbent-fruktduva": {
+  "en": "Cloven-feathered Dove (New Caledonia)",
+  "no": "Sølvbånddue (Ny-Caledonia)",
+  "fi": "Puuhkajalkakyyhky (Uusi-Kaledonia)",
+  "de": "Spaltschwingentaube (Neukaledonien)",
+  "da": "Låddenbenet Korthaledue (Ny Kaledonien)"
+ },
+ "noshornsleguan": {
+  "en": "Rhinoceros iguana (Hispaniola)",
+  "no": "Cyclura cornuta (Hispaniola)",
+  "fi": "Sarvikuonoleguaani (Hispaniola)",
+  "de": "Nashornleguan (Hispaniola)"
+ },
+ "pagehtrubbnasa": {
+  "en": "Simias concolor (Kepulauan Mentawai)",
+  "no": "Simias concolor (Kepulauan Mentawai)",
+  "fi": "Nykerönenäapina (Kepulauan Mentawai)",
+  "de": "Pageh-Stumpfnase (Kepulauan Mentawai)"
+ },
+ "italiensk-vinthund": {
+  "en": "Italian Greyhound (Italy)",
+  "no": "Italiensk mynde (Italia)",
+  "fi": "Italianvinttikoira (Italia)",
+  "de": "Italienisches Windspiel (Italien)",
+  "da": "Italiensk mynde (Italien)"
+ },
+ "breton": {
+  "en": "Brittany (Brittany)",
+  "no": "Breton (Bretagne)",
+  "fi": "Bretoni (Bretagne)",
+  "de": "Epagneul Breton (Bretagne)",
+  "da": "Breton (Bretagne)"
+ },
+ "bedlingtonterrier": {
+  "en": "Bedlington Terrier (England)",
+  "no": "Bedlington terrier (England)",
+  "fi": "Bedlingtoninterrieri (Englanti)",
+  "de": "Bedlington Terrier (England)",
+  "da": "Bedlingtonterrier (England)"
+ },
+ "bolognese": {
+  "en": "Bolognese (Italy)",
+  "no": "Bolognese (Italia)",
+  "fi": "Bolognese (Italia)",
+  "de": "Bologneser (Italien)",
+  "da": "Bolognese (Italien)"
+ },
+ "percheron": {
+  "en": "Percheron (France)",
+  "no": "Percheron (Frankrike)",
+  "fi": "Perchenhevonen (Ranska)",
+  "de": "Percheron (Frankreich)"
+ },
+ "basbousa": {
+  "en": "Basbousa (Egypt)"
+ },
+ "corn-dog": {
+  "en": "Corn dog (United States)",
+  "fi": "Maissikoira (Yhdysvallat)",
+  "de": "Corn Dog (Vereinigte Staaten)"
+ },
+ "kalakukko": {
+  "en": "Kalakukko (Finland)",
+  "fi": "Kalakukko (Suomi)",
+  "de": "Kalakukko (Finnland)"
+ },
+ "pot-au-feu": {
+  "en": "Pot-au-feu (France)",
+  "fi": "Pot-au-feu (Ranska)",
+  "de": "Potaufeu (Frankreich)"
+ },
+ "mikadofasan": {
+  "en": "Mikado Pheasant (Taiwan Island)",
+  "no": "Mikadofasan (Taiwan)",
+  "fi": "Mikadofasaani (Taiwaninsaari)",
+  "de": "Mikadofasan (Taiwan)",
+  "da": "Mikadofasan (Taiwan)"
+ },
+ "galapagosvrak": {
+  "en": "Galapagos Hawk (Galapagos Islands)",
+  "no": "Galapagosvåk (Galápagosøyene)",
+  "fi": "Galapagosinhiirihaukka (Galápagossaaret)",
+  "de": "Galapagosbussard (Galapagosinseln)",
+  "da": "Galapagosvåge (Galápagosøerne)"
+ },
+ "rodnabbad-vimpelkolibri": {
+  "en": "Trochilus polytmus (Jamaica)",
+  "no": "Strimmelstjert (Jamaica)",
+  "fi": "Jamaikanpyrstökolibri (Jamaica)",
+  "de": "Trochilus polytmus (Jamaika)",
+  "da": "Rødnæbbet Vimpelhale (Jamaica)"
+ },
+ "belgisk-vallhund-malinois": {
+  "en": "Belgian Malinois (Belgium)",
+  "no": "Malinois (Belgia)",
+  "fi": "Belgianpaimenkoira malinois (Belgia)",
+  "de": "Malinois (Belgien)"
+ },
+ "gronlandshund": {
+  "en": "Greenland Dog (Greenland)",
+  "no": "Grønlandshund (Grønland)",
+  "fi": "Grönlanninkoira (Grönlanti)",
+  "de": "Grönlandhund (Grönland)",
+  "da": "Grønlandshund (Grønland)"
+ },
+ "papillon": {
+  "en": "Papillon (Belgium)",
+  "no": "Kontinental toy spaniel (Belgia)",
+  "fi": "Papillon (Belgia)",
+  "de": "Kontinentaler Zwergspaniel (Belgien)",
+  "da": "Papillon (Belgien)"
+ },
+ "rasgulla": {
+  "en": "Rosogolla (India)",
+  "fi": "Rasgulla (Intia)",
+  "de": "Rasgulla (Indien)"
+ },
+ "charlotte": {
+  "en": "Charlotte (France)",
+  "no": "Charlotte (Frankrike)",
+  "de": "Charlotte (Frankreich)"
+ },
+ "pain-au-chocolat": {
+  "en": "Pain au chocolat (France)",
+  "fi": "Pain au chocolat (Ranska)",
+  "de": "Pain au chocolat (Frankreich)"
+ },
+ "anpan": {
+  "en": "Anpan (Japan)",
+  "de": "Anpan (Japan)",
+  "da": "Anpan (Japan)"
+ },
+ "syrniki": {
+  "en": "Syrniki (Ukraine)",
+  "fi": "Syrnikki (Ukraina)",
+  "de": "Syrniki (Ukraine)"
+ },
+ "maqluba": {
+  "en": "Maqluba (Palestine)"
+ },
+ "floridasnarskrika": {
+  "en": "Florida Scrub Jay (Florida)",
+  "no": "Floridaskrike (Florida)",
+  "fi": "Floridanpensasnärhi (Florida)",
+  "de": "Florida-Buschhäher (Florida)",
+  "da": "Floridakratskade (Florida)"
+ },
+ "ostligt-spokdjur": {
+  "en": "Spectral tarsier (Selayar Islands)",
+  "fi": "Celebesinkummituseläin (Selayar Islands)",
+  "de": "Selayar-Koboldmaki (Kabupaten Kepulauan Selayar)"
+ },
+ "laysanand": {
+  "en": "Laysan Duck (Hawaiian Islands)",
+  "no": "Laysanand (Hawaiiøyene)",
+  "fi": "Laysaninsorsa (Havaijisaaret)",
+  "de": "Laysanente (Hawaii-Inseln)",
+  "da": "Laysanand (Hawaii-øerne)",
+  "is": "Anas laysanensis (Hawaii-eyjaklasinn)"
+ },
+ "welsh-corgi-pembroke": {
+  "en": "Pembroke Welsh Corgi (Wales)",
+  "no": "Welsh corgi pembroke (Wales)",
+  "fi": "Welsh corgi pembroke (Wales)",
+  "de": "Welsh Corgi Pembroke (Wales)",
+  "da": "Welsh Corgi Pembroke (Wales)"
+ },
+ "dogue-de-bordeaux": {
+  "en": "Dogue de Bordeaux (France)",
+  "no": "Bordeaux dogge (Frankrike)",
+  "fi": "Bordeaux’ndoggi (Ranska)",
+  "de": "Dogue de Bordeaux (Frankreich)",
+  "da": "Dogger (Frankrig)"
+ },
+ "mongolisk-ponny": {
+  "en": "Mongolian horse (Mongolia)",
+  "fi": "Mongolianhevonen (Mongolia)",
+  "de": "Mongolisches Pferd (Mongolei)",
+  "is": "Hestur (Mongólía)"
+ },
+ "clafoutis": {
+  "en": "Clafoutis (France)",
+  "no": "Clafoutis (Frankrike)",
+  "fi": "Clafoutis (Ranska)",
+  "de": "Clafoutis (Frankreich)"
+ },
+ "shortbread": {
+  "en": "Shortbread (Scotland)",
+  "de": "Shortbread (Schottland)",
+  "da": "Shortbread (Skotland)"
+ },
+ "glasstrut": {
+  "en": "Ice cream cone (Italy)",
+  "no": "Iskjeks (Italia)",
+  "fi": "Jäätelötuutti (Italia)",
+  "de": "Eistüte (Italien)",
+  "da": "Isvaffel (Italien)"
+ },
+ "giffel": {
+  "en": "Kifli (Austria)",
+  "no": "Bakverket horn (Østerrike)",
+  "de": "Kipferl (Österreich)",
+  "da": "Giffel (Østrig)"
+ },
+ "red-velvet-cake": {
+  "en": "Red velvet cake (United States)",
+  "fi": "Red velvet -kakku (Yhdysvallat)",
+  "de": "Red Velvet Cake (Vereinigte Staaten)"
+ },
+ "limburger": {
+  "en": "Limburger (Belgium)",
+  "no": "Limburger (Belgia)",
+  "fi": "Limburger (Belgia)",
+  "de": "Limburger (Belgien)",
+  "da": "Limburger (Belgien)"
+ },
+ "irlandsk-gryta": {
+  "en": "Irish stew (Republic of Ireland)",
+  "no": "Irish stew (Irland)",
+  "de": "Irish Stew (Irland)"
+ },
+ "iiwi": {
+  "en": "Iiwi (Hawaii)",
+  "no": "Iiwi (Hawaii)",
+  "fi": "Iivi (Havaiji)",
+  "de": "Iiwikleidervogel (Hawaii)",
+  "da": "Iiwi (Hawaii)"
+ },
+ "flackstjartad-hok": {
+  "en": "Spot-tailed Sparrowhawk (Sulawesi)",
+  "no": "Flekkhalehauk (Sulawesi)",
+  "fi": "Liskovarpushaukka (Sulawesi)",
+  "de": "Fleckschwanzsperber (Sulawesi)",
+  "da": "Sulawesispurvehøg (Sulawesi)"
+ },
+ "snarkrall": {
+  "en": "Snoring Rail (Sulawesi)",
+  "no": "Bambusrikse (Sulawesi)",
+  "fi": "Celebesinluhtakana (Sulawesi)",
+  "de": "Aramidopsis plateni (Sulawesi)",
+  "da": "Sulawesirikse (Sulawesi)"
+ },
+ "nyakaledonienamadin": {
+  "en": "Erythrura psittacea (New Caledonia)",
+  "no": "Papegøyeamadin (Ny-Caledonia)",
+  "fi": "Uudenkaledonianparatiisipeippo (Uusi-Kaledonia)",
+  "de": "Erythrura psittacea (Neukaledonien)",
+  "da": "Rødhovedet Papegøjeamadine (Ny Kaledonien)",
+  "is": "Gaukemla (Nýja-Kaledónía)"
+ },
+ "svartstrupig-brednabb": {
+  "en": "Whitehead's Broadbill (Borneo)",
+  "no": "Svartstrupebrednebb (Borneo)",
+  "fi": "Smaragdiharlekiini (Borneo)",
+  "de": "Schwarzkehl-Breitrachen (Borneo)",
+  "da": "Sortstrubet Brednæb (Borneo)",
+  "is": "Smaragðsbreiðnefja (Borneó)"
+ },
+ "orangebrostad-solfagel": {
+  "en": "Orange-breasted Sunbird (fynbos)",
+  "no": "Fynbossolfugl (fynbos)",
+  "fi": "Kapinmedestäjä (Fynbos)",
+  "de": "Goldbrust-Nektarvogel (Fynbos)",
+  "da": "Orangebrystet Solfugl (Fynbos)"
+ },
+ "halmahererall": {
+  "en": "Invisible Rail (Halmahera Island)",
+  "no": "Halmaherarikse (Halmahera)",
+  "fi": "Nokiluhtakana (Halmahera)",
+  "de": "Habroptila wallacii (Halmahera)",
+  "da": "Halmaherarikse (Halmahera)"
+ },
+ "mindanaolorikit": {
+  "en": "Mindanao Lorikeet (Mindanao)",
+  "no": "Mindanaolori (Mindanao)",
+  "fi": "Mindanaonluri (Mindanao)",
+  "de": "Apolori (Mindanao)",
+  "da": "Apolori (Mindanao)"
+ },
+ "bichon-havanais": {
+  "en": "Havanese (Cuba)",
+  "no": "Bichon havanais (Cuba)",
+  "fi": "Havannankoira (Kuuba)",
+  "de": "Havaneser (Kuba)",
+  "da": "Bichon Havanais (Cuba)"
+ },
+ "fila-brasileiro": {
+  "en": "Fila Brasileiro (Brazil)",
+  "no": "Fila brasileiro (Brasil)",
+  "fi": "Fila brasileiro (Brasilia)",
+  "de": "Fila Brasileiro (Brasilien)",
+  "da": "Fila Brasileiro (Brasilien)"
+ },
+ "tysk-jaktterrier": {
+  "en": "Jagdterrier (Germany)",
+  "no": "Tysk jaktterrier (Tyskland)",
+  "fi": "Saksanmetsästysterrieri (Saksa)",
+  "de": "Deutscher Jagdterrier (Deutschland)",
+  "da": "Tysk jagtterrier (Tyskland)"
+ },
+ "turron": {
+  "en": "Turrón (Spain)",
+  "no": "Turrón (Spania)",
+  "fi": "Turrón (Espanja)",
+  "de": "Turrón (Spanien)"
+ },
+ "glace-au-four": {
+  "en": "Baked Alaska (United States)",
+  "no": "Omelette norvégienne (USA)",
+  "fi": "Uunijäätelö (Yhdysvallat)",
+  "de": "Omelette surprise (Vereinigte Staaten)",
+  "da": "Baked Alaska (USA)"
+ },
+ "pampushka": {
+  "en": "Pampushka (Ukraine)",
+  "no": "Pampusjka (Ukraina)",
+  "fi": "Pampuška (Ukraina)",
+  "da": "Pampusjka (Ukraine)"
+ },
+ "smorrebrod": {
+  "en": "Smørrebrød (Denmark)",
+  "no": "Smørrebrød (Danmark)",
+  "fi": "Smørrebrød (Tanska)",
+  "de": "Smørrebrød (Dänemark)",
+  "da": "Smørrebrød (Danmark)",
+  "is": "Smurbrauð (Danmörk)"
+ },
+ "moluckstorfothsona": {
+  "en": "Moluccan Scrubfowl (Maluku Islands)",
+  "no": "Molukkovnhøne (Molukkene)",
+  "fi": "Molukkienisojalka (Molukit)",
+  "de": "Eulipoa wallacei (Molukken)",
+  "da": "Molukbuskhøne (Molukkerne)"
+ },
+ "blastjartad-kejsarduva": {
+  "en": "Elegant Imperial Pigeon (Maluku)",
+  "no": "Ducula concinna (Maluku Kommune)",
+  "fi": "Ducula concinna (Molukit)",
+  "de": "Ducula concinna (Maluku)",
+  "da": "Ducula concinna (Maluku)"
+ },
+ "banggaikraka": {
+  "en": "Banggai Crow (Banggai Islands)",
+  "no": "Banggaikråke (Banggai Islands)",
+  "fi": "Banggainvaris (Banggai)",
+  "de": "Banggai-Krähe (Banggai-Inseln)",
+  "da": "Banggaikrage (Banggai Islands)"
+ },
+ "blabandad-kungsfiskare": {
+  "en": "Blue-banded Kingfisher (Java)",
+  "no": "Blåkjedeisfugl (Java)",
+  "fi": "Sinivyökalastaja (Jaava)",
+  "de": "Brustband-Eisvogel (Java)",
+  "da": "Blåbåndet Isfugl (Java)"
+ },
+ "bermudapetrell": {
+  "en": "Bermuda Petrel (Bermuda)",
+  "no": "Bermudapetrell (Bermuda)",
+  "fi": "Bermudanviistäjä (Bermuda)",
+  "de": "Bermuda-Sturmvogel (Bermuda)",
+  "da": "Bermudapetrel (Bermuda)"
+ },
+ "gyllene-lansorm": {
+  "en": "Bothrops insularis (Ilha da Queimada Grande)",
+  "fi": "Bothrops insularis (Ilha da Queimada Grande)",
+  "de": "Insel-Lanzenotter (Queimada Grande)"
+ },
+ "ceylongronduva": {
+  "en": "Sri Lanka Green Pigeon (Namdapha National Park)",
+  "no": "Gulstrupegrønndue (Namdapha National Park)",
+  "fi": "Harmaapääkyyhky (Namdaphan kansallispuisto)",
+  "de": "Andamanen-Grüntaube (Namdapha-Nationalpark)",
+  "da": "Indisk Papegøjedue (Namdapha National Park)"
+ },
+ "arabpetrell": {
+  "en": "Jouanin's Petrel (Sunderbans Wildlife National Park)",
+  "no": "Araberpetrell (Sunderbans Wildlife National Park)",
+  "fi": "Sokotrantyrskyliitäjä (Sunderbans Wildlife National Park)",
+  "de": "Bulweria fallax (Sunderbans Wildlife National Park)",
+  "da": "Arabisk Petrel (Sunderbans Wildlife National Park)"
+ },
+ "mangrovejuveltrast": {
+  "en": "Mangrove Pitta (Sunderbans Wildlife National Park)",
+  "no": "Mangrovepitta (Sunderbans Wildlife National Park)",
+  "fi": "Mangrovepitta (Sunderbans Wildlife National Park)",
+  "de": "Pitta megarhyncha (Sunderbans Wildlife National Park)",
+  "da": "Mangrovepitta (Sunderbans Wildlife National Park)"
+ },
+ "portugisisk-vattenhund": {
+  "en": "Portuguese water dog (Portugal)",
+  "no": "Portugisisk vannhund (Portugal)",
+  "fi": "Portugalinvesikoira (Portugali)",
+  "de": "Portugiesischer Wasserhund (Portugal)"
+ },
+ "american-eskimo-dog": {
+  "en": "American Eskimo Dog (United States)",
+  "no": "Amerikansk eskimohund (USA)",
+  "fi": "Amerikaneskimokoira (Yhdysvallat)",
+  "de": "American Eskimo Dog (Vereinigte Staaten)",
+  "da": "Amerikansk eskimohund (USA)",
+  "is": "Amerískur eskimóahundur (Bandaríkin)"
+ },
+ "skyeterrier": {
+  "en": "Skye Terrier (Scotland)",
+  "no": "Skye terrier (Skottland)",
+  "fi": "Skyenterrieri (Skotlanti)",
+  "de": "Skye Terrier (Schottland)"
+ },
+ "exotic": {
+  "en": "Exotic Shorthair (United States)",
+  "no": "Exotic (USA)",
+  "fi": "Eksoottinen lyhytkarva (Yhdysvallat)",
+  "de": "Exotische Kurzhaarkatze (Vereinigte Staaten)"
+ },
+ "konik": {
+  "en": "Konik (Poland)",
+  "no": "Konik (Polen)",
+  "fi": "Konik (Puola)",
+  "de": "Konik (Polen)",
+  "da": "Konik (Polen)"
+ },
+ "australisk-terrier": {
+  "en": "Australian Terrier (Australia)",
+  "no": "Australsk terrier (Australia)",
+  "fi": "Australianterrieri (Australia)",
+  "de": "Australian Terrier (Australien)",
+  "da": "Australsk terrier (Australien)"
+ },
+ "baba": {
+  "en": "Rum baba (France)",
+  "fi": "Baba au rhum (Ranska)",
+  "de": "Baba au rhum (Frankreich)"
+ },
+ "gulhuvad-mohua": {
+  "en": "Yellowhead (South Island)",
+  "no": "Gulhodemohua (Sørøya)",
+  "fi": "Mohua (Eteläsaari)",
+  "de": "Gelbköpfchen (Südinsel)",
+  "da": "Gulhovedet Mohoua (Sydøen)"
+ },
+ "hylocitrea": {
+  "en": "Hylocitrea bonensis (Sulawesi)",
+  "no": "Sulawesiplystrer (Sulawesi)",
+  "fi": "Hedelmäviheltäjä (Sulawesi)",
+  "de": "Sulawesiwaldpfeifer (Sulawesi)",
+  "da": "Sulawesifløjter (Sulawesi)"
+ },
+ "tysk-spets": {
+  "en": "German Spitz (Germany)",
+  "no": "Tysk spitz (Tyskland)",
+  "fi": "Saksanpystykorva (Saksa)",
+  "de": "Deutsche Spitze (Deutschland)"
+ },
+ "karelsk-bjornhund": {
+  "en": "Karelian Bear Dog (Finland)",
+  "no": "Karelsk bjørnehund (Finland)",
+  "fi": "Karjalankarhukoira (Suomi)",
+  "de": "Karelischer Bärenhund (Finnland)",
+  "da": "Karelsk bjørnehund (Finland)",
+  "is": "Kirjálskur bjarnhundur (Finnland)"
+ },
+ "hokkaido": {
+  "en": "Hokkaido inu (Japan)",
+  "no": "Hokkaido (Japan)",
+  "fi": "Hokkaidonkoira (Japani)",
+  "de": "Hokkaido (Japan)",
+  "da": "Hokkaido (Japan)"
+ },
+ "karabaghhast": {
+  "en": "Karabakh horse (Azerbaijan)",
+  "de": "Karabagh (Aserbaidschan)"
+ },
+ "kokostopp": {
+  "en": "Macaroon (France)",
+  "no": "Makron (Frankrike)",
+  "de": "Makrone (Frankreich)"
+ },
+ "licitar": {
+  "en": "Licitar (Croatia)",
+  "no": "Licitar (Kroatia)"
+ },
+ "runebergstarta": {
+  "en": "Runeberg's torte (Finland)",
+  "no": "Runebergstårta (Finland)",
+  "fi": "Runebergintorttu (Suomi)",
+  "de": "Runeberg-Törtchen (Finnland)",
+  "da": "Runebergstårta (Finland)"
+ },
+ "club-sandwich": {
+  "en": "Club sandwich (United States)",
+  "no": "Club sandwich (USA)",
+  "de": "Club-Sandwich (Vereinigte Staaten)",
+  "da": "Club sandwich (USA)"
+ },
+ "comte": {
+  "en": "Comté cheese (Franche-Comté)",
+  "no": "Comté (Franche-Comté)",
+  "fi": "Comté (Franche-Comté)",
+  "de": "Comté (Franche-Comté)",
+  "da": "Comté (Franche-Comté)"
+ },
+ "vichyssoise": {
+  "en": "Vichyssoise (France)",
+  "no": "Vichyssoise (Frankrike)",
+  "fi": "Vichyssoise (Ranska)",
+  "de": "Vichyssoise (Frankreich)"
+ },
+ "akbash": {
+  "en": "Akbash (Turkey)",
+  "no": "Akbash dog (Tyrkia)",
+  "fi": "Akbash (Turkki)",
+  "de": "Akbaş (Türkei)"
+ },
+ "bracco-italiano": {
+  "en": "Bracco Italiano (Italy)",
+  "no": "Bracco italiano (Italia)",
+  "fi": "Italianseisoja (Italia)",
+  "de": "Bracco Italiano (Italien)"
+ },
+ "galgo-espanol": {
+  "en": "Galgo Español (Spain)",
+  "no": "Spansk galgo (Spania)",
+  "fi": "Espanjanvinttikoira (Espanja)",
+  "de": "Galgo Español (Spanien)"
+ },
+ "schipperke": {
+  "en": "Schipperke (Belgium)",
+  "no": "Schipperke (Belgia)",
+  "fi": "Schipperke (Belgia)",
+  "de": "Schipperke (Belgien)"
+ },
+ "munchkin": {
+  "en": "Munchkin cat (United States)",
+  "fi": "Munchkin (Yhdysvallat)"
+ },
+ "field-spaniel": {
+  "en": "Field Spaniel (England)",
+  "no": "Field Spaniel (England)",
+  "fi": "Fieldspanieli (Englanti)",
+  "de": "Field Spaniel (England)",
+  "da": "Field Spaniel (England)"
+ },
+ "american-hairless-terrier": {
+  "en": "American Hairless Terrier (United States)",
+  "no": "Amerikansk nakenterrier (USA)",
+  "fi": "Amerikankarvatonterrieri (Yhdysvallat)",
+  "de": "American Hairless Terrier (Vereinigte Staaten)",
+  "da": "Amerikansk hårløs terrier (USA)"
+ },
+ "ras-malai": {
+  "en": "Ras malai (Bengal)"
+ },
+ "melonpan": {
+  "en": "Melonpan (Japan)",
+  "de": "Melonenbrot (Japan)",
+  "da": "Melonpan (Japan)"
+ },
+ "california-roll": {
+  "en": "California roll (United States)",
+  "fi": "Kalifornian rulla (Yhdysvallat)",
+  "de": "California Roll (Vereinigte Staaten)",
+  "da": "California roll (USA)"
+ },
+ "loco-moco": {
+  "en": "Loco moco (United States)",
+  "fi": "Loco moco (Yhdysvallat)",
+  "de": "Loco Moco (Vereinigte Staaten)"
+ },
+ "fontina": {
+  "en": "Fontina PDO (Italy)",
+  "no": "Fontina (Italia)",
+  "fi": "Fontina (Italia)",
+  "de": "Fontina g.U. (Italien)"
+ },
+ "crepe-suzette": {
+  "en": "Crêpe Suzette (France)",
+  "no": "Crêpe Suzette (Frankrike)",
+  "de": "Crêpe Suzette (Frankreich)"
+ },
+ "youtiao": {
+  "en": "Youtiao (People's Republic of China)"
+ },
+ "spanakopita": {
+  "en": "Spanakopita (Greece)",
+  "fi": "Spanakopita (Kreikka)",
+  "de": "Spanakopita (Griechenland)"
+ },
+ "piadina": {
+  "en": "Piadina (Italy)",
+  "de": "Piadina (Italien)"
+ },
+ "manakish": {
+  "en": "Manakish (Lebanon)",
+  "fi": "Manakish (Libanon)",
+  "de": "Manaisch (Libanon)"
+ },
+ "banitsa": {
+  "en": "Banitsa (Bulgaria)",
+  "fi": "Banitsa (ruokalaji) (Bulgaria)",
+  "de": "Baniza (Bulgarien)"
+ },
+ "lecso": {
+  "en": "Lecsó (Hungary)",
+  "de": "Letscho (Ungarn)"
+ },
+ "saganaki": {
+  "en": "Saganaki (Greece)",
+  "no": "Saganaki (Hellas)",
+  "fi": "Saganaki (Kreikka)",
+  "de": "Saganaki (Griechenland)"
+ },
+ "abondance": {
+  "en": "Abondance (Haute-Savoie)",
+  "no": "Abondance (Haute-Savoie)",
+  "fi": "Abondance (juusto) (Haute-Savoie)",
+  "de": "Abondance (Département Haute-Savoie)"
+ },
+ "biangbiang-nudlar": {
+  "en": "Biangbiang noodles (People's Republic of China)",
+  "no": "Biangbiangnudler (Kina)",
+  "de": "Biangbiang-Nudeln (Volksrepublik China)"
+ },
+ "chipotle": {
+  "en": "Chipotle (Mexico)",
+  "no": "Chipotle (Mexico)",
+  "fi": "Chipotle (Meksiko)",
+  "de": "Chipotle (Mexiko)",
+  "da": "Chipotle (Mexico)"
+ },
+ "halo-halo": {
+  "en": "Halo-halo (Philippines)",
+  "no": "Halo-halo (Filippinene)",
+  "de": "Halo-halo (Philippinen)"
+ },
+ "jin-deui": {
+  "en": "Jin deui (Indonesia)",
+  "de": "Onde onde (Indonesien)"
+ },
+ "mariekex": {
+  "en": "Marie biscuit (England)",
+  "no": "Mariekjeks (England)",
+  "fi": "Marie-keksi (Englanti)",
+  "de": "Mariekeks (England)",
+  "da": "Mariekiks (England)"
+ },
+ "linzertorte": {
+  "en": "Linzertorte (Austria)",
+  "fi": "Linzin torttu (Itävalta)",
+  "de": "Linzer Torte (Österreich)",
+  "da": "Linse (Østrig)"
+ },
+ "opera-cake": {
+  "en": "Opera cake (France)",
+  "de": "Opern-Torte (Frankreich)"
+ },
+ "poffertjes": {
+  "en": "Poffertjes (Netherlands)",
+  "de": "Poffertjes (Niederlande)",
+  "da": "Poffertjes (Holland)"
+ },
+ "piti": {
+  "en": "Piti (Azerbaijan)",
+  "de": "Piti (Aserbaidschan)"
+ },
+ "rawon": {
+  "en": "Rawon (Indonesia)",
+  "de": "Rawon (Indonesien)",
+  "da": "Rawon (Indonesien)"
+ },
+ "butterbrot": {
+  "en": "Butterbrot (Germany)",
+  "de": "Butterbrot (Deutschland)"
+ },
+ "tigerkaka": {
+  "en": "Marble cake (Germany)",
+  "fi": "Tiikerikakku (Saksa)",
+  "de": "Marmorkuchen (Deutschland)"
+ },
+ "cantuccio": {
+  "en": "Biscotti (Italy)",
+  "no": "Cantuccio (Italia)",
+  "fi": "Cantuccio (Italia)",
+  "de": "Cantuccini (Italien)",
+  "da": "Cantuccio (Italien)"
+ },
+ "ananaskaka": {
+  "en": "Pineapple cake (Taiwan)",
+  "fi": "Ananaskakku (Taiwan)",
+  "de": "Fengli Su (Taiwan)"
+ },
+ "pastitsio": {
+  "en": "Pastitsio (Greece)",
+  "fi": "Pastitsio (Kreikka)",
+  "de": "Pastitsio (Griechenland)"
+ },
+ "pastasallad": {
+  "en": "Pasta salad (Italy)",
+  "no": "Pastasalat (Italia)",
+  "fi": "Italiansalaatti (Italia)",
+  "de": "Nudelsalat (Italien)",
+  "da": "Pastasalat (Italien)"
+ },
+ "atole": {
+  "en": "Atole (Mexico)",
+  "de": "Atole (Mexiko)"
+ },
+ "molokhia": {
+  "en": "Mulukhiyah (Ancient Egypt)",
+  "de": "Muluchiya (Altes Ägypten)"
+ },
+ "yakiniku": {
+  "en": "Yakiniku (Japan)",
+  "de": "Yakiniku (Japan)"
+ },
+ "krokan": {
+  "en": "Croquembouche (France)",
+  "no": "Croquembouche (Frankrike)",
+  "de": "Croquembouche (Frankreich)"
+ },
+ "quattro-formaggi-pizza": {
+  "en": "Pizza quattro formaggi (Italy)",
+  "no": "Pizza quattro formaggi (Italia)",
+  "de": "Vier-Käse-Pizza (Italien)"
+ },
+ "mince-pie": {
+  "en": "Mince pie (United Kingdom)",
+  "fi": "Mince pie (Yhdistynyt kuningaskunta)",
+  "de": "Mince Pie (Vereinigtes Königreich)"
+ },
+ "parisbrest": {
+  "en": "Paris–Brest (France)",
+  "no": "Paris-Brest (Frankrike)",
+  "de": "Paris-Brest (Frankreich)"
+ },
+ "mutabak": {
+  "en": "Mutabak (Saudi Arabia)",
+  "de": "Murtabak (Saudi-Arabien)"
+ },
+ "semmel": {
+  "en": "Kaiser roll (Austria)",
+  "de": "Kaisersemmel (Österreich)"
+ },
+ "matnakash": {
+  "en": "Matnakash (Armenia)",
+  "de": "Matnakash (Armenien)"
+ },
+ "soan-papdi": {
+  "en": "Soan papdi (India)",
+  "de": "Soan Papdi (Indien)"
+ },
+ "sfogliatelle": {
+  "en": "Sfogliatelle (Campania)",
+  "de": "Sfogliatelle (Kampanien)"
+ },
+ "banoffee-pie": {
+  "en": "Banoffee pie (United Kingdom)",
+  "fi": "Banoffee-torttu (Yhdistynyt kuningaskunta)",
+  "de": "Banoffee pie (Vereinigtes Königreich)",
+  "da": "Banoffee pie (Storbritannien)"
+ },
+ "kulcha": {
+  "en": "Kulcha (Kashmir)",
+  "no": "Kultja (Kashmir)",
+  "de": "Kulcha (Kaschmir)"
+ },
+ "baghrir": {
+  "en": "Baghrir (Algeria)",
+  "de": "Baghrir (Algerien)"
+ },
+ "pao-de-queijo": {
+  "en": "Pão de queijo (Brazil)",
+  "de": "Pão de queijo (Brasilien)"
+ },
+ "esterhazy-torte": {
+  "en": "Esterházy torte (Hungary)",
+  "de": "Esterházy-Torte (Ungarn)"
+ },
+ "jaffakakor": {
+  "en": "Jaffa Cakes (United Kingdom)",
+  "no": "Jaffa-kaker (Storbritannia)",
+  "fi": "Jaffakeksi (Yhdistynyt kuningaskunta)",
+  "de": "Jaffa Cakes (Vereinigtes Königreich)"
+ },
+ "ocpocmaq": {
+  "en": "Öçpoçmaq (Tatarstan)",
+  "de": "Etschpotschmak (Tatarstan)"
+ },
+ "lafsa": {
+  "en": "Lefse (Norway)",
+  "no": "Lefse (Norge)",
+  "de": "Lefse (Norwegen)",
+  "da": "Lefse (Norge)",
+  "is": "Lefse (Noregur)"
+ },
+ "oatcake": {
+  "en": "Oatcake (United Kingdom)"
+ },
+ "financier": {
+  "en": "Financier (France)",
+  "no": "Financier (Frankrike)",
+  "de": "Financier (Gebäck) (Frankreich)"
+ },
+ "frog-cake": {
+  "en": "Frog cake (Australia)",
+  "da": "Kajkage (Australien)"
+ },
+ "bublik": {
+  "en": "Bublik (Ukraine)",
+  "de": "Bubliki (Ukraine)"
+ },
+ "ballokume": {
+  "en": "Ballokume (Albania)",
+  "fi": "Ballokume (Albania)",
+  "de": "Ballokume (Albanien)"
+ },
+ "polvoron": {
+  "en": "Polvoron (Spain)",
+  "no": "Polvorón (Spania)",
+  "de": "Polvorón (Spanien)"
+ },
+ "bougatsa": {
+  "en": "Bougatsa (Greece)",
+  "de": "Bougatsa (Griechenland)"
+ },
+ "vetkoek": {
+  "en": "Vetkoek (South Africa)",
+  "de": "Vetkoek (Südafrika)"
+ },
+ "zwiebelkuchen": {
+  "en": "Zwiebelkuchen (Germany)",
+  "de": "Zwiebelkuchen (Deutschland)"
+ },
+ "saint-honoretarta": {
+  "en": "St. Honoré cake (France)",
+  "de": "Saint-Honoré-Torte (Frankreich)"
+ },
+ "bundt-cake": {
+  "en": "Bundt cake (United States)",
+  "de": "Napfkuchen (Vereinigte Staaten)"
+ },
+ "chipa": {
+  "en": "Chipa (Paraguay)",
+  "de": "Chipa (Paraguay)"
+ },
+ "sjoti": {
+  "en": "Shoti (Georgia)",
+  "fi": "Šoti (Georgia)"
+ },
+ "pismaniye": {
+  "en": "Pişmaniye (Turkey)",
+  "de": "Pişmaniye (Türkei)"
+ },
+ "zuccotto": {
+  "en": "Zuccotto (Italy)",
+  "de": "Zuccotto (Italien)"
+ },
+ "gata": {
+  "en": "Gata (Armenia)"
+ },
+ "dacquoise": {
+  "en": "Dacquoise (France)",
+  "de": "Dacquoise (Frankreich)"
+ },
+ "tufahije": {
+  "en": "Tufahije (Bosnia and Herzegovina)",
+  "de": "Tufahija (Bosnien und Herzegowina)"
+ },
+ "ensaimada": {
+  "en": "Ensaïmada (Mallorca)",
+  "fi": "Ensaïmada (Mallorca)",
+  "de": "Ensaïmada de Mallorca (Mallorca)"
+ },
+ "miguelitos-de-la-roda": {
+  "en": "Miguelitos (Spain)"
+ },
+ "cronut": {
+  "en": "Cronut (United States)",
+  "fi": "Kronitsi (Yhdysvallat)"
+ },
+ "radiokaka": {
+  "en": "Hedgehog slice (Germany)",
+  "no": "Delfiakake (Tyskland)",
+  "de": "Kalter Hund (Deutschland)",
+  "da": "Kiksekage (Tyskland)"
+ },
+ "anzac-biscuit": {
+  "en": "Anzac biscuit (Australia)",
+  "no": "Anzac biscuit (Australia)",
+  "de": "ANZAC Biscuit (Australien)"
+ },
+ "kransekaka": {
+  "en": "Kransekake (Denmark)",
+  "no": "Kransekake (Danmark)",
+  "de": "Kransekage (Dänemark)",
+  "da": "Kransekage (Danmark)"
+ },
+ "kazandibi": {
+  "en": "Kazandibi (Turkey)",
+  "de": "Kazandibi (Türkei)"
+ },
+ "lussekatt": {
+  "en": "St. Lucia bun (Sweden)",
+  "no": "Lussekatt (Sverige)",
+  "fi": "Luciapullat (Ruotsi)",
+  "de": "Lussekatt (Schweden)",
+  "da": "Lussekat (Sverige)"
+ },
+ "pandesal": {
+  "en": "Pandesal (Philippines)",
+  "no": "Pandesal (Filippinene)"
+ },
+ "welsh-cake": {
+  "en": "Welsh cake (Wales)"
+ },
+ "cake-pop": {
+  "en": "Cake pop (United States)",
+  "fi": "Kakkutikkari (Yhdysvallat)",
+  "de": "Cake-Pop (Vereinigte Staaten)"
+ },
+ "shortcake": {
+  "en": "Shortcake (United Kingdom)",
+  "de": "Shortcake (Vereinigtes Königreich)",
+  "is": "Shortcake (Bretland)"
+ },
+ "sel-roti": {
+  "en": "Sel roti (Nepal)"
+ },
+ "bazlama": {
+  "en": "Bazlama (Turkey)"
+ },
+ "cuajada": {
+  "en": "Cuajada (Basque Country)",
+  "de": "Cuajada (Baskenland)"
+ },
+ "flapjack": {
+  "en": "Flapjack (United Kingdom)",
+  "de": "Flapjack (Vereinigtes Königreich)"
+ },
+ "gougere": {
+  "en": "Gougère (France)",
+  "no": "Gougère (Frankrike)",
+  "de": "Gougère (Frankreich)"
+ },
+ "papanasi": {
+  "en": "Papanași (Romania)",
+  "de": "Papanași (Rumänien)"
+ },
+ "tunnbrod": {
+  "en": "Tunnbröd (Sweden)",
+  "no": "Tunnbröd (Sverige)",
+  "de": "Tunnbröd (Schweden)"
+ },
+ "mostaccino": {
+  "en": "Mostaccino (Crema)",
+  "de": "Mostaccino (Crema)"
+ },
+ "tiropita": {
+  "en": "Tiropita (Greece)",
+  "fi": "Tiropita (Kreikka)"
+ },
+ "puran-poli": {
+  "en": "Puran Poli (India)",
+  "de": "Puran Poli (Indien)"
+ },
+ "rugelach": {
+  "en": "Rugelach (Poland)",
+  "fi": "Rugelach (Puola)",
+  "de": "Rugelach (Polen)"
+ },
+ "sata-andagi": {
+  "en": "Sata andagi (Okinawa Prefecture)"
+ },
+ "fios-de-ovos": {
+  "en": "Fios de ovos (Portugal)",
+  "de": "Fios de ovos (Portugal)"
+ },
+ "prinzregententorte": {
+  "en": "Prinzregententorte (Germany)",
+  "de": "Prinzregententorte (Deutschland)"
+ },
+ "brysselkex": {
+  "en": "Butter cookie (Denmark)",
+  "de": "Butterkeks (Dänemark)"
+ },
+ "chinsuko": {
+  "en": "Chinsuko (Okinawa Prefecture)"
+ },
+ "corek": {
+  "en": "Çörek (Turkey)",
+  "no": "Çörek (Tyrkia)",
+  "fi": "Çörek (Turkki)",
+  "de": "Çörek (Türkei)",
+  "da": "Çörek (Tyrkiet)",
+  "is": "Çörek (Tyrkland)"
+ },
+ "struva": {
+  "en": "Rosette (Sweden)",
+  "no": "Rosettbakkelse (Sverige)",
+  "fi": "Rosetti (Ruotsi)",
+  "de": "Rosenküchle (Schweden)",
+  "da": "Rosetbakkelse (Sverige)"
+ },
+ "kue-lapis": {
+  "en": "Kue lapis (Indonesia)"
+ },
+ "zemlovka": {
+  "en": "Žemlovka (Czech Republic)",
+  "de": "Scheiterhaufen (Tschechien)"
+ },
+ "bethmannchen": {
+  "en": "Bethmännchen (Germany)",
+  "de": "Bethmännchen (Deutschland)"
+ },
+ "mekitsa": {
+  "en": "Mekitsa (Bulgaria)",
+  "de": "Mekiza (Bulgarien)"
+ },
+ "zeppole": {
+  "en": "Zeppole (Italy)"
+ },
+ "koulourakia": {
+  "en": "Koulourakia (Greece)"
+ },
+ "pineapple-bun": {
+  "en": "Pineapple bun (Hong Kong)",
+  "de": "Pineapple Bun (Hongkong)"
+ },
+ "grahamskex": {
+  "en": "Graham cracker (United States)",
+  "no": "Graham cracker (USA)",
+  "de": "Grahamcracker (Vereinigte Staaten)"
+ },
+ "napoleon": {
+  "en": "Napoleon cake (France)",
+  "no": "Napoleonskake (Frankrike)",
+  "fi": "Napoleoninleivos (Ranska)",
+  "de": "Napoleon (Frankreich)",
+  "da": "Napoleonskage (Frankrig)"
+ },
+ "pan-de-muerto": {
+  "en": "Pan de muerto (Mexico)",
+  "no": "Pan de muerto (Mexico)",
+  "fi": "Pan de muerto (Meksiko)",
+  "de": "Pan de muerto (Mexiko)"
+ },
+ "gateau-basque": {
+  "en": "Gâteau Basque (Basque Country)"
+ },
+ "egg-waffle": {
+  "en": "Egg waffle (Hong Kong)",
+  "de": "Eierwaffeln (Hongkong)"
+ },
+ "makowki": {
+  "en": "Makówki (Germany)",
+  "de": "Mohnpielen (Deutschland)"
+ },
+ "rumali-roti": {
+  "en": "Rumali Roti (Hyderabad State)"
+ },
+ "kubdari": {
+  "en": "Kubdari (Georgia)"
+ },
+ "potica": {
+  "en": "Potica (Slovenia)"
+ },
+ "kourabiedes": {
+  "en": "Kourabiedes (Greece)",
+  "de": "Kourabiedes (Griechenland)"
+ },
+ "religieuse": {
+  "en": "Religieuse (France)"
+ },
+ "pizelle": {
+  "en": "Pizelle (Italy)"
+ },
+ "falkasjon": {
+  "en": "Falkasjön"
+ },
+ "kils-socken": {
+  "fi": "Kil",
+  "da": "Kils sogn",
+  "en": "Kils socken"
+ },
+ "lannas-socken": {
+  "fi": "Lännäs",
+  "da": "Lännäs sogn",
+  "en": "Lännäs socken"
+ },
+ "mosjo-socken": {
+  "fi": "Mosjö",
+  "da": "Mosjö sogn",
+  "en": "Mosjö socken"
+ },
+ "rinkaby-socken": {
+  "fi": "Rinkaby",
+  "da": "Rinkaby sogn",
+  "en": "Rinkaby socken"
+ },
+ "estabosjon": {
+  "en": "Estabosjön"
+ },
+ "ostra-laxsjon": {
+  "en": "Östra Laxsjön"
+ },
+ "tiveds-socken": {
+  "fi": "Tived",
+  "da": "Tiveds sogn",
+  "en": "Tiveds socken"
+ },
+ "tangerasa-socken": {
+  "fi": "Tångeråsa",
+  "da": "Tångeråsa sogn",
+  "en": "Tångeråsa socken"
+ },
+ "kracklinge-socken": {
+  "fi": "Kräcklinge",
+  "da": "Kräcklinge sogn",
+  "en": "Kräcklinge socken"
+ },
+ "vem-ar-mr-walker": {
+  "en": "Vem är Mr Walker?"
+ },
+ "igelbackens-masugn": {
+  "de": "Igelbäckens masugn",
+  "en": "Igelbäckens masugn"
+ },
+ "locknasjon": {
+  "en": "Löcknasjön"
+ },
+ "veden": {
+  "en": "Veden"
+ },
+ "ammelangen": {
+  "en": "Åmmelången"
+ },
+ "norra-vatterns-skargard": {
+  "en": "Norra Vätterns skärgård"
+ },
+ "disponentvillan-kumla-kommun": {
+  "en": "Disponentvillan, Kumla kommun"
+ },
+ "fagelsjon": {
+  "en": "Fågelsjön"
+ },
+ "kyrksjon": {
+  "en": "Kyrksjön"
+ },
+ "langsjon": {
+  "en": "Långsjön"
+ },
+ "mortsjon": {
+  "en": "Mörtsjön"
  }
 }

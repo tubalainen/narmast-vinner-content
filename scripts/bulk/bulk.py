@@ -34,7 +34,7 @@ THEMES = Path(__file__).with_name("themes.json")
 CONTENT = ROOT / "content.json"
 IMAGES = ROOT / "images"
 
-USER_AGENT = "party-game-content-builder/1.0 (https://www.mediawiki.org/wiki/API:Etiquette)"
+USER_AGENT = "NarmastVinnerContentBuilder/1.0 (https://github.com/tubalainen/narmast-vinner-content)"
 MAX_W, MAX_H, QUALITY = 1024, 768, 70
 WORLD = [[-60, -180], [78, 180]]
 REGION_ORDER = ["europa", "afrika", "asien", "amerika", "oceanien"]
@@ -279,6 +279,7 @@ def select() -> list[dict]:
     candidates = json.loads((CACHE / "candidates.json").read_text(encoding="utf-8"))
     candidates.sort(key=lambda c: -c["sitelinks"])
     theme_topics = {s["id"]: s["topics"] for s in themes["themes"]}
+    specs = {s["id"]: s for s in themes["themes"]}
     caps = {s["id"]: s.get("take", 200) for s in themes["themes"]}
     taken_per_theme: dict[str, int] = {}
 
@@ -286,6 +287,11 @@ def select() -> list[dict]:
     for c in candidates:
         c["themes"] = [t for t in c["themes"] if t in caps]  # themes removed since the fetch
         if not c["themes"]:
+            continue
+        # Per theme: a label pattern to leave out (e.g. metro stations, whose photos show the
+        # station's name) and labels removed by hand after a look at the contact sheet.
+        if any(re.search(specs[t].get("excludeLabel", "(?!)"), c["label"], re.I)
+               or c["label"] in specs[t].get("exclude", []) for t in c["themes"]):
             continue
         lat, lon = round(c["lat"], 6), round(c["lon"], 6)
         if not in_bounds(WORLD, lat, lon):
@@ -351,23 +357,43 @@ def shrink(data: bytes) -> bytes:
     return out.getvalue()
 
 
+def download_url(url: str) -> str:
+    """Commons now hands out thumbnails on thumb.wikimedia.org; upload.wikimedia.org serves
+    the same path, so one host is enough for the downloads."""
+    url = url.split("?", 1)[0]
+    return url.replace("://thumb.wikimedia.org/", "://upload.wikimedia.org/", 1)
+
+
+def download_all(entries: list[dict], gap: float = 8.0, passes: int = 4) -> list[str]:
+    """Download and shrink the photos one at a time. Wikimedia's robot policy rate-limits
+    bulk thumbnail downloads (HTTP 429), so wait `gap` seconds between requests, skip a
+    refused photo and try it again in a later pass."""
+    todo = [e for e in entries if not (ROOT / e["place"]["image"]).exists()]
+    errors: dict[str, str] = {}
+    for n in range(passes):
+        if not todo:
+            break
+        print(f"pass {n + 1}: {len(todo)} photos", flush=True)
+        left = []
+        for i, entry in enumerate(todo, 1):
+            request = urllib.request.Request(download_url(entry["downloadUrl"]), headers={"User-Agent": USER_AGENT})
+            try:
+                with urllib.request.urlopen(request, timeout=120) as response:
+                    (ROOT / entry["place"]["image"]).write_bytes(shrink(response.read()))
+            except Exception as error:  # noqa: BLE001 - a refused photo is tried again later
+                errors[entry["place"]["id"]] = str(error)[:80]
+                left.append(entry)
+                if "429" in str(error):
+                    time.sleep(gap * 3)
+            if i % 50 == 0:
+                print(f"  {i}/{len(todo)}", flush=True)
+            time.sleep(gap)
+        todo = left
+    return [f"{e['place']['id']}: {errors[e['place']['id']]}" for e in todo]
+
+
 def images() -> None:
-    from concurrent.futures import ThreadPoolExecutor
-
-    chosen = [e for e in select() if not (ROOT / e["place"]["image"]).exists()]
-    failed: list[str] = []
-
-    def download(entry: dict) -> None:
-        try:
-            (ROOT / entry["place"]["image"]).write_bytes(shrink(get(entry["downloadUrl"])))
-        except Exception as error:  # noqa: BLE001 - report and go on
-            failed.append(f"{entry['place']['id']}: {error}")
-
-    # A few downloads at a time: polite to Wikimedia, and the run takes about an hour.
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        for n, _ in enumerate(pool.map(download, chosen), 1):
-            if n % 100 == 0:
-                print(f"images {n}/{len(chosen)}", flush=True)
+    failed = download_all(select())
     print(f"done, {len(failed)} failed", flush=True)
     for line in failed:
         print("  " + line)

@@ -1,29 +1,18 @@
 {
-  "contentVersion": "2026.12.19.2",
+  "contentVersion": "2026.12.20",
   "names": {
     "fyrar": "Fyrar",
     "slott-borgar": "Slott och borgar",
-    "palats": "Palats",
-    "fastningar": "Fästningar",
     "vulkaner": "Vulkaner",
     "berg": "Berg och toppar",
     "vattenfall": "Vattenfall",
-    "glaciarer": "Glaciärer",
     "grottor": "Grottor",
-    "oar": "Öar",
-    "sjoar": "Sjöar",
-    "nationalparker": "Nationalparker",
     "fornlamningar": "Fornlämningar",
-    "kyrkor": "Kyrkor och katedraler",
-    "tempel-moskeer": "Tempel och moskéer",
-    "kloster": "Kloster",
-    "skyskrapor": "Skyskrapor",
-    "museer": "Museer",
-    "statyer-monument": "Statyer och monument",
     "huvudstader": "Huvudstäder",
     "svenska-orter": "Svenska orter",
     "arenor": "Arenor och stadion",
-    "teatrar": "Teatrar och operahus"
+    "narke": "Närke",
+    "stockholm": "Stockholm"
   },
   "worldBounds": [
     "kanda-platser",
@@ -62,7 +51,6 @@
         "Q16560"
       ],
       "topics": [
-        "palats",
         "byggnader"
       ]
     },
@@ -74,7 +62,6 @@
         "Q1785071"
       ],
       "topics": [
-        "fastningar",
         "byggnader",
         "historia"
       ]
@@ -114,16 +101,6 @@
       ]
     },
     {
-      "id": "glaciarer",
-      "classes": [
-        "Q35666"
-      ],
-      "topics": [
-        "glaciarer",
-        "natur"
-      ]
-    },
-    {
       "id": "grottor",
       "classes": [
         "Q35509"
@@ -140,7 +117,6 @@
       ],
       "minSitelinks": 10,
       "topics": [
-        "oar",
         "natur"
       ]
     },
@@ -151,7 +127,6 @@
       ],
       "minSitelinks": 10,
       "topics": [
-        "sjoar",
         "natur"
       ]
     },
@@ -161,7 +136,6 @@
         "Q46169"
       ],
       "topics": [
-        "nationalparker",
         "natur"
       ]
     },
@@ -188,7 +162,6 @@
       ],
       "minSitelinks": 12,
       "topics": [
-        "kyrkor",
         "byggnader"
       ]
     },
@@ -203,7 +176,6 @@
         "Q697295"
       ],
       "topics": [
-        "tempel-moskeer",
         "byggnader"
       ]
     },
@@ -215,7 +187,6 @@
         "Q2750108"
       ],
       "topics": [
-        "kloster",
         "byggnader"
       ]
     },
@@ -225,7 +196,6 @@
         "Q11303"
       ],
       "topics": [
-        "skyskrapor",
         "byggnader"
       ]
     },
@@ -238,7 +208,6 @@
       ],
       "minSitelinks": 8,
       "topics": [
-        "museer",
         "kultur-konst"
       ]
     },
@@ -251,7 +220,6 @@
       ],
       "minSitelinks": 6,
       "topics": [
-        "statyer-monument",
         "kultur-konst"
       ]
     },
@@ -263,7 +231,6 @@
         "Q1060829"
       ],
       "topics": [
-        "teatrar",
         "kultur-konst"
       ]
     },
@@ -355,6 +322,157 @@
       "take": 150,
       "topics": [
         "kanda-platser"
+      ]
+    },
+    {
+      "id": "stockholm",
+      "pattern": "?item wdt:P131+ wd:Q506250.",
+      "minSitelinks": 2,
+      "limit": 700,
+      "take": 200,
+      "topics": [
+        "stockholm"
+      ],
+      "excludeLabel": "tunnelbanestation",
+      "exclude": [
+        "Attentatet i Stockholm 2017",
+        "Filmstaden",
+        "Fruängen",
+        "Gamla Enskede",
+        "Kälvesta",
+        "Skansen",
+        "Stockholm",
+        "Stockholmsmässan",
+        "Tallkrogen",
+        "Tekniska museet",
+        "Tensta",
+        "Vårberg"
+      ]
+    },
+    {
+      "id": "narke-q297718",
+      "pattern": "?item wdt:P131+ wd:Q297718.",
+      "minSitelinks": 0,
+      "limit": 400,
+      "take": 50,
+      "topics": [
+        "narke"
+      ],
+      "exclude": [
+        "Hassleskatten",
+        "Läppe",
+        "Nyköpingsån",
+        "Närkes runinskrifter 15",
+        "Närkes runinskrifter 9",
+        "Pålsboda",
+        "Vem är Mr Walker?",
+        "Ånnaboda",
+        "Örebro universitet"
+      ]
+    },
+    {
+      "id": "narke-q504988",
+      "pattern": "?item wdt:P131+ wd:Q504988.",
+      "minSitelinks": 0,
+      "limit": 400,
+      "take": 14,
+      "topics": [
+        "narke"
+      ],
+      "exclude": [
+        "Hassleskatten",
+        "Läppe",
+        "Nyköpingsån",
+        "Närkes runinskrifter 15",
+        "Närkes runinskrifter 9",
+        "Pålsboda",
+        "Vem är Mr Walker?",
+        "Ånnaboda",
+        "Örebro universitet"
+      ]
+    },
+    {
+      "id": "narke-q508180",
+      "pattern": "?item wdt:P131+ wd:Q508180.",
+      "minSitelinks": 0,
+      "limit": 400,
+      "take": 18,
+      "topics": [
+        "narke"
+      ],
+      "exclude": [
+        "Hassleskatten",
+        "Läppe",
+        "Nyköpingsån",
+        "Närkes runinskrifter 15",
+        "Närkes runinskrifter 9",
+        "Pålsboda",
+        "Vem är Mr Walker?",
+        "Ånnaboda",
+        "Örebro universitet"
+      ]
+    },
+    {
+      "id": "narke-q509501",
+      "pattern": "?item wdt:P131+ wd:Q509501.",
+      "minSitelinks": 0,
+      "limit": 400,
+      "take": 30,
+      "topics": [
+        "narke"
+      ],
+      "exclude": [
+        "Hassleskatten",
+        "Läppe",
+        "Nyköpingsån",
+        "Närkes runinskrifter 15",
+        "Närkes runinskrifter 9",
+        "Pålsboda",
+        "Vem är Mr Walker?",
+        "Ånnaboda",
+        "Örebro universitet"
+      ]
+    },
+    {
+      "id": "narke-q515326",
+      "pattern": "?item wdt:P131+ wd:Q515326.",
+      "minSitelinks": 0,
+      "limit": 400,
+      "take": 12,
+      "topics": [
+        "narke"
+      ],
+      "exclude": [
+        "Hassleskatten",
+        "Läppe",
+        "Nyköpingsån",
+        "Närkes runinskrifter 15",
+        "Närkes runinskrifter 9",
+        "Pålsboda",
+        "Vem är Mr Walker?",
+        "Ånnaboda",
+        "Örebro universitet"
+      ]
+    },
+    {
+      "id": "narke-q515282",
+      "pattern": "?item wdt:P131+ wd:Q515282.",
+      "minSitelinks": 0,
+      "limit": 400,
+      "take": 18,
+      "topics": [
+        "narke"
+      ],
+      "exclude": [
+        "Hassleskatten",
+        "Läppe",
+        "Nyköpingsån",
+        "Närkes runinskrifter 15",
+        "Närkes runinskrifter 9",
+        "Pålsboda",
+        "Vem är Mr Walker?",
+        "Ånnaboda",
+        "Örebro universitet"
       ]
     }
   ],

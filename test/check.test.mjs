@@ -5,12 +5,12 @@ import { ALLOWED_LICENSE, checkContent, inBounds } from '../scripts/check.mjs';
 
 const always = () => true;
 
-/** A small valid content file: one theme topic with 12 places in Sweden. */
+/** A small valid content file: one theme topic with 100 places in Sweden. */
 function sample() {
-  const places = Array.from({ length: 12 }, (_, i) => ({
+  const places = Array.from({ length: 100 }, (_, i) => ({
     id: `plats-${i + 1}`,
     title: `Plats ${i + 1}`,
-    lat: 59 + i * 0.1,
+    lat: 59 + i * 0.01,
     lon: 15,
     topics: ['test'],
     country: 'SE',
@@ -61,10 +61,10 @@ test('coordinates out of range are reported', () => {
   assert.match(problems, /lon must be within/);
 });
 
-test('a topic with fewer than 12 places is reported', () => {
+test('a topic with fewer than 100 places is reported', () => {
   const content = sample();
   content.places.pop();
-  assert.match(checkContent(content, always).join('\n'), /has 11 places, needs at least 12/);
+  assert.match(checkContent(content, always).join('\n'), /has 99 places, needs at least 100/);
 });
 
 test('a topic without bounds, or a place outside them, is reported', () => {
