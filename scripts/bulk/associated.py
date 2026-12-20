@@ -3,7 +3,7 @@ place most strongly associated with them, e.g. "Sachertårta (Wien)".
 
 Maintainer tool, not run by CI. Needs Python 3.11+ and Pillow, like bulk.py.
 
-    python scripts/bulk/associated.py fetch    # Wikidata + Commons -> .cache/associated.json
+    python scripts/bulk/associated.py fetch [spec ...]  # Wikidata + Commons -> .cache/associated.json
     python scripts/bulk/associated.py images   # download and shrink the photos (resumable)
     python scripts/bulk/associated.py merge    # add the places to content.json and names-manual.json
 
@@ -73,11 +73,21 @@ def upper_first(text: str) -> str:
     return text[:1].upper() + text[1:]
 
 
-def fetch() -> None:
-    specs = json.loads(SPECS.read_text(encoding="utf-8"))
+def place_paths(spec: dict) -> dict[str, str]:
+    """Where to look for the item's place: key -> SPARQL property path. A key is a property
+    (P183) or a name from the spec's `paths`: a property path, or a pattern that binds ?place."""
+    keys = list(spec.get("via", [])) + list(spec.get("countryProps", ["P495"]))
+    return {k: spec.get("paths", {}).get(k, f"wdt:{k}") for k in keys}
+
+
+def fetch(only: list[str] | None = None) -> None:
+    """Fetch the specs named in `only` (all when empty) and merge them into the cache."""
+    specs = [s for s in json.loads(SPECS.read_text(encoding="utf-8"))["specs"]
+             if not only or s["id"] in only]
     bulk.CACHE.mkdir(exist_ok=True)
+    cached = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
     items: dict[str, dict] = {}
-    for spec in specs["specs"]:
+    for spec in specs:
         print(f"Wikidata: {spec['id']}", flush=True)
         rows = bulk.sparql(f"""
 SELECT DISTINCT ?item ?sl ?image WHERE {{
@@ -99,7 +109,7 @@ SELECT DISTINCT ?item ?sl ?image WHERE {{
     # Taxa must be animals, not plants or fungi: they have an id in an animal-only database
     # (Animal Diversity Web, Mammal Species of the World, BirdLife, FishBase, AmphibiaWeb,
     # Reptile Database). Walking the whole taxon tree (P171+) times out.
-    for spec in specs["specs"]:
+    for spec in specs:
         if not spec.get("animalsOnly"):
             continue
         mine = [q for q, i in items.items() if spec["id"] in i["specs"]]
@@ -113,21 +123,22 @@ SELECT DISTINCT ?item ?sl ?image WHERE {{
                 items[q]["specs"].remove(spec["id"])
         print(f"  {spec['id']}: {len(animals)} of {len(mine)} are animals", flush=True)
 
-    # Where each item belongs: its own place (via) and its countries of origin.
-    via = sorted({p for s in specs["specs"] for p in s.get("via", [])})
-    for part in chunks(sorted(items), 150):
-        rows = bulk.sparql(f"""
-SELECT ?item ?prop ?place WHERE {{
+    # Where each item belongs: its own place (via) and its country (countryProps).
+    paths = {}
+    for spec in specs:
+        paths.update(place_paths(spec))
+    for key, path in paths.items():
+        for part in chunks(sorted(items), 150):
+            rows = bulk.sparql(f"""
+SELECT ?item ?place WHERE {{
   VALUES ?item {{ {values(part)} }}
-  VALUES ?prop {{ {" ".join(f"wdt:{p}" for p in via + ["P495"])} }}
-  ?item ?prop ?place. ?place wdt:P625 [].
+  {path if "?place" in path else f"?item {path} ?place."} ?place wdt:P625 [].
 }}""")
-        for r in rows:
-            item = items[qid(r["item"]["value"])]
-            prop = qid(r["prop"]["value"])
-            item.setdefault("places", {}).setdefault(prop, [])
-            if qid(r["place"]["value"]) not in item["places"][prop]:
-                item["places"][prop].append(qid(r["place"]["value"]))
+            for r in rows:
+                item = items[qid(r["item"]["value"])]
+                item.setdefault("places", {}).setdefault(key, [])
+                if qid(r["place"]["value"]) not in item["places"][key]:
+                    item["places"][key].append(qid(r["place"]["value"]))
 
     places = sorted({q for i in items.values() for qs in i.get("places", {}).values() for q in qs})
     info: dict[str, dict] = {}
@@ -151,13 +162,28 @@ SELECT ?x ?coord ?iso ?country ?kind WHERE {{
                 entry["kinds"].append(qid(r["kind"]["value"]))
     labels = labels_of(list(items) + list(info))
 
-    # Commons metadata, filtered like bulk.py.
-    files = sorted({i["image"] for i in items.values() if not bulk.BAD_FILE.search(i["image"])})
-    meta = {}
+    # Commons metadata, filtered like bulk.py, only for items that can become a place: Commons
+    # rate-limits, so asking about thousands of photos that are never used is slow.
+    known = cached.get("commons", {})
+    files = sorted({i["image"] for i in items.values()
+                    if i.get("places") and (labels.get(i["qid"], {}).get("sv") or labels.get(i["qid"], {}).get("en"))
+                    and not bulk.BAD_FILE.search(i["image"]) and i["image"] not in known})
+    print(f"Commons: {len(files)} photos", flush=True)
+    meta = dict(known)
     for part in chunks(files, 400):
         meta.update(bulk.commons_info(part))
-    OUT.write_text(json.dumps({"items": items, "places": info, "labels": labels, "commons": meta},
-                              ensure_ascii=False), encoding="utf-8")
+    old_items = {q: i for q, i in cached.get("items", {}).items()
+                 if not set(i["specs"]) & {s["id"] for s in specs}}
+    for q, i in items.items():
+        if q in old_items:
+            i["specs"] = sorted(set(i["specs"]) | set(old_items[q]["specs"]))
+            i["places"] = {**old_items[q].get("places", {}), **i.get("places", {})}
+    OUT.write_text(json.dumps({
+        "items": {**old_items, **items},
+        "places": {**cached.get("places", {}), **info},
+        "labels": {**cached.get("labels", {}), **labels},
+        "commons": meta,
+    }, ensure_ascii=False), encoding="utf-8")
     print(f"saved {OUT}", flush=True)
 
 
@@ -173,9 +199,11 @@ def answer_place(item: dict, spec: dict, info: dict) -> str | None:
         good = [p for p in places.get(prop, []) if p in info and not VAGUE & set(info[p]["kinds"])]
         if len(good) == 1:
             return good[0]
-    origin = [p for p in places.get("P495", []) if p in info]
+    origin = list(dict.fromkeys(p for k in spec.get("countryProps", ["P495"]) for p in places.get(k, []) if p in info))
     countries = [p for p in origin if COUNTRYLIKE & set(info[p]["kinds"]) or info[p]["iso"]]
-    if len(countries) == 1 and spec.get("countryFallback", True):
+    # countryFallback: true, false, or the ISO codes of countries small enough to be an answer.
+    allowed = spec.get("countryFallback", True)
+    if len(countries) == 1 and (allowed is True or (isinstance(allowed, list) and info[countries[0]]["iso"] in allowed)):
         return countries[0]
     return None
 
@@ -310,4 +338,7 @@ def merge() -> None:
 
 if __name__ == "__main__":
     command = sys.argv[1] if len(sys.argv) > 1 else ""
-    {"fetch": fetch, "images": images, "merge": merge}.get(command, lambda: (print(__doc__), sys.exit(2)))()
+    if command == "fetch":
+        fetch(sys.argv[2:])
+    else:
+        {"images": images, "merge": merge}.get(command, lambda: (print(__doc__), sys.exit(2)))()

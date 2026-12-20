@@ -98,6 +98,91 @@
       "topics": [
         "djur"
       ]
+    },
+    {
+      "id": "ol",
+      "classes": [
+        "Q15075508",
+        "Q44",
+        "Q1998962"
+      ],
+      "path": "wdt:P31",
+      "minSitelinks": 2,
+      "via": [
+        "P1071",
+        "P131",
+        "brewery town",
+        "brewer hq"
+      ],
+      "paths": {
+        "brewery town": "?item wdt:P176 ?b. ?b wdt:P131 ?place.",
+        "brewer hq": "?item wdt:P176/wdt:P159 ?place."
+      },
+      "countryProps": [
+        "P495",
+        "P17"
+      ],
+      "countryFallback": [
+        "BE",
+        "NL",
+        "LU",
+        "MT",
+        "JM",
+        "BZ",
+        "CY",
+        "SG",
+        "IE",
+        "DK",
+        "SI",
+        "EE",
+        "LV",
+        "LT",
+        "IS",
+        "TT",
+        "BB",
+        "GM",
+        "RW",
+        "BI",
+        "LB",
+        "PA",
+        "SV",
+        "CR",
+        "TG",
+        "BJ"
+      ],
+      "englishFallback": true,
+      "take": 160,
+      "topics": [
+        "ol"
+      ]
+    },
+    {
+      "id": "bilar",
+      "classes": [
+        "Q786820"
+      ],
+      "path": "wdt:P31",
+      "minSitelinks": 3,
+      "via": [
+        "P740",
+        "P159"
+      ],
+      "countryProps": [
+        "P17",
+        "P495"
+      ],
+      "countryFallback": [
+        "BE",
+        "NL",
+        "LU",
+        "SI",
+        "MT"
+      ],
+      "englishFallback": true,
+      "take": 170,
+      "topics": [
+        "bilmarken"
+      ]
     }
   ],
   "exclude": [
@@ -208,7 +293,63 @@
     "vaniljsås",
     "varanus salvadorii",
     "violsångare",
-    "vänskapsbrödet herman"
+    "vänskapsbrödet herman",
+    "Cruzcampo",
+    "Lav pivo",
+    "Kilkenny (öl)",
+    "Tusker",
+    "Žatecký Gus",
+    "Lapin Kulta",
+    "Karjala",
+    "Edelweiss",
+    "Cusqueña",
+    "Armageddon",
+    "Stellantis North America",
+    "Groupe PSA",
+    "Geely Holding",
+    "Stellantis",
+    "Googles självkörande bil",
+    "Fiat Chrysler Automobiles",
+    "Ikarus",
+    "Hino Motors",
+    "Hyundai Motor Group",
+    "Brabus",
+    "BMW M",
+    "Dallara",
+    "Bertone",
+    "Italdesign",
+    "Van Hool",
+    "International Harvester",
+    "Gordini",
+    "Autosan",
+    "Karmann",
+    "Foton",
+    "Avia",
+    "Gio. Ansaldo & C.",
+    "English Racing Automobiles",
+    "Alenia Aermacchi",
+    "Detroit Diesel",
+    "Dongfeng Peugeot-Citroën Automobile",
+    "Simson",
+    "Higer",
+    "SAIC Volkswagen",
+    "FAW-Volkswagen",
+    "NedCar",
+    "Volkswagen do Brasil",
+    "DFSK",
+    "Rinspeed",
+    "Mercedes-AMG",
+    "ELBO",
+    "Citroën",
+    "DS Automobiles",
+    "Chevrolet",
+    "Officine Meccaniche SA",
+    "Ram Trucks",
+    "Rootes",
+    "First Automotive Works",
+    "Steyr-Daimler-Puch",
+    "Saturn",
+    "GM Daewoo"
   ],
   "notBaked": [
     "cuajada",

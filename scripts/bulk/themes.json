@@ -1,12 +1,16 @@
 {
-  "contentVersion": "2026.12.20.2",
+  "contentVersion": "2026.12.20.5",
   "names": {
     "berg": "Berg och toppar",
     "huvudstader": "Huvudstäder",
     "svenska-orter": "Svenska orter",
     "arenor": "Arenor och stadion",
     "narke": "Närke",
-    "stockholm": "Stockholm"
+    "stockholm": "Stockholm",
+    "svenska-slott": "Svenska slott",
+    "norge": "Vackra platser i Norge",
+    "vrak": "Vrak i landskapet",
+    "vattentorn": "Vattentorn med karaktär"
   },
   "worldBounds": [
     "kanda-platser",
@@ -462,6 +466,292 @@
         "Ånnaboda",
         "Örebro universitet"
       ]
+    },
+    {
+      "id": "svenska-slott",
+      "pattern": "VALUES ?c { wd:Q23413 wd:Q16560 wd:Q879050 wd:Q751876 wd:Q53536964 } ?item wdt:P31 ?c; wdt:P17 wd:Q34. FILTER(?c != wd:Q879050 || CONTAINS(LCASE(?label), \"slott\") || CONTAINS(LCASE(?label), \"borg\"))",
+      "minSitelinks": 1,
+      "limit": 500,
+      "take": 200,
+      "topics": [
+        "svenska-slott"
+      ],
+      "allowNear": [
+        "Stockholms slott"
+      ],
+      "exclude": [
+        "Kalmar 88:1",
+        "Tibrandshögen",
+        "Vallabacken",
+        "Skansberget i Segeltorp",
+        "Biskopskällaren",
+        "Broberg borgområde",
+        "Trindborgen, Brandalsund",
+        "Pukeborg",
+        "Hönshylte skans",
+        "Grådö skans",
+        "Hundhamra",
+        "Opensten",
+        "Rastaborg",
+        "Röe borg",
+        "Stynaborg",
+        "Borganäs",
+        "Gälakvist",
+        "Skedevid",
+        "Rockelsta",
+        "Beritsholm",
+        "Torönsborg",
+        "Ymseborg",
+        "Tureborgen",
+        "Kinnaborg",
+        "Saxholmens borg",
+        "Ärkebiskopsgården"
+      ]
+    },
+    {
+      "id": "norge",
+      "pattern": "VALUES ?c { wd:Q45776 wd:Q8502 wd:Q34038 wd:Q46169 wd:Q23442 wd:Q35666 wd:Q23397 wd:Q39816 wd:Q107679 wd:Q40080 wd:Q570116 wd:Q33837 wd:Q1437459 wd:Q185113 } ?item wdt:P31 ?c; wdt:P17 wd:Q20.",
+      "minSitelinks": 3,
+      "limit": 500,
+      "take": 170,
+      "topics": [
+        "norge"
+      ],
+      "exclude": [
+        "Skanderna",
+        "Rogen",
+        "Pulmankijärvi",
+        "Frei",
+        "Radøy",
+        "Tron"
+      ]
+    },
+    {
+      "id": "vrak",
+      "classes": [
+        "Q852190",
+        "Q331625",
+        "Q142340816"
+      ],
+      "minSitelinks": 1,
+      "limit": 1500,
+      "take": 300,
+      "topics": [
+        "vrak"
+      ],
+      "labelFallback": [
+        "en",
+        "de",
+        "fr",
+        "es",
+        "nl"
+      ],
+      "requireCountry": true,
+      "rename": {
+        "accident of a Douglas DC-3 at Sólheimasandur": "DC-3-vraket på Sólheimasandur",
+        "Muynak Ship Graveyard": "Fartygskyrkogården i Moʻynoq",
+        "Ship graveyard of Nouadhibou": "Fartygskyrkogården i Nouadhibou",
+        "Staten Island boat graveyard": "Båtkyrkogården på Staten Island",
+        "Shipwreck in the mud flats off Schillig": "Vraket i vadehavet vid Schillig",
+        "Ship graveyard of Guilvinec": "Fartygskyrkogården i Guilvinec",
+        "Magouër ship graveyard": "Fartygskyrkogården i Magouër",
+        "Épave de Ploumanac'h": "Vraket i Ploumanac'h",
+        "Barco del arroz": "Barco del arroz",
+        "Betonschiff von Redentin": "Betongfartyget i Redentin",
+        "Noah's Ark and the Ark Rock wrecks": "",
+        "Diving the Cape Peninsula and False Bay/Muizenberg Trawlers": "",
+        "Shipwreck Queen Anne (Kuinderbos, Flevoland)": "Vraket Queen Anne i Kuinderbos",
+        "Wreck of the Ephraim Williams": "Ephraim Williams",
+        "Dimitrios P. (ship, 1921)": "Dimitrios",
+        "Lady Kathleen (ship, 1943)": "Lady Kathleen",
+        "HMAS Parramatta Shipwreck and Memorials": "HMAS Parramatta",
+        "Robben Island steamer wreck": "Ångarvraket på Robben Island",
+        "Fifi ship wreck": "Fifi-vraket",
+        "Vamar Shipwreck Site": "Vamar",
+        "Kiikeli shipwreck site": "Kiikelivraket",
+        "Phoenician shipwrecks of Mazarrón": "",
+        "Ferriby Boats": "",
+        "Blackfriars Ships": "",
+        "Burgzand Noord": "",
+        "Haithabu 1": "",
+        "Gedesby boat": "",
+        "Maasilinn ship": "",
+        "Xiaobaijiao No.1": "",
+        "Båten från Genesarets sjö": "",
+        "Ammunition Barges": "",
+        "Green Jacket Shoal": "",
+        "Ulu Burun-vraket": "",
+        "Mahdiavraket": "",
+        "Regalskeppet Kronan": "",
+        "Dalarövraket": "",
+        "Swamp Ghost": "Swamp Ghost (B-17)",
+        "Frederick Griffing's": "",
+        "IMO 5074226": "",
+        "IMO 6611461": "",
+        "IMO 9557331": "",
+        "P87": ""
+      },
+      "excludeLabel": "^(HMS|SMS|USS|HMAS|HMNZS|HMCS|HDMS|INS|SAS|CSS|USCS|HMHS|RMS|U[ -]?\\d|French|Japanese|M/S Herald|M/S Costa|Deepwater|Amoco|MV Erika|SS Lusitania|Sultana|S/S Edmund|Unnamed|Moor Sand|115 )"
+    },
+    {
+      "id": "vattentorn",
+      "classes": [
+        "Q274153"
+      ],
+      "minSitelinks": 1,
+      "limit": 2500,
+      "take": 200,
+      "perCountry": 12,
+      "topics": [
+        "vattentorn"
+      ],
+      "labelFallback": [
+        "en",
+        "de",
+        "nl",
+        "fr",
+        "da",
+        "fi",
+        "nb",
+        "pl",
+        "cs"
+      ],
+      "titleRules": [
+        [
+          "(?:the )?(?:water ?tower|watertoren|wasserturm|alter wasserturm|water reservoir|vodárenská věž|vodojem|det gamle vandtårn|gule vandtårn|clock tower|château d'eau|caixa d'água|casa dell'acqua|deposito pensile acque|torri dell'acqua|water tower no\\. \\d|shukhov tower|vesilinna|gamla vattentornet|old town water tower)",
+          ""
+        ],
+        [
+          "shukhov (?:water )?tower(?: in | \\(|, )(\\w+)\\)?",
+          "Sjuchovtornet i \\1"
+        ],
+        [
+          "(?:the )?(?:old )?water ?tower (?:in|of) ([\\w\\-\\. ']+)",
+          "Vattentornet i \\1"
+        ],
+        [
+          "(?:old )?([\\w\\-\\.' ]+?) water ?tower",
+          "Vattentornet i \\1"
+        ],
+        [
+          "water ?tower,? ([\\w\\-\\.' ]+)",
+          "Vattentornet i \\1"
+        ],
+        [
+          "watertoren,? ([\\w\\-\\.' ]+)",
+          "Vattentornet i \\1"
+        ],
+        [
+          "wasserturm,? (?:in )?([\\w\\-\\.' ]+)",
+          "Vattentornet i \\1"
+        ],
+        [
+          "wasserturm \\(([\\w\\-\\.' ]+)\\)",
+          "Vattentornet i \\1"
+        ],
+        [
+          "château d'eau,? (?:de la |de l'|de |d'|du |à )?([\\w\\-\\.' ]+)",
+          "Vattentornet i \\1"
+        ],
+        [
+          "wieża ciśnień (?:in |w )?([\\w\\-\\.' ]+)",
+          "Vattentornet i \\1"
+        ],
+        [
+          "([\\w\\-\\.' ]+?) vandtårn",
+          "Vattentornet i \\1"
+        ],
+        [
+          "vandtårnet ([\\w\\-\\.' ]+)",
+          "Vattentornet i \\1"
+        ]
+      ],
+      "excludeTitle": "\\b(street|station|park|square|hospital|university|railway|factory|building|standing|corner|road|hill|house|reservoir|tower|water|no\\.|rue|quai|marégraphe|bahnhof|zwischenbrücken|beeches|plant|power)\\b|^\\d|^Vattentornet i (at |the |det |old$|former|135M|kempische|port d'|ancienne|flaybrick)",
+      "exclude": [
+        "Palais Longchamp",
+        "Museum zur Vorgeschichte des Films",
+        "Kemi City Hall",
+        "Olsztyn Observatory",
+        "Minar of Firuzabad",
+        "Krasnoe Znamya factory - Power Plant building",
+        "Fort Fincastle Lighthouse",
+        "Mina de Can Cortada",
+        "Heizhaus Bahnhof Stammersdorf",
+        "2 Czempińska Street in Kościan",
+        "Bahnhof Freiland",
+        "Turmhotel Bad Zurzach",
+        "Ferrara aqueduct",
+        "Haukkavuori utsiktstorn",
+        "Heřmanova Huť (observation tower)",
+        "Grenzlandturm",
+        "Oberschlesischer Turm",
+        "Kraví hora water supply buildings",
+        "Locomotive shed with water tower",
+        "Waterwork Eur Rome",
+        "Wasserwerk Hard-Fußach mit Wasserturm",
+        "Steam Locomotive Water Point",
+        "Idaka Water Supply",
+        "Dipòsit de Massoteres",
+        "Pilar d'aigua de la Sagrera",
+        "Mocó Reservoir",
+        "Bankstown Reservoir",
+        "Arlington Reservoir",
+        "Wasserbehälter Steinhof",
+        "Vršovice waterworks in Michle",
+        "Uggleviksreservoaren",
+        "Högdalsreservoaren",
+        "Nybohovs vattenreservoar",
+        "Vanadislundens vattenreservoar",
+        "Catalana de Gas tower"
+      ],
+      "rename": {
+        "Warner Bros. Water Tower": "Warner Bros. vattentorn",
+        "Guaranteed Pure Milk bottle": "Mjölkflaskan i Montréal",
+        "Brooks Catsup Bottle Water Tower": "Ketchupflaskan i Collinsville",
+        "Florence Y'all Water Tower": "Florence Y'all-tornet",
+        "Jumbo Water Tower": "Jumbo (Colchester)",
+        "Vyborg main water tower": "Vattentornet i Vyborg",
+        "Viljandi Old Water Tower": "Vattentornet i Viljandi",
+        "Rishon LeZion old water tower": "Vattentornet i Rishon LeZion",
+        "Waterwork Eur Rome": "",
+        "EUR piezometric water tower": "Vattentornet i EUR (Rom)",
+        "Magong 1000-ton Water Tower": "Vattentornet i Magong",
+        "Mito City Water Tower": "Vattentornet i Mito",
+        "Watertoren (Sint-Andries)": "Vattentornet i Sint-Andries",
+        "Aquarius-Wassermuseum": "Aquarius vattenmuseum (Mülheim)",
+        "Libeňská vodárenská věž": "Vattentornet i Libeň",
+        "Vodojem Trnava": "Vattentornet i Trnava",
+        "Währinger Wasserturm": "Vattentornet i Währing",
+        "Baldegger Wasserturm": "Vattentornet i Baldegg",
+        "Wieża ciśnień w Bartoszycach": "Vattentornet i Bartoszyce",
+        "Wieża ciśnień w Dębicy": "Vattentornet i Dębica",
+        "'White basin' watertower": "",
+        "Abadan-1 Water Tower": "",
+        "North Point Water Tower": "",
+        "Ræveskovsvej Water Tower": "",
+        "Dagmarsgade watertower": "",
+        "Water Tower No. 2": "",
+        "Water Tower No. 3": "",
+        "Allen Hazen Water Tower": "",
+        "Bank Melli Water Tower": "",
+        "Round Water Tower": "",
+        "East Water Tower": "",
+        "Moses Montefiore water tower": "",
+        "Mazeh water tower": "",
+        "Watertoren Eeuwfeestlaan": "",
+        "Water tower of Plzeňský Prazdroj": "",
+        "Water tower of Markovilla": "",
+        "Château d'eau de l'Ermite": "",
+        "Château d'eau de la Guérinière": "",
+        "Wieża ciśnień Na Grobli": "",
+        "Château d'eau de la source d'Arcier": "",
+        "Ancien château d'eau": "",
+        "Watertorens Halenstraat": "",
+        "Kleinseitner Wasserturm": "",
+        "Mürwiker Marine-Wasserturm": "",
+        "Vodojem na Vinici": "",
+        "Caixa d'Água de Ferro": ""
+      }
     }
   ],
   "note": "Railway stations were tried and dropped: most photos show the station's name."

@@ -96,6 +96,23 @@ a time with a pause; from a home connection that works. A themes.json theme can 
 labels out with `excludeLabel` (a pattern, e.g. metro stations whose photos show the
 station's name) and `exclude` (labels removed after a look at the contact sheet).
 
+More theme options in themes.json:
+
+- `allowNear`: labels added even within 300 m of a place already in the game (Stockholms
+  slott next to Gamla stan).
+- `perCountry`: at most this many places per country, so one country does not fill a topic.
+- `labelFallback`: languages to take the name from when there is no Swedish label (ships,
+  water towers). `rename` (label to Swedish title, or `""` to leave it out), `titleRules`
+  (`[pattern, replacement]`, e.g. "Water tower in X" to "Vattentornet i X") and
+  `excludeTitle` (a pattern for titles still in another language) make the title Swedish.
+- `requireCountry`: leave out items with no country (wrecks far out at sea).
+
+In associated.json, `countryFallback` may be a list of ISO codes: the item's country is
+then an answer only for those (small) countries; elsewhere the item needs its own place.
+
+A topic needs at least 100 places. `SMALL_TOPICS` in `scripts/check.mjs` lists the few
+topics allowed fewer because good photos are rare.
+
 ## Names in other languages
 
 The game is played in English, Swedish, Norwegian, Finnish, German, Danish and Icelandic
