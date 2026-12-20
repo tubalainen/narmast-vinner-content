@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.20.5",
+  "contentVersion": "2026.12.20.6",
   "names": {
     "berg": "Berg och toppar",
     "huvudstader": "Huvudstäder",
@@ -279,7 +279,8 @@
       "take": 250,
       "topics": [
         "varmland"
-      ]
+      ],
+      "excludeLabel": "(kyrka|kapell)$"
     },
     {
       "id": "unesco",
@@ -325,7 +326,7 @@
       "topics": [
         "stockholm"
       ],
-      "excludeLabel": "tunnelbanestation",
+      "excludeLabel": "(kyrka|kapell)$|tunnelbanestation",
       "exclude": [
         "Attentatet i Stockholm 2017",
         "Filmstaden",
@@ -360,7 +361,8 @@
         "Vem är Mr Walker?",
         "Ånnaboda",
         "Örebro universitet"
-      ]
+      ],
+      "excludeLabel": "(kyrka|kapell)$"
     },
     {
       "id": "narke-q504988",
@@ -381,7 +383,8 @@
         "Vem är Mr Walker?",
         "Ånnaboda",
         "Örebro universitet"
-      ]
+      ],
+      "excludeLabel": "(kyrka|kapell)$"
     },
     {
       "id": "narke-q508180",
@@ -402,7 +405,8 @@
         "Vem är Mr Walker?",
         "Ånnaboda",
         "Örebro universitet"
-      ]
+      ],
+      "excludeLabel": "(kyrka|kapell)$"
     },
     {
       "id": "narke-q509501",
@@ -423,7 +427,8 @@
         "Vem är Mr Walker?",
         "Ånnaboda",
         "Örebro universitet"
-      ]
+      ],
+      "excludeLabel": "(kyrka|kapell)$"
     },
     {
       "id": "narke-q515326",
@@ -444,7 +449,8 @@
         "Vem är Mr Walker?",
         "Ånnaboda",
         "Örebro universitet"
-      ]
+      ],
+      "excludeLabel": "(kyrka|kapell)$"
     },
     {
       "id": "narke-q515282",
@@ -465,7 +471,8 @@
         "Vem är Mr Walker?",
         "Ånnaboda",
         "Örebro universitet"
-      ]
+      ],
+      "excludeLabel": "(kyrka|kapell)$"
     },
     {
       "id": "svenska-slott",

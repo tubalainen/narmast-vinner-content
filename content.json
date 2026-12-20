@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026.12.20.5",
+  "contentVersion": "2026.12.20.6",
   "topics": [
     {
       "id": "hela-varlden",
@@ -5842,8 +5842,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "varmland"
+        "norden"
       ],
       "country": "SE",
       "image": "images/filipstads-kyrka.jpg",
@@ -97118,8 +97117,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "varmland"
+        "norden"
       ],
       "country": "SE",
       "image": "images/silbodals-kyrka.jpg",
@@ -97141,8 +97139,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "varmland"
+        "norden"
       ],
       "country": "SE",
       "image": "images/storfors-kyrka.jpg",
@@ -98946,8 +98943,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "varmland"
+        "norden"
       ],
       "country": "SE",
       "image": "images/trefaldighetskyrkan.jpg",
@@ -99462,8 +99458,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "varmland"
+        "norden"
       ],
       "country": "SE",
       "image": "images/norra-rada-kyrka.jpg",
@@ -99722,8 +99717,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "varmland"
+        "norden"
       ],
       "country": "SE",
       "image": "images/borgviks-kyrka.jpg",
@@ -99767,8 +99761,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "varmland"
+        "norden"
       ],
       "country": "SE",
       "image": "images/brunskogs-kyrka.jpg",
@@ -99790,8 +99783,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "varmland"
+        "norden"
       ],
       "country": "SE",
       "image": "images/by-kyrka.jpg",
@@ -100017,8 +100009,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "varmland"
+        "norden"
       ],
       "country": "SE",
       "image": "images/hogeruds-kyrka.jpg",
@@ -101576,8 +101567,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "stockholm"
+        "norden"
       ],
       "country": "SE",
       "image": "images/adolf-fredriks-kyrka.jpg",
@@ -102058,8 +102048,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "stockholm"
+        "norden"
       ],
       "country": "SE",
       "image": "images/sankt-johannes-kyrka.jpg",
@@ -102135,8 +102124,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "stockholm"
+        "norden"
       ],
       "country": "SE",
       "image": "images/maria-magdalena-kyrka.jpg",
@@ -102157,8 +102145,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "stockholm"
+        "norden"
       ],
       "country": "SE",
       "image": "images/sankt-sava-serbisk-ortodoxa-kyrka.jpg",
@@ -102701,8 +102688,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "stockholm"
+        "norden"
       ],
       "country": "SE",
       "image": "images/bromma-kyrka.jpg",
@@ -103297,8 +103283,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "narke"
+        "norden"
       ],
       "country": "SE",
       "image": "images/kumla-kyrka.jpg",
@@ -103370,8 +103355,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "narke"
+        "norden"
       ],
       "country": "SE",
       "image": "images/knista-kyrka.jpg",
@@ -103766,8 +103750,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "narke"
+        "norden"
       ],
       "country": "SE",
       "image": "images/sankt-olofs-kapell.jpg",
@@ -103841,8 +103824,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "narke"
+        "norden"
       ],
       "country": "SE",
       "image": "images/viby-kyrka.jpg",
@@ -103916,8 +103898,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "narke"
+        "norden"
       ],
       "country": "SE",
       "image": "images/snavlunda-kyrka.jpg",
@@ -103940,8 +103921,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "narke"
+        "norden"
       ],
       "country": "SE",
       "image": "images/lerbacks-kyrka.jpg",
@@ -104073,8 +104053,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "narke"
+        "norden"
       ],
       "country": "SE",
       "image": "images/hackvads-kyrka.jpg",
@@ -104096,8 +104075,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "narke"
+        "norden"
       ],
       "country": "SE",
       "image": "images/kvistbro-kyrka.jpg",
@@ -104119,8 +104097,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "narke"
+        "norden"
       ],
       "country": "SE",
       "image": "images/hidinge-gamla-kyrka.jpg",
@@ -104142,8 +104119,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "narke"
+        "norden"
       ],
       "country": "SE",
       "image": "images/hidinge-kyrka.jpg",
@@ -104187,8 +104163,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "narke"
+        "norden"
       ],
       "country": "SE",
       "image": "images/edsbergs-kyrka.jpg",
@@ -104355,8 +104330,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "narke"
+        "norden"
       ],
       "country": "SE",
       "image": "images/adventskyrkan.jpg",
@@ -104513,8 +104487,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "narke"
+        "norden"
       ],
       "country": "SE",
       "image": "images/askersunds-landskyrka.jpg",
@@ -104559,8 +104532,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "narke"
+        "norden"
       ],
       "country": "SE",
       "image": "images/sofia-magdalena-kyrka.jpg",
@@ -105810,8 +105782,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "stockholm"
+        "norden"
       ],
       "country": "SE",
       "image": "images/filadelfiakyrkan-stockholm.jpg",
@@ -105833,8 +105804,7 @@
       "topics": [
         "europa",
         "sverige",
-        "norden",
-        "stockholm"
+        "norden"
       ],
       "country": "SE",
       "image": "images/immanuelskyrkan-stockholm.jpg",
