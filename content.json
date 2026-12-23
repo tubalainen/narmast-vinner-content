@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026.12.20.8",
+  "contentVersion": "2026.12.23",
   "topics": [
     {
       "id": "hela-varlden",
@@ -521,12 +521,12 @@
       "kind": "theme",
       "bounds": [
         [
-          -60,
-          -180
+          55,
+          10.5
         ],
         [
-          78,
-          180
+          69.2,
+          24.5
         ]
       ]
     },

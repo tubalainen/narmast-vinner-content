@@ -154,6 +154,17 @@ test('a Swedish name that differs from the title is reported', () => {
   assert.match(problems, /topics\[1\] \(test\): names\.sv must equal the Swedish name/);
 });
 
+test('a topic whose places are close together does not start on the whole world', () => {
+  // The bulk import gives new themes world bounds; a regional theme needs its own (Svenska orter).
+  const content = JSON.parse(readFileSync(new URL('../content.json', import.meta.url), 'utf8'));
+  const tooWide = content.topics.filter((topic) => {
+    const lons = content.places.filter((p) => p.topics.includes(topic.id)).map((p) => p.lon);
+    const [[, west], [, east]] = topic.bounds;
+    return topic.kind === 'theme' && east - west >= 360 && Math.max(...lons) - Math.min(...lons) < 90;
+  });
+  assert.deepEqual(tooWide.map((t) => t.id), []);
+});
+
 test('every topic and place in this repo has an English name', () => {
   const content = JSON.parse(readFileSync(new URL('../content.json', import.meta.url), 'utf8'));
   const withoutEnglish = [...content.topics, ...content.places].filter((x) => !x.names?.en);
