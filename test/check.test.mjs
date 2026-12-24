@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { ALLOWED_LICENSE, checkContent, inBounds } from '../scripts/check.mjs';
+import { ALLOWED_LICENSE, checkContent, inBounds, isEventDate, LANGS } from '../scripts/check.mjs';
 
 const always = () => true;
 
@@ -169,4 +169,45 @@ test('every topic and place in this repo has an English name', () => {
   const content = JSON.parse(readFileSync(new URL('../content.json', import.meta.url), 'utf8'));
   const withoutEnglish = [...content.topics, ...content.places].filter((x) => !x.names?.en);
   assert.ok(withoutEnglish.length <= 50, `${withoutEnglish.length} without English`);
+});
+
+const event = () => ({
+  date: '1989-11-09',
+  text: Object.fromEntries(LANGS.map((lang) => [lang, 'The wall opens'])),
+});
+
+test('event dates are a real day, a month or a year, also BC', () => {
+  for (const date of ['1989-11-09', '1974-03', '79', '-2560', '2000-02-29', '79-08-24']) {
+    assert.ok(isEventDate(date), date);
+  }
+  for (const date of ['1989-13', '1989-02-30', '1900-02-29', '0', '079', '9 nov 1989', 1989, undefined]) {
+    assert.ok(!isEventDate(date), String(date));
+  }
+});
+
+test('a place in the topic historia needs an event', () => {
+  const content = sample();
+  content.topics[1].id = 'historia';
+  for (const p of content.places) Object.assign(p, { topics: ['historia'], event: event() });
+  assert.deepEqual(checkContent(content, always), []);
+  delete content.places[3].event;
+  assert.deepEqual(checkContent(content, always), [
+    'places[3] (plats-4): event is missing: what happened here, and when',
+  ]);
+});
+
+test('a malformed event is reported', () => {
+  const content = sample();
+  content.places[0].event = { ...event(), date: 'long ago', circa: 'yes', place: 'x' };
+  content.places[1].event = event();
+  delete content.places[1].event.text.fi;
+  content.places[1].event.text.sv = 'x'.repeat(91);
+  content.places[2].event = 'The wall opens';
+  const problems = checkContent(content, always).join('\n');
+  assert.match(problems, /plats-1\): event\.date/);
+  assert.match(problems, /plats-1\): event\.circa/);
+  assert.match(problems, /plats-1\): event: unknown field place/);
+  assert.match(problems, /plats-2\): event\.text\.fi/);
+  assert.match(problems, /plats-2\): event\.text\.sv/);
+  assert.match(problems, /plats-3\): event must be an object/);
 });

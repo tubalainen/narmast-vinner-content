@@ -20,6 +20,10 @@ export const SMALL_TOPICS = {
   norge: 30,
   'topp-100': 85,
 };
+/** Topics about events: every place needs an `event`, shown with the answer (issue #21). */
+export const EVENT_TOPICS = ['historia'];
+/** The TV shows the event in a narrow panel next to the map. */
+export const MAX_EVENT_TEXT = 90;
 /** The game's languages: optional `names` on topics and places hold a name per language. */
 export const LANGS = ['en', 'sv', 'no', 'fi', 'de', 'da', 'is'];
 
@@ -31,7 +35,7 @@ const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const VERSION = /^\d{4}\.\d{2}\.\d{2}(\.\d+)?$/;
 const KINDS = new Set(['all', 'region', 'country', 'theme']);
 const PLACE_KEYS = new Set([
-  'id', 'title', 'names', 'lat', 'lon', 'topics', 'country', 'image', 'author', 'license', 'licenseUrl',
+  'id', 'title', 'names', 'event', 'lat', 'lon', 'topics', 'country', 'image', 'author', 'license', 'licenseUrl',
   'sourceUrl',
 ]);
 
@@ -53,6 +57,47 @@ function namesProblems(names, swedish) {
     else if (!isText(name) || name !== name.trim()) problems.push(`names.${lang} must be a trimmed name`);
   }
   if (names.sv !== undefined && names.sv !== swedish) problems.push('names.sv must equal the Swedish name');
+  return problems;
+}
+
+const EVENT_DATE = /^(-?[1-9]\d{0,3})(?:-(\d{2})(?:-(\d{2}))?)?$/;
+
+/** True for "1989-11-09", "1974-03", "79" and "-2560" (BC), when the day exists. */
+export function isEventDate(value) {
+  const match = typeof value === 'string' && EVENT_DATE.exec(value);
+  if (!match) return false;
+  const [, year, month, day] = match;
+  if (month === undefined) return true;
+  if (month < 1 || month > 12) return false;
+  // setUTCFullYear, because Date.UTC reads the years 0-99 as 1900-1999.
+  const lastDay = new Date(0);
+  lastDay.setUTCFullYear(Number(year), Number(month), 0);
+  return day === undefined || (day >= 1 && day <= lastDay.getUTCDate());
+}
+
+/** Problems with a place's `event`: what happened there and when. */
+function eventProblems(event) {
+  if (!event || typeof event !== 'object' || Array.isArray(event)) {
+    return ['event must be an object with date and text'];
+  }
+  const problems = [];
+  for (const key of Object.keys(event)) {
+    if (!['date', 'circa', 'text'].includes(key)) problems.push(`event: unknown field ${key}`);
+  }
+  if (!isEventDate(event.date)) {
+    problems.push('event.date must look like 1989-11-09, 1974-03, 79 or -2560 (BC)');
+  }
+  if (event.circa !== undefined && event.circa !== true) problems.push('event.circa must be true or left out');
+  const text = event.text && typeof event.text === 'object' ? event.text : {};
+  for (const lang of LANGS) {
+    const value = text[lang];
+    if (!isText(value) || value !== value.trim() || value.length > MAX_EVENT_TEXT) {
+      problems.push(`event.text.${lang} must be a trimmed text of 1–${MAX_EVENT_TEXT} characters`);
+    }
+  }
+  for (const lang of Object.keys(text)) {
+    if (!LANGS.includes(lang)) problems.push(`event.text: unknown language ${lang}`);
+  }
   return problems;
 }
 
@@ -120,6 +165,10 @@ export function checkContent(content, imageExists) {
     placeIds.add(p?.id);
     if (!isText(p?.title)) add(where, 'title is missing');
     for (const problem of namesProblems(p?.names, p?.title)) add(where, problem);
+    if (p?.event !== undefined) for (const problem of eventProblems(p.event)) add(where, problem);
+    else if (Array.isArray(p?.topics) && p.topics.some((id) => EVENT_TOPICS.includes(id))) {
+      add(where, 'event is missing: what happened here, and when');
+    }
     if (!isNumber(p?.lat) || p.lat < -90 || p.lat > 90) add(where, 'lat must be within ±90');
     if (!isNumber(p?.lon) || p.lon < -180 || p.lon > 180) add(where, 'lon must be within ±180');
     if (!Array.isArray(p?.topics)) add(where, 'topics must be a list');
