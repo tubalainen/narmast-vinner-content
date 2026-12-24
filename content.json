@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026.12.23",
+  "contentVersion": "2026.12.24",
   "topics": [
     {
       "id": "hela-varlden",
@@ -1020,6 +1020,18 @@
         "da": "Orlogsskibet Vasa",
         "is": "Herskipið Vasa"
       },
+      "event": {
+        "date": "1628-08-10",
+        "text": {
+          "en": "The warship sinks on her maiden voyage",
+          "sv": "Regalskeppet sjunker på sin jungfrufärd",
+          "no": "Krigsskipet synker på jomfruturen",
+          "fi": "Sotalaiva uppoaa neitsytmatkallaan",
+          "de": "Das Kriegsschiff sinkt auf seiner Jungfernfahrt",
+          "da": "Krigsskibet synker på sin jomfrurejse",
+          "is": "Herskipið sekkur í jómfrúarferð sinni"
+        }
+      },
       "lat": 59.327778,
       "lon": 18.091111,
       "topics": [
@@ -1099,6 +1111,19 @@
         "fi": "Alen kivet",
         "de": "Ales stenar",
         "da": "Ales sten"
+      },
+      "event": {
+        "date": "600",
+        "circa": true,
+        "text": {
+          "en": "The ship-shaped stone setting is raised",
+          "sv": "Skeppssättningen reses",
+          "no": "Skipssetningen reises",
+          "fi": "Laivanmuotoinen kivilatomus pystytetään",
+          "de": "Die Schiffssetzung wird errichtet",
+          "da": "Skibssætningen rejses",
+          "is": "Steinaskipið er reist"
+        }
       },
       "lat": 55.3827,
       "lon": 14.0544,
@@ -1205,6 +1230,19 @@
         "de": "Stonehenge",
         "da": "Stonehenge",
         "is": "Stonehenge"
+      },
+      "event": {
+        "date": "-2500",
+        "circa": true,
+        "text": {
+          "en": "The great stones are raised",
+          "sv": "De stora stenarna reses",
+          "no": "De store steinene reises",
+          "fi": "Suuret kivet pystytetään",
+          "de": "Die großen Steine werden aufgestellt",
+          "da": "De store sten rejses",
+          "is": "Stóru steinarnir eru reistir"
+        }
       },
       "lat": 51.178889,
       "lon": -1.826111,
@@ -1910,6 +1948,18 @@
         "da": "Terrakottahæren",
         "is": "Leirherinn"
       },
+      "event": {
+        "date": "1974-03",
+        "text": {
+          "en": "Farmers digging a well discover the army",
+          "sv": "Bönder som gräver en brunn hittar armén",
+          "no": "Bønder som graver en brønn, finner hæren",
+          "fi": "Kaivoa kaivavat maanviljelijät löytävät armeijan",
+          "de": "Bauern entdecken die Armee beim Brunnengraben",
+          "da": "Bønder finder hæren, mens de graver en brønd",
+          "is": "Bændur finna herinn þegar þeir grafa brunn"
+        }
+      },
       "lat": 34.385,
       "lon": 109.273056,
       "topics": [
@@ -2064,6 +2114,18 @@
         "de": "Atombombenkuppel in Hiroshima",
         "da": "Atombombekuplen i Hiroshima",
         "is": "Kjarnorkusprengjuhvelfingin í Hiroshima"
+      },
+      "event": {
+        "date": "1945-08-06",
+        "text": {
+          "en": "The atomic bomb is dropped on Hiroshima",
+          "sv": "Atombomben fälls över Hiroshima",
+          "no": "Atombomben slippes over Hiroshima",
+          "fi": "Atomipommi pudotetaan Hiroshimaan",
+          "de": "Die Atombombe wird auf Hiroshima abgeworfen",
+          "da": "Atombomben kastes over Hiroshima",
+          "is": "Kjarnorkusprengju er varpað á Hiroshima"
+        }
       },
       "lat": 34.395556,
       "lon": 132.453611,
@@ -2719,6 +2781,18 @@
         "da": "Alcatraz",
         "is": "Alcatraz"
       },
+      "event": {
+        "date": "1962-06-11",
+        "text": {
+          "en": "Three prisoners escape and are never found",
+          "sv": "Tre fångar rymmer och hittas aldrig",
+          "no": "Tre fanger rømmer og blir aldri funnet",
+          "fi": "Kolme vankia pakenee, eikä heitä koskaan löydetä",
+          "de": "Drei Häftlinge fliehen und werden nie gefunden",
+          "da": "Tre fanger flygter og bliver aldrig fundet",
+          "is": "Þrír fangar flýja og finnast aldrei"
+        }
+      },
       "lat": 37.826667,
       "lon": -122.422778,
       "topics": [
@@ -2744,6 +2818,18 @@
         "de": "Freiheitsglocke",
         "da": "Frihedsklokken",
         "is": "Frelsisbjallan"
+      },
+      "event": {
+        "date": "1776-07-04",
+        "text": {
+          "en": "The Declaration of Independence is adopted in Philadelphia",
+          "sv": "Självständighetsförklaringen antas i Philadelphia",
+          "no": "Uavhengighetserklæringen vedtas i Philadelphia",
+          "fi": "Itsenäisyysjulistus hyväksytään Philadelphiassa",
+          "de": "Die Unabhängigkeitserklärung wird in Philadelphia angenommen",
+          "da": "Uafhængighedserklæringen vedtages i Philadelphia",
+          "is": "Sjálfstæðisyfirlýsingin er samþykkt í Fíladelfíu"
+        }
       },
       "lat": 39.949444,
       "lon": -75.150278,
@@ -3576,6 +3662,18 @@
         "da": "Panathinaiko Stadion",
         "is": "Panaþenaíkó-leikvangurinn"
       },
+      "event": {
+        "date": "1896-04-06",
+        "text": {
+          "en": "The first modern Olympic Games open",
+          "sv": "De första moderna olympiska spelen invigs",
+          "no": "De første moderne olympiske leker åpnes",
+          "fi": "Ensimmäiset nykyaikaiset olympialaiset avataan",
+          "de": "Die ersten Olympischen Spiele der Neuzeit werden eröffnet",
+          "da": "De første moderne olympiske lege åbnes",
+          "is": "Fyrstu Ólympíuleikar nútímans eru settir"
+        }
+      },
       "lat": 37.968333,
       "lon": 23.741111,
       "topics": [
@@ -3826,6 +3924,18 @@
         "da": "Berlinmurens fald",
         "is": "Fall Berlínarmúrsins"
       },
+      "event": {
+        "date": "1989-11-09",
+        "text": {
+          "en": "The Berlin Wall opens after 28 years",
+          "sv": "Berlinmuren öppnas efter 28 år",
+          "no": "Berlinmuren åpnes etter 28 år",
+          "fi": "Berliinin muuri avataan 28 vuoden jälkeen",
+          "de": "Die Berliner Mauer öffnet sich nach 28 Jahren",
+          "da": "Berlinmuren åbnes efter 28 år",
+          "is": "Berlínarmúrinn opnast eftir 28 ár"
+        }
+      },
       "lat": 52.5163,
       "lon": 13.3777,
       "topics": [
@@ -3851,6 +3961,18 @@
         "da": "Titanics forlis",
         "is": "Titanic-slysið"
       },
+      "event": {
+        "date": "1912-04-15",
+        "text": {
+          "en": "The Titanic sinks after hitting an iceberg",
+          "sv": "Titanic sjunker efter att ha krockat med ett isberg",
+          "no": "Titanic synker etter å ha truffet et isfjell",
+          "fi": "Titanic uppoaa törmättyään jäävuoreen",
+          "de": "Die Titanic sinkt nach der Kollision mit einem Eisberg",
+          "da": "Titanic synker efter at have ramt et isbjerg",
+          "is": "Titanic sekkur eftir árekstur við ísjaka"
+        }
+      },
       "lat": 41.725556,
       "lon": -49.946944,
       "topics": [
@@ -3873,6 +3995,18 @@
         "de": "Der Start von Apollo 11",
         "da": "Apollo 11 opsendes",
         "is": "Apollo 11 skotið á loft"
+      },
+      "event": {
+        "date": "1969-07-16",
+        "text": {
+          "en": "The rocket to the first Moon landing lifts off",
+          "sv": "Raketen till den första månlandningen lyfter",
+          "no": "Raketten til den første månelandingen letter",
+          "fi": "Raketti lähtee kohti ensimmäistä kuulaskeutumista",
+          "de": "Die Rakete zur ersten Mondlandung hebt ab",
+          "da": "Raketten til den første månelanding letter",
+          "is": "Eldflaugin leggur af stað í fyrstu tungllendinguna"
+        }
       },
       "lat": 28.608333,
       "lon": -80.604444,
@@ -3897,6 +4031,18 @@
         "de": "Der Ausbruch des Vesuvs und Pompeji",
         "da": "Vesuvs udbrud og Pompeji",
         "is": "Gosið í Vesúvíusi og Pompei"
+      },
+      "event": {
+        "date": "79",
+        "text": {
+          "en": "Vesuvius erupts and buries the city in ash",
+          "sv": "Vesuvius får utbrott och begraver staden i aska",
+          "no": "Vesuv får utbrudd og begraver byen i aske",
+          "fi": "Vesuvius purkautuu ja hautaa kaupungin tuhkaan",
+          "de": "Der Vesuv bricht aus und begräbt die Stadt unter Asche",
+          "da": "Vesuv går i udbrud og begraver byen i aske",
+          "is": "Vesúvíus gýs og grefur borgina í ösku"
+        }
       },
       "lat": 40.75,
       "lon": 14.486111,
@@ -3924,6 +4070,18 @@
         "da": "Hindenburg-ulykken",
         "is": "Hindenburg-slysið"
       },
+      "event": {
+        "date": "1937-05-06",
+        "text": {
+          "en": "The airship catches fire while landing",
+          "sv": "Luftskeppet fattar eld vid landningen",
+          "no": "Luftskipet tar fyr under landingen",
+          "fi": "Ilmalaiva syttyy tuleen laskeutuessaan",
+          "de": "Das Luftschiff geht bei der Landung in Flammen auf",
+          "da": "Luftskibet bryder i brand under landingen",
+          "is": "Loftskipið verður alelda við lendingu"
+        }
+      },
       "lat": 40.033333,
       "lon": -74.353611,
       "topics": [
@@ -3947,6 +4105,18 @@
         "de": "Nuklearkatastrophe von Tschernobyl",
         "da": "Tjernobylulykken",
         "is": "Kjarnorkuslysið í Tsjernobyl"
+      },
+      "event": {
+        "date": "1986-04-26",
+        "text": {
+          "en": "Reactor 4 of the nuclear power plant explodes",
+          "sv": "Kärnkraftverkets reaktor 4 exploderar",
+          "no": "Kjernekraftverkets reaktor 4 eksploderer",
+          "fi": "Ydinvoimalan nelosreaktori räjähtää",
+          "de": "Reaktor 4 des Kernkraftwerks explodiert",
+          "da": "Atomkraftværkets reaktor 4 eksploderer",
+          "is": "Kjarnaofn 4 í kjarnorkuverinu springur"
+        }
       },
       "lat": 51.389167,
       "lon": 30.099444,
@@ -3973,6 +4143,18 @@
         "da": "D-dag (Omaha Beach)",
         "is": "D-dagurinn (Omaha Beach)"
       },
+      "event": {
+        "date": "1944-06-06",
+        "text": {
+          "en": "The Allies land in Normandy",
+          "sv": "De allierade landstiger i Normandie",
+          "no": "De allierte går i land i Normandie",
+          "fi": "Liittoutuneet nousevat maihin Normandiassa",
+          "de": "Die Alliierten landen in der Normandie",
+          "da": "De allierede går i land i Normandiet",
+          "is": "Bandamenn ganga á land í Normandí"
+        }
+      },
       "lat": 49.368889,
       "lon": -0.868611,
       "topics": [
@@ -3996,6 +4178,18 @@
         "de": "Der erste Flug der Brüder Wright",
         "da": "Brødrene Wrights første flyvning",
         "is": "Fyrsta flug Wright-bræðra"
+      },
+      "event": {
+        "date": "1903-12-17",
+        "text": {
+          "en": "The first powered, controlled aeroplane flight",
+          "sv": "Den första kontrollerade flygningen med motorflygplan",
+          "no": "Den første kontrollerte flyturen med motorfly",
+          "fi": "Ensimmäinen hallittu lento moottorilentokoneella",
+          "de": "Der erste gesteuerte Flug mit einem Motorflugzeug",
+          "da": "Den første kontrollerede flyvning med motorfly",
+          "is": "Fyrsta stýrða flugið í vélknúinni flugvél"
+        }
       },
       "lat": 36.0143,
       "lon": -75.6679,
@@ -4021,6 +4215,18 @@
         "da": "Stormen på Bastillen",
         "is": "Árásin á Bastilluna"
       },
+      "event": {
+        "date": "1789-07-14",
+        "text": {
+          "en": "Parisians storm the prison and the revolution takes off",
+          "sv": "Parisarna stormar fängelset och revolutionen tar fart",
+          "no": "Pariserne stormer fengselet, og revolusjonen skyter fart",
+          "fi": "Pariisilaiset valtaavat vankilan ja vallankumous alkaa",
+          "de": "Die Pariser stürmen das Gefängnis, die Revolution beginnt",
+          "da": "Pariserne stormer fængslet, og revolutionen tager fart",
+          "is": "Parísarbúar ráðast á fangelsið og byltingin hefst"
+        }
+      },
       "lat": 48.853056,
       "lon": 2.369167,
       "topics": [
@@ -4044,6 +4250,18 @@
         "de": "Der Ausbruch des Mount St. Helens 1980",
         "da": "Udbruddet fra Mount St. Helens 1980",
         "is": "Gosið í Mount St. Helens 1980"
+      },
+      "event": {
+        "date": "1980-05-18",
+        "text": {
+          "en": "The volcano erupts and its north side collapses",
+          "sv": "Vulkanen får utbrott och norra sidan rasar",
+          "no": "Vulkanen får utbrudd, og nordsiden raser ut",
+          "fi": "Tulivuori purkautuu ja sen pohjoisrinne romahtaa",
+          "de": "Der Vulkan bricht aus und seine Nordflanke stürzt ein",
+          "da": "Vulkanen går i udbrud, og nordsiden styrter sammen",
+          "is": "Eldfjallið gýs og norðurhlíð þess hrynur"
+        }
       },
       "lat": 46.1912,
       "lon": -122.1944,
@@ -4805,6 +5023,18 @@
         "da": "11. september (World Trade Center)",
         "is": "11. september (World Trade Center)"
       },
+      "event": {
+        "date": "2001-09-11",
+        "text": {
+          "en": "Two hijacked planes hit the Twin Towers",
+          "sv": "Två kapade flygplan träffar tvillingtornen",
+          "no": "To kaprede fly treffer tvillingtårnene",
+          "fi": "Kaksi kaapattua lentokonetta osuu kaksoistorneihin",
+          "de": "Zwei entführte Flugzeuge treffen die Zwillingstürme",
+          "da": "To kaprede fly rammer tvillingetårnene",
+          "is": "Tvær rændar farþegaþotur fljúga á tvíburaturnana"
+        }
+      },
       "lat": 40.711667,
       "lon": -74.013611,
       "topics": [
@@ -4829,6 +5059,18 @@
         "de": "Das Attentat von Sarajevo 1914",
         "da": "Skuddene i Sarajevo 1914",
         "is": "Morðið í Sarajevó 1914"
+      },
+      "event": {
+        "date": "1914-06-28",
+        "text": {
+          "en": "Archduke Franz Ferdinand is murdered, which sets off World War I",
+          "sv": "Ärkehertig Franz Ferdinand mördas, vilket utlöser första världskriget",
+          "no": "Erkehertug Franz Ferdinand blir drept, noe som utløser første verdenskrig",
+          "fi": "Arkkiherttua Frans Ferdinandin murha laukaisee ensimmäisen maailmansodan",
+          "de": "Der Mord an Erzherzog Franz Ferdinand löst den Ersten Weltkrieg aus",
+          "da": "Ærkehertug Franz Ferdinand myrdes, hvilket udløser 1. verdenskrig",
+          "is": "Morðið á Frans Ferdinand erkihertoga hleypir af stað fyrri heimsstyrjöld"
+        }
       },
       "lat": 43.857653,
       "lon": 18.42901,
@@ -7409,6 +7651,18 @@
         "da": "Xi'an",
         "is": "Xi'an"
       },
+      "event": {
+        "date": "1936-12-12",
+        "text": {
+          "en": "Chiang Kai-shek is taken prisoner by his own generals",
+          "sv": "Chiang Kai-shek tas till fånga av sina egna generaler",
+          "no": "Chiang Kai-shek tas til fange av sine egne generaler",
+          "fi": "Tšiang Kai-šekin omat kenraalit vangitsevat hänet",
+          "de": "Chiang Kai-shek wird von seinen eigenen Generälen gefangen genommen",
+          "da": "Chiang Kai-shek tages til fange af sine egne generaler",
+          "is": "Chiang Kai-shek er tekinn höndum af eigin hershöfðingjum"
+        }
+      },
       "lat": 34.261111,
       "lon": 108.942222,
       "topics": [
@@ -7835,6 +8089,18 @@
         "da": "Babylon",
         "is": "Babýlon"
       },
+      "event": {
+        "date": "-539",
+        "text": {
+          "en": "Cyrus the Great of Persia captures the city",
+          "sv": "Perserkungen Kyros den store intar staden",
+          "no": "Perserkongen Kyros den store inntar byen",
+          "fi": "Persian kuningas Kyyros Suuri valtaa kaupungin",
+          "de": "Der Perserkönig Kyros der Große erobert die Stadt",
+          "da": "Perserkongen Kyros den Store indtager byen",
+          "is": "Kýros mikli Persakonungur vinnur borgina"
+        }
+      },
       "lat": 32.522907,
       "lon": 44.42415,
       "topics": [
@@ -7859,6 +8125,19 @@
         "de": "Cheops-Pyramide",
         "da": "Den store pyramide i Giza",
         "is": "Pýramídinn mikli í Gísa"
+      },
+      "event": {
+        "date": "-2560",
+        "circa": true,
+        "text": {
+          "en": "The pyramid is finished as Pharaoh Khufu's tomb",
+          "sv": "Pyramiden blir klar som farao Cheops grav",
+          "no": "Pyramiden står ferdig som farao Kheops' grav",
+          "fi": "Pyramidi valmistuu faarao Kheopsin haudaksi",
+          "de": "Die Pyramide wird als Grab des Pharaos Cheops vollendet",
+          "da": "Pyramiden står færdig som farao Keops' grav",
+          "is": "Pýramídinn er fullgerður sem grafhýsi Keops faraós"
+        }
       },
       "lat": 29.97915,
       "lon": 31.13422,
@@ -8034,6 +8313,18 @@
         "de": "Pompeji",
         "da": "Pompeji",
         "is": "Pompeii"
+      },
+      "event": {
+        "date": "79",
+        "text": {
+          "en": "Vesuvius erupts and buries the city in ash",
+          "sv": "Vesuvius får utbrott och begraver staden i aska",
+          "no": "Vesuv får utbrudd og begraver byen i aske",
+          "fi": "Vesuvius purkautuu ja hautaa kaupungin tuhkaan",
+          "de": "Der Vesuv bricht aus und begräbt die Stadt unter Asche",
+          "da": "Vesuv går i udbrud og begraver byen i aske",
+          "is": "Vesúvíus gýs og grefur borgina í ösku"
+        }
       },
       "lat": 40.750556,
       "lon": 14.489722,
@@ -8245,6 +8536,18 @@
         "de": "Palmyra",
         "da": "Palmyra",
         "is": "Palmýra"
+      },
+      "event": {
+        "date": "272",
+        "text": {
+          "en": "Rome defeats Queen Zenobia and takes the city",
+          "sv": "Rom besegrar drottning Zenobia och intar staden",
+          "no": "Roma beseirer dronning Zenobia og inntar byen",
+          "fi": "Rooma kukistaa kuningatar Zenobian ja valtaa kaupungin",
+          "de": "Rom besiegt Königin Zenobia und nimmt die Stadt ein",
+          "da": "Rom besejrer dronning Zenobia og indtager byen",
+          "is": "Rómverjar sigra Zenóbíu drottningu og taka borgina"
+        }
       },
       "lat": 34.56,
       "lon": 38.267222,
@@ -8678,6 +8981,18 @@
         "de": "Samarra",
         "da": "Samarra"
       },
+      "event": {
+        "date": "836",
+        "text": {
+          "en": "The city becomes capital of the Abbasid Caliphate",
+          "sv": "Staden blir huvudstad i abbasidernas kalifat",
+          "no": "Byen blir hovedstad i det abbasidiske kalifatet",
+          "fi": "Kaupungista tulee abbasidien kalifaatin pääkaupunki",
+          "de": "Die Stadt wird Hauptstadt des Abbasidenkalifats",
+          "da": "Byen bliver hovedstad i det abbasidiske kalifat",
+          "is": "Borgin verður höfuðborg kalífadæmis Abbasída"
+        }
+      },
       "lat": 34.1959,
       "lon": 43.88568,
       "topics": [
@@ -8809,6 +9124,18 @@
         "de": "Mykene",
         "da": "Mykene",
         "is": "Mýkena"
+      },
+      "event": {
+        "date": "1876",
+        "text": {
+          "en": "Heinrich Schliemann finds the gold \"Mask of Agamemnon\"",
+          "sv": "Heinrich Schliemann hittar guldmasken ”Agamemnons mask”",
+          "no": "Heinrich Schliemann finner gullmasken «Agamemnons maske»",
+          "fi": "Heinrich Schliemann löytää kultaisen ”Agamemnonin naamion”",
+          "de": "Heinrich Schliemann findet die goldene „Maske des Agamemnon“",
+          "da": "Heinrich Schliemann finder guldmasken »Agamemnons maske«",
+          "is": "Heinrich Schliemann finnur gullgrímuna „grímu Agamemnons“"
+        }
       },
       "lat": 37.730833,
       "lon": 22.756111,
@@ -8960,6 +9287,18 @@
         "de": "Baalbek",
         "da": "Baalbek"
       },
+      "event": {
+        "date": "1759-11",
+        "text": {
+          "en": "An earthquake topples columns in the Roman temples",
+          "sv": "En jordbävning välter kolonner i de romerska templen",
+          "no": "Et jordskjelv velter søyler i de romerske templene",
+          "fi": "Maanjäristys kaataa roomalaisten temppelien pylväitä",
+          "de": "Ein Erdbeben stürzt Säulen der römischen Tempel um",
+          "da": "Et jordskælv vælter søjler i de romerske templer",
+          "is": "Jarðskjálfti fellir súlur í rómversku hofunum"
+        }
+      },
       "lat": 34.015363,
       "lon": 36.200556,
       "topics": [
@@ -8985,6 +9324,19 @@
         "de": "Delphi",
         "da": "Delfi",
         "is": "Delfí"
+      },
+      "event": {
+        "date": "-548",
+        "circa": true,
+        "text": {
+          "en": "The Temple of Apollo burns down",
+          "sv": "Apollontemplet brinner ner",
+          "no": "Apollontempelet brenner ned",
+          "fi": "Apollonin temppeli palaa",
+          "de": "Der Apollontempel brennt nieder",
+          "da": "Apollontemplet brænder ned",
+          "is": "Apollonshofið brennur"
+        }
       },
       "lat": 38.482222,
       "lon": 22.501667,
@@ -9140,6 +9492,19 @@
         "fi": "Byblos",
         "de": "Byblos",
         "da": "Byblos"
+      },
+      "event": {
+        "date": "-332",
+        "circa": true,
+        "text": {
+          "en": "The city surrenders to Alexander the Great",
+          "sv": "Staden kapitulerar för Alexander den store",
+          "no": "Byen overgir seg til Alexander den store",
+          "fi": "Kaupunki antautuu Aleksanteri Suurelle",
+          "de": "Die Stadt ergibt sich Alexander dem Großen",
+          "da": "Byen overgiver sig til Alexander den Store",
+          "is": "Borgin gefst upp fyrir Alexander mikla"
+        }
       },
       "lat": 34.119501,
       "lon": 35.646846,
@@ -9390,6 +9755,18 @@
         "de": "Theben",
         "da": "Theben",
         "is": "Þeba"
+      },
+      "event": {
+        "date": "-663",
+        "text": {
+          "en": "The Assyrians sack the city",
+          "sv": "Assyrierna plundrar staden",
+          "no": "Assyrerne plyndrer byen",
+          "fi": "Assyrialaiset ryöstävät kaupungin",
+          "de": "Die Assyrer plündern die Stadt",
+          "da": "Assyrerne plyndrer byen",
+          "is": "Assýringar ræna borgina"
+        }
       },
       "lat": 25.720556,
       "lon": 32.610278,
@@ -10214,6 +10591,19 @@
         "de": "Masada",
         "da": "Masada"
       },
+      "event": {
+        "date": "73",
+        "circa": true,
+        "text": {
+          "en": "The Romans capture the last Jewish rebel stronghold",
+          "sv": "Romarna intar de judiska rebellernas sista fäste",
+          "no": "Romerne inntar de jødiske opprørernes siste skanse",
+          "fi": "Roomalaiset valtaavat juutalaiskapinallisten viimeisen linnakkeen",
+          "de": "Die Römer erobern die letzte Festung der jüdischen Rebellen",
+          "da": "Romerne indtager de jødiske oprøreres sidste fæstning",
+          "is": "Rómverjar taka síðasta vígi uppreisnarmanna gyðinga"
+        }
+      },
       "lat": 31.315556,
       "lon": 35.353889,
       "topics": [
@@ -10266,6 +10656,18 @@
         "da": "Herculaneum",
         "is": "Herculaneum"
       },
+      "event": {
+        "date": "79",
+        "text": {
+          "en": "The eruption of Vesuvius buries the town",
+          "sv": "Vesuvius utbrott begraver staden",
+          "no": "Vesuvs utbrudd begraver byen",
+          "fi": "Vesuviuksen purkaus hautaa kaupungin",
+          "de": "Der Ausbruch des Vesuvs begräbt die Stadt",
+          "da": "Vesuvs udbrud begraver byen",
+          "is": "Eldgos í Vesúvíusi grefur bæinn"
+        }
+      },
       "lat": 40.806111,
       "lon": 14.3475,
       "topics": [
@@ -10290,6 +10692,19 @@
         "fi": "Hattuša",
         "de": "Hattuša",
         "da": "Hattusas"
+      },
+      "event": {
+        "date": "-1259",
+        "circa": true,
+        "text": {
+          "en": "The Hittites and Egypt make one of the first known peace treaties",
+          "sv": "Hettiterna och Egypten sluter ett av de första kända fredsavtalen",
+          "no": "Hettittene og Egypt inngår en av de første kjente fredsavtalene",
+          "fi": "Heettiläiset ja Egypti solmivat yhden ensimmäisistä tunnetuista rauhansopimuksista",
+          "de": "Hethiter und Ägypter schließen einen der ersten bekannten Friedensverträge",
+          "da": "Hittitterne og Egypten indgår en af de første kendte fredsaftaler",
+          "is": "Hittítar og Egyptar gera einn fyrsta þekkta friðarsamninginn"
+        }
       },
       "lat": 40.019722,
       "lon": 34.615278,
@@ -10735,6 +11150,19 @@
         "da": "Leptis Magna",
         "is": "Leptis Magna"
       },
+      "event": {
+        "date": "145",
+        "circa": true,
+        "text": {
+          "en": "The future Roman emperor Septimius Severus is born here",
+          "sv": "Den blivande romerske kejsaren Septimius Severus föds här",
+          "no": "Den kommende romerske keiseren Septimius Severus blir født her",
+          "fi": "Tuleva Rooman keisari Septimius Severus syntyy täällä",
+          "de": "Der spätere römische Kaiser Septimius Severus wird hier geboren",
+          "da": "Den kommende romerske kejser Septimius Severus fødes her",
+          "is": "Septimius Severus, síðar Rómarkeisari, fæðist hér"
+        }
+      },
       "lat": 32.636748,
       "lon": 14.2922,
       "topics": [
@@ -10807,6 +11235,19 @@
         "fi": "Kapernaum",
         "de": "Kafarnaum",
         "da": "Kapernaum"
+      },
+      "event": {
+        "date": "28",
+        "circa": true,
+        "text": {
+          "en": "Jesus makes the town his base, according to the Gospels",
+          "sv": "Jesus gör staden till sin bas, enligt evangelierna",
+          "no": "Jesus gjør byen til sin base, ifølge evangeliene",
+          "fi": "Jeesus asettuu kaupunkiin evankeliumien mukaan",
+          "de": "Jesus lässt sich laut den Evangelien in der Stadt nieder",
+          "da": "Jesus gør byen til sin base ifølge evangelierne",
+          "is": "Jesús sest að í bænum samkvæmt guðspjöllunum"
+        }
       },
       "lat": 32.881111,
       "lon": 35.575,
@@ -10976,6 +11417,18 @@
         "da": "Templet i Karnak",
         "is": "Karnak"
       },
+      "event": {
+        "date": "1903",
+        "text": {
+          "en": "Hundreds of buried statues are found in the temple",
+          "sv": "Hundratals nedgrävda statyer hittas i templet",
+          "no": "Hundrevis av nedgravde statuer blir funnet i tempelet",
+          "fi": "Temppelistä löytyy satoja maahan haudattuja patsaita",
+          "de": "Hunderte vergrabene Statuen werden im Tempel entdeckt",
+          "da": "Hundredvis af nedgravede statuer findes i templet",
+          "is": "Hundruð grafinna stytta finnast í hofinu"
+        }
+      },
       "lat": 25.718333,
       "lon": 32.658333,
       "topics": [
@@ -11075,6 +11528,18 @@
         "de": "Mogao-Grotten",
         "da": "Mogaogrotterne"
       },
+      "event": {
+        "date": "1900",
+        "text": {
+          "en": "A sealed cave with thousands of ancient manuscripts is found",
+          "sv": "En igenmurad grotta med tusentals gamla handskrifter hittas",
+          "no": "En gjenmurt hule med tusenvis av gamle håndskrifter blir funnet",
+          "fi": "Umpeen muurattu luola tuhansine vanhoine käsikirjoituksineen löytyy",
+          "de": "Eine zugemauerte Höhle mit Tausenden alten Handschriften wird entdeckt",
+          "da": "En tilmuret hule med tusindvis af gamle håndskrifter findes",
+          "is": "Innsiglaður hellir með þúsundum fornra handrita finnst"
+        }
+      },
       "lat": 40.037222,
       "lon": 94.804167,
       "topics": [
@@ -11124,6 +11589,18 @@
         "fi": "Leshanin jättiläisbuddha",
         "de": "Großer Buddha von Leshan"
       },
+      "event": {
+        "date": "803",
+        "text": {
+          "en": "The giant Buddha is finished after about 90 years",
+          "sv": "Jättebuddhan blir klar efter omkring 90 år",
+          "no": "Den gigantiske Buddhaen står ferdig etter rundt 90 år",
+          "fi": "Jättiläisbuddha valmistuu noin 90 vuoden työn jälkeen",
+          "de": "Der Riesenbuddha wird nach rund 90 Jahren vollendet",
+          "da": "Den gigantiske Buddha står færdig efter omkring 90 år",
+          "is": "Risabúddan er fullgerð eftir um 90 ár"
+        }
+      },
       "lat": 29.546944,
       "lon": 103.76925,
       "topics": [
@@ -11148,6 +11625,18 @@
         "de": "Sakkara",
         "da": "Sakkara",
         "is": "Sakkara"
+      },
+      "event": {
+        "date": "1850",
+        "text": {
+          "en": "Auguste Mariette finds the lost tombs of the sacred bulls",
+          "sv": "Auguste Mariette hittar de heliga tjurarnas försvunna gravar",
+          "no": "Auguste Mariette finner de hellige oksenes tapte graver",
+          "fi": "Auguste Mariette löytää pyhien härkien kadonneet haudat",
+          "de": "Auguste Mariette findet die verschollenen Gräber der heiligen Stiere",
+          "da": "Auguste Mariette finder de hellige tyres forsvundne grave",
+          "is": "Auguste Mariette finnur týndar grafir hinna helgu nauta"
+        }
       },
       "lat": 29.85,
       "lon": 31.233333,
@@ -12574,6 +13063,18 @@
         "fi": "Luxorin temppeli",
         "de": "Luxor-Tempel"
       },
+      "event": {
+        "date": "1831",
+        "text": {
+          "en": "One of the two obelisks is taken down to be shipped to Paris",
+          "sv": "Den ena av de två obeliskerna tas ner för att skeppas till Paris",
+          "no": "Den ene av de to obeliskene tas ned for å fraktes til Paris",
+          "fi": "Toinen obeliskeista puretaan laivattavaksi Pariisiin",
+          "de": "Einer der beiden Obelisken wird für den Transport nach Paris abgebaut",
+          "da": "Den ene af de to obelisker tages ned for at blive sejlet til Paris",
+          "is": "Önnur broddsúlan er tekin niður og send til Parísar"
+        }
+      },
       "lat": 25.7,
       "lon": 32.639167,
       "topics": [
@@ -13271,6 +13772,19 @@
         "de": "Djémila",
         "da": "Djémila"
       },
+      "event": {
+        "date": "97",
+        "circa": true,
+        "text": {
+          "en": "The Romans found the town for retired soldiers",
+          "sv": "Romarna grundar staden för pensionerade soldater",
+          "no": "Romerne grunnlegger byen for pensjonerte soldater",
+          "fi": "Roomalaiset perustavat kaupungin veteraanisotilaille",
+          "de": "Die Römer gründen die Stadt für ausgediente Soldaten",
+          "da": "Romerne grundlægger byen for pensionerede soldater",
+          "is": "Rómverjar stofna bæinn fyrir uppgjafahermenn"
+        }
+      },
       "lat": 36.32056,
       "lon": 5.73667,
       "topics": [
@@ -13296,6 +13810,19 @@
         "de": "Djoser-Pyramide",
         "da": "Djoserpyramiden"
       },
+      "event": {
+        "date": "-2650",
+        "circa": true,
+        "text": {
+          "en": "Egypt's first pyramid is built",
+          "sv": "Egyptens första pyramid byggs",
+          "no": "Egypts første pyramide bygges",
+          "fi": "Egyptin ensimmäinen pyramidi rakennetaan",
+          "de": "Ägyptens erste Pyramide wird gebaut",
+          "da": "Egyptens første pyramide bygges",
+          "is": "Fyrsti pýramídi Egyptalands er reistur"
+        }
+      },
       "lat": 29.871111,
       "lon": 31.216667,
       "topics": [
@@ -13319,6 +13846,18 @@
         "fi": "Trajanuksen pylväs",
         "de": "Trajanssäule",
         "da": "Trajans søjle"
+      },
+      "event": {
+        "date": "113",
+        "text": {
+          "en": "The column is inaugurated to mark the victory over the Dacians",
+          "sv": "Kolonnen invigs till minne av segern över dakerna",
+          "no": "Søylen innvies til minne om seieren over dakerne",
+          "fi": "Pylväs vihitään daakialaisista saadun voiton muistoksi",
+          "de": "Die Säule wird zum Gedenken an den Sieg über die Daker eingeweiht",
+          "da": "Søjlen indvies til minde om sejren over dakerne",
+          "is": "Súlan er vígð til minningar um sigurinn á Dökum"
+        }
       },
       "lat": 41.895833,
       "lon": 12.484167,
@@ -13566,6 +14105,18 @@
         "de": "Bleder See",
         "da": "Bledsøen"
       },
+      "event": {
+        "date": "1004",
+        "text": {
+          "en": "The German king gives Bled to the bishop of Brixen, the first record of it",
+          "sv": "Tyske kungen ger Bled till biskopen av Brixen, första gången orten nämns",
+          "no": "Den tyske kongen gir Bled til biskopen av Brixen, første gang stedet nevnes",
+          "fi": "Saksan kuningas lahjoittaa Bledin Brixenin piispalle, ensimmäinen maininta paikasta",
+          "de": "Der deutsche König schenkt Bled dem Bischof von Brixen, die erste Erwähnung",
+          "da": "Den tyske konge giver Bled til biskoppen af Brixen, første gang stedet nævnes",
+          "is": "Þýski konungurinn gefur biskupnum í Brixen Bled, fyrsta heimild um staðinn"
+        }
+      },
       "lat": 46.364444,
       "lon": 14.094722,
       "topics": [
@@ -13614,6 +14165,18 @@
         "fi": "Hierapolis",
         "de": "Hierapolis",
         "da": "Hierapolis"
+      },
+      "event": {
+        "date": "60",
+        "text": {
+          "en": "An earthquake leaves the city in ruins",
+          "sv": "En jordbävning lägger staden i ruiner",
+          "no": "Et jordskjelv legger byen i ruiner",
+          "fi": "Maanjäristys tuhoaa kaupungin raunioiksi",
+          "de": "Ein Erdbeben legt die Stadt in Trümmer",
+          "da": "Et jordskælv lægger byen i ruiner",
+          "is": "Jarðskjálfti leggur borgina í rúst"
+        }
       },
       "lat": 37.9074,
       "lon": 29.146,
@@ -13927,6 +14490,18 @@
         "de": "Suomenlinna",
         "da": "Suomenlinna"
       },
+      "event": {
+        "date": "1808-05-03",
+        "text": {
+          "en": "The Swedish fortress surrenders to the Russians",
+          "sv": "Den svenska fästningen kapitulerar för ryssarna",
+          "no": "Den svenske festningen overgir seg til russerne",
+          "fi": "Ruotsalainen linnoitus antautuu venäläisille",
+          "de": "Die schwedische Festung kapituliert vor den Russen",
+          "da": "Den svenske fæstning overgiver sig til russerne",
+          "is": "Sænska virkið gefst upp fyrir Rússum"
+        }
+      },
       "lat": 60.143611,
       "lon": 24.984444,
       "topics": [
@@ -13975,6 +14550,19 @@
         "fi": "Cahokia",
         "de": "Cahokia Mounds",
         "da": "Cahokia"
+      },
+      "event": {
+        "date": "1100",
+        "circa": true,
+        "text": {
+          "en": "The largest city north of Mexico is at its height",
+          "sv": "Den största staden norr om Mexiko har sin storhetstid",
+          "no": "Den største byen nord for Mexico har sin storhetstid",
+          "fi": "Meksikon pohjoispuolen suurin kaupunki on kukoistuksessaan",
+          "de": "Die größte Stadt nördlich von Mexiko erlebt ihre Blütezeit",
+          "da": "Den største by nord for Mexico har sin storhedstid",
+          "is": "Stærsta borgin norðan Mexíkó er á blómaskeiði sínu"
+        }
       },
       "lat": 38.653889,
       "lon": -90.064444,
@@ -14540,6 +15128,18 @@
         "fi": "Volubilis",
         "de": "Volubilis",
         "da": "Volubilis"
+      },
+      "event": {
+        "date": "789",
+        "text": {
+          "en": "Idris I arrives and founds Morocco's first Islamic dynasty",
+          "sv": "Idris I kommer hit och grundar Marockos första islamiska dynasti",
+          "no": "Idris I kommer hit og grunnlegger Marokkos første islamske dynasti",
+          "fi": "Idris I saapuu ja perustaa Marokon ensimmäisen islamilaisen dynastian",
+          "de": "Idris I. kommt hierher und gründet Marokkos erste islamische Dynastie",
+          "da": "Idris I kommer hertil og grundlægger Marokkos første islamiske dynasti",
+          "is": "Idris I kemur hingað og stofnar fyrsta íslamska konungsætt Marokkó"
+        }
       },
       "lat": 34.039965,
       "lon": -5.562687,
@@ -15503,6 +16103,18 @@
         "de": "Beni-Hammad-Festung",
         "da": "Al Qal'a i Beni Hammad"
       },
+      "event": {
+        "date": "1007",
+        "text": {
+          "en": "Hammad ibn Buluggin founds the city as his capital",
+          "sv": "Hammad ibn Buluggin grundar staden som sin huvudstad",
+          "no": "Hammad ibn Buluggin grunnlegger byen som sin hovedstad",
+          "fi": "Hammad ibn Buluggin perustaa kaupungin pääkaupungikseen",
+          "de": "Hammad ibn Buluggin gründet die Stadt als seine Hauptstadt",
+          "da": "Hammad ibn Buluggin grundlægger byen som sin hovedstad",
+          "is": "Hammad ibn Buluggin stofnar borgina sem höfuðborg sína"
+        }
+      },
       "lat": 35.813889,
       "lon": 4.793333,
       "topics": [
@@ -15917,6 +16529,18 @@
         "no": "Naqsh-e Rustam",
         "de": "Naqsch-e Rostam"
       },
+      "event": {
+        "date": "-486",
+        "text": {
+          "en": "King Darius the Great is buried in the cliff",
+          "sv": "Kung Dareios den store begravs i klippan",
+          "no": "Kong Dareios den store gravlegges i klippen",
+          "fi": "Kuningas Dareios Suuri haudataan kallioon",
+          "de": "König Dareios der Große wird im Felsen bestattet",
+          "da": "Kong Dareios den Store begraves i klippen",
+          "is": "Daríus mikli konungur er grafinn í klettinum"
+        }
+      },
       "lat": 29.988889,
       "lon": 52.874722,
       "topics": [
@@ -16316,6 +16940,19 @@
         "de": "Ġgantija",
         "da": "Ġgantija"
       },
+      "event": {
+        "date": "-3600",
+        "circa": true,
+        "text": {
+          "en": "One of the world's oldest temples is built",
+          "sv": "Ett av världens äldsta tempel byggs",
+          "no": "Et av verdens eldste templer bygges",
+          "fi": "Yksi maailman vanhimmista temppeleistä rakennetaan",
+          "de": "Einer der ältesten Tempel der Welt wird gebaut",
+          "da": "Et af verdens ældste templer bygges",
+          "is": "Eitt elsta hof í heimi er reist"
+        }
+      },
       "lat": 36.047265,
       "lon": 14.269095,
       "topics": [
@@ -16338,6 +16975,19 @@
         "no": "Dahshur",
         "fi": "Dahshur",
         "de": "Dahschur"
+      },
+      "event": {
+        "date": "-2600",
+        "circa": true,
+        "text": {
+          "en": "Pharaoh Sneferu builds the first smooth-sided pyramid",
+          "sv": "Farao Snofru bygger den första släta pyramiden",
+          "no": "Farao Snofru bygger den første glatte pyramiden",
+          "fi": "Faarao Snofru rakentaa ensimmäisen sileäsivuisen pyramidin",
+          "de": "Pharao Snofru baut die erste glattwandige Pyramide",
+          "da": "Farao Snefru bygger den første glatte pyramide",
+          "is": "Snefru faraó reisir fyrsta slétta pýramídann"
+        }
       },
       "lat": 29.8,
       "lon": 31.233333,
@@ -17146,6 +17796,18 @@
         "fi": "Pariisin vapautus",
         "de": "Befreiung von Paris",
         "da": "Befrielsen af Paris"
+      },
+      "event": {
+        "date": "1944-08-25",
+        "text": {
+          "en": "The German garrison in Paris surrenders",
+          "sv": "Den tyska garnisonen i Paris kapitulerar",
+          "no": "Den tyske garnisonen i Paris kapitulerer",
+          "fi": "Pariisin saksalainen varuskunta antautuu",
+          "de": "Die deutsche Garnison in Paris kapituliert",
+          "da": "Den tyske garnison i Paris kapitulerer",
+          "is": "Þýska setuliðið í París gefst upp"
+        }
       },
       "lat": 48.8735,
       "lon": 2.29642,
@@ -18741,6 +19403,18 @@
         "fi": "Pyramidien taistelu",
         "de": "Schlacht bei den Pyramiden"
       },
+      "event": {
+        "date": "1798-07-21",
+        "text": {
+          "en": "Napoleon defeats the Mamluks in Egypt",
+          "sv": "Napoleon besegrar mamlukerna i Egypten",
+          "no": "Napoleon beseirer mamelukkene i Egypt",
+          "fi": "Napoleon voittaa mamelukit Egyptissä",
+          "de": "Napoleon besiegt die Mamluken in Ägypten",
+          "da": "Napoleon besejrer mamelukkerne i Egypten",
+          "is": "Napóleon sigrar Mamlúka í Egyptalandi"
+        }
+      },
       "lat": 30.083333,
       "lon": 31.2,
       "topics": [
@@ -18785,6 +19459,18 @@
         "sv": "Chotynborgen",
         "fi": "H’otynin linnake",
         "de": "Festung Chotyn"
+      },
+      "event": {
+        "date": "1621",
+        "text": {
+          "en": "Polish-Lithuanian and Cossack forces stop an Ottoman army",
+          "sv": "Polsk-litauiska styrkor och kosacker stoppar en osmansk armé",
+          "no": "Polsk-litauiske styrker og kosakker stanser en osmansk hær",
+          "fi": "Puolalais-liettualaiset joukot ja kasakat pysäyttävät osmanien armeijan",
+          "de": "Polnisch-litauische Truppen und Kosaken stoppen ein osmanisches Heer",
+          "da": "Polsk-litauiske styrker og kosakker standser en osmannisk hær",
+          "is": "Pólsk-litháískar sveitir og kósakkar stöðva her Ósmana"
+        }
       },
       "lat": 48.521944,
       "lon": 26.498333,
@@ -19832,6 +20518,18 @@
         "de": "Festung Hwaseong",
         "da": "Hwaseong-fæstningen"
       },
+      "event": {
+        "date": "1796",
+        "text": {
+          "en": "King Jeongjo's fortress is completed",
+          "sv": "Kung Jeongjos fästning blir klar",
+          "no": "Kong Jeongjos festning står ferdig",
+          "fi": "Kuningas Jeongjon linnoitus valmistuu",
+          "de": "Die Festung von König Jeongjo wird fertiggestellt",
+          "da": "Kong Jeongjos fæstning står færdig",
+          "is": "Virki Jeongjo konungs er fullgert"
+        }
+      },
       "lat": 37.280733,
       "lon": 127.010203,
       "topics": [
@@ -20580,6 +21278,18 @@
         "no": "château d'If",
         "fi": "Ifin linna",
         "de": "Château d’If"
+      },
+      "event": {
+        "date": "1516",
+        "text": {
+          "en": "A rhinoceros on its way to the Pope is landed on the island",
+          "sv": "En noshörning på väg till påven landsätts på ön",
+          "no": "Et neshorn på vei til paven settes i land på øya",
+          "fi": "Matkalla paavin luo oleva sarvikuono tuodaan saarelle",
+          "de": "Ein Nashorn auf dem Weg zum Papst wird auf der Insel an Land gebracht",
+          "da": "Et næsehorn på vej til paven sættes i land på øen",
+          "is": "Nashyrningur á leið til páfa er settur á land á eyjunni"
+        }
       },
       "lat": 43.279861,
       "lon": 5.325139,
@@ -21498,6 +22208,18 @@
         "de": "Festung Hohensalzburg",
         "da": "Festung Hohensalzburg"
       },
+      "event": {
+        "date": "1525",
+        "text": {
+          "en": "Rebels besiege the archbishop in the Peasants' War",
+          "sv": "Upprorsmän belägrar ärkebiskopen under bondekriget",
+          "no": "Opprørere beleirer erkebiskopen under bondekrigen",
+          "fi": "Kapinalliset piirittävät arkkipiispaa talonpoikaissodassa",
+          "de": "Aufständische belagern den Erzbischof im Bauernkrieg",
+          "da": "Oprørere belejrer ærkebiskoppen under bondekrigen",
+          "is": "Uppreisnarmenn sitja um erkibiskupinn í bændastríðinu"
+        }
+      },
       "lat": 47.795,
       "lon": 13.0473,
       "topics": [
@@ -21574,6 +22296,18 @@
         "fi": "Vyšehrad",
         "de": "Vyšehrad",
         "da": "Vyšehrad"
+      },
+      "event": {
+        "date": "1420",
+        "text": {
+          "en": "The Hussites capture and sack the castle",
+          "sv": "Husiterna intar och plundrar borgen",
+          "no": "Husittene inntar og plyndrer borgen",
+          "fi": "Hussilaiset valtaavat ja ryöstävät linnan",
+          "de": "Die Hussiten erobern und plündern die Burg",
+          "da": "Husitterne indtager og plyndrer borgen",
+          "is": "Hússítar taka kastalann og ræna hann"
+        }
       },
       "lat": 50.064427,
       "lon": 14.417644,
@@ -23738,6 +24472,18 @@
         "de": "Festung Akershus",
         "da": "Akershus slot"
       },
+      "event": {
+        "date": "1945-10-24",
+        "text": {
+          "en": "The traitor Vidkun Quisling is executed",
+          "sv": "Landsförrädaren Vidkun Quisling avrättas",
+          "no": "Landssvikeren Vidkun Quisling henrettes",
+          "fi": "Maanpetturi Vidkun Quisling teloitetaan",
+          "de": "Der Landesverräter Vidkun Quisling wird hingerichtet",
+          "da": "Landsforræderen Vidkun Quisling henrettes",
+          "is": "Landráðamaðurinn Vidkun Quisling er tekinn af lífi"
+        }
+      },
       "lat": 59.906606,
       "lon": 10.736248,
       "topics": [
@@ -23809,6 +24555,18 @@
         "no": "Citadellet",
         "fi": "Saladinin linnoitus",
         "de": "Zitadelle von Kairo"
+      },
+      "event": {
+        "date": "1811-03-01",
+        "text": {
+          "en": "Muhammad Ali has the Mamluk leaders massacred",
+          "sv": "Muhammad Ali låter massakrera mamlukernas ledare",
+          "no": "Muhammad Ali lar mamelukkenes ledere massakreres",
+          "fi": "Muhammad Ali surmauttaa mamelukkien johtajat",
+          "de": "Muhammad Ali lässt die Anführer der Mamluken niedermetzeln",
+          "da": "Muhammad Ali lader mamelukkernes ledere massakrere",
+          "is": "Múhameð Alí lætur myrða leiðtoga Mamlúka"
+        }
       },
       "lat": 30.0294,
       "lon": 31.2614,
@@ -24635,6 +25393,18 @@
         "fi": "Doverin linna",
         "de": "Dover Castle",
         "da": "Dover Castle"
+      },
+      "event": {
+        "date": "1940-05",
+        "text": {
+          "en": "The evacuation of Dunkirk is directed from the castle's tunnels",
+          "sv": "Evakueringen av Dunkerque leds från slottets tunnlar",
+          "no": "Evakueringen av Dunkerque ledes fra slottets tunneler",
+          "fi": "Dunkerquen evakuointia johdetaan linnan tunneleista",
+          "de": "Die Evakuierung von Dünkirchen wird aus den Tunneln der Burg geleitet",
+          "da": "Evakueringen af Dunkerque ledes fra slottets tunneler",
+          "is": "Brottflutningnum frá Dunkirk er stjórnað úr göngum kastalans"
+        }
       },
       "lat": 51.128268,
       "lon": 1.323503,
@@ -26505,6 +27275,18 @@
         "de": "Fort Ross",
         "da": "Fort Ross"
       },
+      "event": {
+        "date": "1812",
+        "text": {
+          "en": "Russians found a colony in California",
+          "sv": "Ryssar grundar en koloni i Kalifornien",
+          "no": "Russere grunnlegger en koloni i California",
+          "fi": "Venäläiset perustavat siirtokunnan Kaliforniaan",
+          "de": "Russen gründen eine Kolonie in Kalifornien",
+          "da": "Russere grundlægger en koloni i Californien",
+          "is": "Rússar stofna nýlendu í Kaliforníu"
+        }
+      },
       "lat": 38.514444,
       "lon": -123.243611,
       "topics": [
@@ -28243,6 +29025,18 @@
         "en": "Belgrade Fortress",
         "sv": "Belgrads fästning",
         "de": "Festung von Belgrad"
+      },
+      "event": {
+        "date": "1456-07-22",
+        "text": {
+          "en": "János Hunyadi's army defeats the Ottoman siege",
+          "sv": "János Hunyadis armé slår tillbaka osmanernas belägring",
+          "no": "János Hunyadis hær slår tilbake osmanenes beleiring",
+          "fi": "János Hunyadin armeija murtaa osmanien piirityksen",
+          "de": "Das Heer von János Hunyadi schlägt die osmanische Belagerung zurück",
+          "da": "János Hunyadis hær slår osmannernes belejring tilbage",
+          "is": "Her János Hunyadi hrindir umsátri Ósmana"
+        }
       },
       "lat": 44.8236,
       "lon": 20.4503,
@@ -30161,6 +30955,18 @@
         "en": "Walls of Jerusalem",
         "sv": "Jerusalems stadsmur",
         "de": "Stadtmauer von Jerusalem"
+      },
+      "event": {
+        "date": "1099-07-15",
+        "text": {
+          "en": "The crusaders break through and capture the city",
+          "sv": "Korsfararna tar sig igenom och intar staden",
+          "no": "Korsfarerne bryter gjennom og inntar byen",
+          "fi": "Ristiretkeläiset murtautuvat läpi ja valtaavat kaupungin",
+          "de": "Die Kreuzfahrer brechen durch und erobern die Stadt",
+          "da": "Korsfarerne bryder igennem og indtager byen",
+          "is": "Krossfarar brjótast í gegn og taka borgina"
+        }
       },
       "lat": 31.7747,
       "lon": 35.2278,
@@ -32513,6 +33319,18 @@
         "sv": "Conjunto Monumental de la Alcazaba de Almería",
         "de": "Alcazaba y Murallas del Cerro de San Cristóbal"
       },
+      "event": {
+        "date": "955",
+        "text": {
+          "en": "Caliph Abd ar-Rahman III begins building the citadel",
+          "sv": "Kalifen Abd ar-Rahman III börjar bygga citadellet",
+          "no": "Kalifen Abd ar-Rahman III begynner å bygge citadellet",
+          "fi": "Kalifi Abd ar-Rahman III alkaa rakentaa linnoitusta",
+          "de": "Kalif Abd ar-Rahman III. beginnt mit dem Bau der Zitadelle",
+          "da": "Kaliffen Abd ar-Rahman III begynder at bygge citadellet",
+          "is": "Abd ar-Rahman III kalífi hefur byggingu virkisins"
+        }
+      },
       "lat": 36.841111,
       "lon": -2.471944,
       "topics": [
@@ -33186,6 +34004,19 @@
         "sv": "Burg Hohenwerfen",
         "de": "Festung Hohenwerfen",
         "da": "Burg Hohenwerfen"
+      },
+      "event": {
+        "date": "1077",
+        "circa": true,
+        "text": {
+          "en": "The archbishop of Salzburg builds the castle against King Henry IV",
+          "sv": "Ärkebiskopen av Salzburg bygger borgen till skydd mot kung Henrik IV",
+          "no": "Erkebiskopen av Salzburg bygger borgen til vern mot kong Henrik IV",
+          "fi": "Salzburgin arkkipiispa rakentaa linnan suojaksi kuningas Henrik IV:ttä vastaan",
+          "de": "Der Erzbischof von Salzburg baut die Burg zum Schutz vor König Heinrich IV.",
+          "da": "Ærkebiskoppen af Salzburg bygger borgen til værn mod kong Henrik 4.",
+          "is": "Erkibiskupinn í Salzburg reisir kastalann til varnar gegn Hinriki IV"
+        }
       },
       "lat": 47.48292,
       "lon": 13.18851,
@@ -34495,6 +35326,18 @@
         "da": "Wewelsburg",
         "is": "Wewelsburg"
       },
+      "event": {
+        "date": "1945-03-31",
+        "text": {
+          "en": "The SS blow up and burn their own castle",
+          "sv": "SS spränger och bränner sin egen borg",
+          "no": "SS sprenger og brenner sin egen borg",
+          "fi": "SS räjäyttää ja polttaa oman linnansa",
+          "de": "Die SS sprengt und verbrennt ihre eigene Burg",
+          "da": "SS sprænger og brænder sin egen borg",
+          "is": "SS sprengir og brennir eigin kastala"
+        }
+      },
       "lat": 51.606773,
       "lon": 8.651431,
       "topics": [
@@ -34517,6 +35360,18 @@
         "no": "Ehrenbreitstein",
         "fi": "Ehrenbreitsteinin linnoitus",
         "de": "Festung Ehrenbreitstein"
+      },
+      "event": {
+        "date": "1801",
+        "text": {
+          "en": "The French blow up the fortress before leaving",
+          "sv": "Fransmännen spränger fästningen innan de lämnar den",
+          "no": "Franskmennene sprenger festningen før de forlater den",
+          "fi": "Ranskalaiset räjäyttävät linnoituksen ennen lähtöään",
+          "de": "Die Franzosen sprengen die Festung vor ihrem Abzug",
+          "da": "Franskmændene sprænger fæstningen, før de forlader den",
+          "is": "Frakkar sprengja virkið áður en þeir yfirgefa það"
+        }
       },
       "lat": 50.365,
       "lon": 7.61528,
@@ -35195,6 +36050,18 @@
         "no": "Golubac festning",
         "de": "Festung Golubac"
       },
+      "event": {
+        "date": "1428",
+        "text": {
+          "en": "King Sigismund of Hungary fails to take the fortress from the Ottomans",
+          "sv": "Ungerns kung Sigismund misslyckas med att ta fästningen från osmanerna",
+          "no": "Ungarns konge Sigismund mislykkes i å ta festningen fra osmanene",
+          "fi": "Unkarin kuningas Sigismund ei onnistu valtaamaan linnoitusta osmaneilta",
+          "de": "König Sigismund von Ungarn scheitert daran, den Osmanen die Festung abzunehmen",
+          "da": "Ungarns konge Sigismund får ikke held til at tage fæstningen fra osmannerne",
+          "is": "Sigmundi Ungverjalandskonungi mistekst að ná virkinu af Ósmönum"
+        }
+      },
       "lat": 44.661187,
       "lon": 21.678485,
       "topics": [
@@ -35303,6 +36170,18 @@
         "sv": "Alcazaba",
         "de": "Alcazaba",
         "da": "Alcazaba"
+      },
+      "event": {
+        "date": "1487-08",
+        "text": {
+          "en": "Ferdinand and Isabella capture Málaga after a long siege",
+          "sv": "Ferdinand och Isabella intar Málaga efter en lång belägring",
+          "no": "Ferdinand og Isabella inntar Málaga etter en lang beleiring",
+          "fi": "Ferdinand ja Isabella valtaavat Málagan pitkän piirityksen jälkeen",
+          "de": "Ferdinand und Isabella erobern Málaga nach langer Belagerung",
+          "da": "Ferdinand og Isabella indtager Málaga efter en lang belejring",
+          "is": "Ferdínand og Ísabella taka Málaga eftir langt umsátur"
+        }
       },
       "lat": 36.721181,
       "lon": -4.415746,
@@ -35756,6 +36635,18 @@
         "fi": "Kufsteinin linnoitus",
         "de": "Festung Kufstein"
       },
+      "event": {
+        "date": "1504",
+        "text": {
+          "en": "Emperor Maximilian I besieges and takes the fortress",
+          "sv": "Kejsar Maximilian I belägrar och intar fästningen",
+          "no": "Keiser Maximilian I beleirer og inntar festningen",
+          "fi": "Keisari Maximilian I piirittää ja valtaa linnoituksen",
+          "de": "Kaiser Maximilian I. belagert und erobert die Festung",
+          "da": "Kejser Maximilian 1. belejrer og indtager fæstningen",
+          "is": "Maximilían I keisari sest um virkið og tekur það"
+        }
+      },
       "lat": 47.581222,
       "lon": 12.169139,
       "topics": [
@@ -35929,6 +36820,18 @@
         "en": "Amberd",
         "sv": "Amberd",
         "de": "Amberd"
+      },
+      "event": {
+        "date": "1236",
+        "text": {
+          "en": "The Mongols capture and destroy the fortress",
+          "sv": "Mongolerna intar och förstör fästningen",
+          "no": "Mongolene inntar og ødelegger festningen",
+          "fi": "Mongolit valtaavat ja tuhoavat linnoituksen",
+          "de": "Die Mongolen erobern und zerstören die Festung",
+          "da": "Mongolerne indtager og ødelægger fæstningen",
+          "is": "Mongólar taka virkið og eyðileggja það"
+        }
       },
       "lat": 40.388728,
       "lon": 44.226526,
@@ -36465,6 +37368,18 @@
         "sv": "Petrovaradinfästningen",
         "fi": "Petrovaradinin linnoitus",
         "de": "Petrovaradin"
+      },
+      "event": {
+        "date": "1716-08-05",
+        "text": {
+          "en": "Prince Eugene of Savoy defeats the Ottoman army",
+          "sv": "Prins Eugen av Savojen besegrar den osmanska armén",
+          "no": "Prins Eugen av Savoia beseirer den osmanske hæren",
+          "fi": "Prinssi Eugen Savoijilainen voittaa osmanien armeijan",
+          "de": "Prinz Eugen von Savoyen besiegt das osmanische Heer",
+          "da": "Prins Eugen af Savoyen besejrer den osmanniske hær",
+          "is": "Evgeníus prins af Savoju sigrar her Ósmana"
+        }
       },
       "lat": 45.2525,
       "lon": 19.8625,
@@ -37197,6 +38112,18 @@
         "fi": "Bala Hisar (Kabul)",
         "de": "Bala Hissar"
       },
+      "event": {
+        "date": "1879-09",
+        "text": {
+          "en": "The British envoy is killed, and war breaks out again",
+          "sv": "Den brittiske envoyén dödas och kriget blossar upp igen",
+          "no": "Den britiske utsendingen blir drept, og krigen blusser opp igjen",
+          "fi": "Britannian lähettiläs surmataan ja sota syttyy uudelleen",
+          "de": "Der britische Gesandte wird getötet, der Krieg flammt wieder auf",
+          "da": "Den britiske udsending dræbes, og krigen blusser op igen",
+          "is": "Breski sendimaðurinn er drepinn og stríðið blossar upp á ný"
+        }
+      },
       "lat": 34.505556,
       "lon": 69.191667,
       "topics": [
@@ -37862,6 +38789,18 @@
         "de": "Veste Coburg",
         "da": "Coburg fæstning"
       },
+      "event": {
+        "date": "1530",
+        "text": {
+          "en": "Martin Luther stays in the fortress for almost six months",
+          "sv": "Martin Luther bor på fästningen i nästan ett halvår",
+          "no": "Martin Luther bor på festningen i nesten et halvt år",
+          "fi": "Martti Luther asuu linnoituksessa lähes puoli vuotta",
+          "de": "Martin Luther wohnt fast ein halbes Jahr auf der Veste",
+          "da": "Martin Luther bor på fæstningen i næsten et halvt år",
+          "is": "Marteinn Lúther dvelur í virkinu í nærri hálft ár"
+        }
+      },
       "lat": 50.2639,
       "lon": 10.9814,
       "topics": [
@@ -37905,6 +38844,18 @@
         "de": "Castle Clinton",
         "da": "Castle Clinton"
       },
+      "event": {
+        "date": "1855-08",
+        "text": {
+          "en": "New York's first immigration station opens here",
+          "sv": "New Yorks första immigrantstation öppnar här",
+          "no": "New Yorks første immigrasjonsstasjon åpner her",
+          "fi": "New Yorkin ensimmäinen siirtolaisasema avataan täällä",
+          "de": "New Yorks erste Einwanderungsstation wird hier eröffnet",
+          "da": "New Yorks første immigrationsstation åbner her",
+          "is": "Fyrsta innflytjendastöð New York opnar hér"
+        }
+      },
       "lat": 40.70348,
       "lon": -74.01681,
       "topics": [
@@ -37925,6 +38876,18 @@
         "en": "St. Nicholas Fortress",
         "sv": "Sankt Niklas fästning",
         "de": "Festung St. Nikolaus"
+      },
+      "event": {
+        "date": "1540",
+        "text": {
+          "en": "Venice starts building the fortress against the Ottomans",
+          "sv": "Venedig börjar bygga fästningen mot osmanerna",
+          "no": "Venezia begynner å bygge festningen mot osmanene",
+          "fi": "Venetsia alkaa rakentaa linnoitusta osmaneja vastaan",
+          "de": "Venedig beginnt mit dem Bau der Festung gegen die Osmanen",
+          "da": "Venedig begynder at bygge fæstningen mod osmannerne",
+          "is": "Feneyingar hefja byggingu virkisins gegn Ósmönum"
+        }
       },
       "lat": 43.72161,
       "lon": 15.85453,
@@ -37950,6 +38913,18 @@
         "de": "Festung Schlüsselburg",
         "da": "Sjlisselburgs (Nöteborgs) historie"
       },
+      "event": {
+        "date": "1702",
+        "text": {
+          "en": "Tsar Peter the Great takes the fortress from Sweden",
+          "sv": "Tsar Peter den store tar fästningen från Sverige",
+          "no": "Tsar Peter den store tar festningen fra Sverige",
+          "fi": "Tsaari Pietari Suuri valtaa linnoituksen Ruotsilta",
+          "de": "Zar Peter der Große nimmt Schweden die Festung ab",
+          "da": "Zar Peter den Store tager fæstningen fra Sverige",
+          "is": "Pétur mikli keisari tekur virkið af Svíum"
+        }
+      },
       "lat": 59.953829,
       "lon": 31.038866,
       "topics": [
@@ -37970,6 +38945,18 @@
         "en": "Lovrijenac",
         "sv": "Lovrijenac",
         "de": "Festung Lovrijenac"
+      },
+      "event": {
+        "date": "1301",
+        "text": {
+          "en": "The fort is mentioned in writing for the first time",
+          "sv": "Fästningen nämns i skrift för första gången",
+          "no": "Festningen nevnes skriftlig for første gang",
+          "fi": "Linnoitus mainitaan kirjallisesti ensimmäisen kerran",
+          "de": "Die Festung wird zum ersten Mal schriftlich erwähnt",
+          "da": "Fæstningen nævnes på skrift for første gang",
+          "is": "Virkisins er getið í heimildum í fyrsta sinn"
+        }
       },
       "lat": 42.640731,
       "lon": 18.104412,
@@ -39321,6 +40308,18 @@
         "sv": "Slottet i Gjirokastra",
         "de": "Burg von Gjirokastra"
       },
+      "event": {
+        "date": "1811",
+        "text": {
+          "en": "The town comes under the powerful Ali Pasha, who later enlarges the castle",
+          "sv": "Staden hamnar under den mäktige Ali Pascha, som senare bygger ut slottet",
+          "no": "Byen kommer under den mektige Ali Pasja, som senere bygger ut slottet",
+          "fi": "Kaupunki joutuu mahtavan Ali Paššan valtaan, ja hän laajentaa myöhemmin linnaa",
+          "de": "Die Stadt fällt an den mächtigen Ali Pascha, der die Burg später ausbaut",
+          "da": "Byen kommer under den mægtige Ali Pasha, som senere udbygger slottet",
+          "is": "Bærinn fellur undir hinn volduga Ali Pasha sem síðar stækkar kastalann"
+        }
+      },
       "lat": 40.074,
       "lon": 20.141,
       "topics": [
@@ -39344,6 +40343,18 @@
         "fi": "Vaxholmin linnoitus",
         "de": "Festung Vaxholm",
         "da": "Vaxholms fæstning"
+      },
+      "event": {
+        "date": "1612",
+        "text": {
+          "en": "An attack by the Danish fleet is beaten back",
+          "sv": "Ett anfall av den danska flottan slås tillbaka",
+          "no": "Et angrep fra den danske flåten slås tilbake",
+          "fi": "Tanskan laivaston hyökkäys torjutaan",
+          "de": "Ein Angriff der dänischen Flotte wird abgewehrt",
+          "da": "Et angreb fra den danske flåde slås tilbage",
+          "is": "Árás danska flotans er hrundið"
+        }
       },
       "lat": 59.403056,
       "lon": 18.359722,
@@ -40029,6 +41040,18 @@
         "fi": "Bohusin linnoitus",
         "de": "Festung Bohus",
         "da": "Bohus fæstning"
+      },
+      "event": {
+        "date": "1678",
+        "text": {
+          "en": "The Swedish garrison withstands a Norwegian siege",
+          "sv": "Den svenska garnisonen står emot en norsk belägring",
+          "no": "Den svenske garnisonen står imot en norsk beleiring",
+          "fi": "Ruotsalainen varuskunta kestää norjalaisten piirityksen",
+          "de": "Die schwedische Garnison hält einer norwegischen Belagerung stand",
+          "da": "Den svenske garnison modstår en norsk belejring",
+          "is": "Sænska setuliðið stenst umsátur Norðmanna"
+        }
       },
       "lat": 57.861944,
       "lon": 11.999444,
@@ -44322,6 +45345,18 @@
         "de": "Festung Carlsten",
         "da": "Carlstens fæstning"
       },
+      "event": {
+        "date": "1719-07",
+        "text": {
+          "en": "Tordenskjold captures the fortress from the Swedes",
+          "sv": "Tordenskjold tar fästningen från svenskarna",
+          "no": "Tordenskiold tar festningen fra svenskene",
+          "fi": "Tordenskjold valtaa linnoituksen ruotsalaisilta",
+          "de": "Tordenskjold nimmt den Schweden die Festung ab",
+          "da": "Tordenskjold tager fæstningen fra svenskerne",
+          "is": "Tordenskjold tekur virkið af Svíum"
+        }
+      },
       "lat": 57.886111,
       "lon": 11.578333,
       "topics": [
@@ -44344,6 +45379,18 @@
         "en": "Fort Saint-Jean",
         "sv": "Fort Saint-Jean",
         "de": "Fort Saint-Jean"
+      },
+      "event": {
+        "date": "1660",
+        "text": {
+          "en": "Louis XIV builds the fort to control rebellious Marseille",
+          "sv": "Ludvig XIV bygger fortet för att kontrollera det upproriska Marseille",
+          "no": "Ludvig XIV bygger fortet for å kontrollere det opprørske Marseille",
+          "fi": "Ludvig XIV rakentaa linnakkeen kapinallisen Marseillen valvomiseksi",
+          "de": "Ludwig XIV. baut das Fort, um das rebellische Marseille zu kontrollieren",
+          "da": "Ludvig 14. bygger fortet for at kontrollere det oprørske Marseille",
+          "is": "Loðvík XIV reisir virkið til að hafa stjórn á uppreisnargjarnri Marseille"
+        }
       },
       "lat": 43.29472,
       "lon": 5.3625,
@@ -45033,6 +46080,18 @@
         "de": "Dartmouth Castle",
         "da": "Dartmouth Castle"
       },
+      "event": {
+        "date": "1388",
+        "text": {
+          "en": "The mayor and privateer John Hawley gets leave to fortify the harbour",
+          "sv": "Borgmästaren och kaparen John Hawley får tillstånd att befästa hamnen",
+          "no": "Borgermesteren og kaperen John Hawley får tillatelse til å befeste havnen",
+          "fi": "Pormestari ja kaappari John Hawley saa luvan linnoittaa sataman",
+          "de": "Bürgermeister und Freibeuter John Hawley darf den Hafen befestigen",
+          "da": "Borgmesteren og kaperen John Hawley får lov til at befæste havnen",
+          "is": "John Hawley, borgarstjóri og sjóræningi, fær leyfi til að víggirða höfnina"
+        }
+      },
       "lat": 50.34232,
       "lon": -3.56593,
       "topics": [
@@ -45098,6 +46157,18 @@
         "no": "Wanpingfortet",
         "de": "Wanping-Festung"
       },
+      "event": {
+        "date": "1937-07-07",
+        "text": {
+          "en": "Shots at the Marco Polo Bridge start the war between Japan and China",
+          "sv": "Skottlossning vid Marco Polo-bron startar kriget mellan Japan och Kina",
+          "no": "Skudd ved Marco Polo-broen starter krigen mellom Japan og Kina",
+          "fi": "Laukaukset Marco Polon sillalla aloittavat Japanin ja Kiinan sodan",
+          "de": "Schüsse an der Marco-Polo-Brücke lösen den Krieg zwischen Japan und China aus",
+          "da": "Skud ved Marco Polo-broen starter krigen mellem Japan og Kina",
+          "is": "Skothríð við Marco Polo-brúna hleypir af stað stríði Japans og Kína"
+        }
+      },
       "lat": 39.85,
       "lon": 116.22,
       "topics": [
@@ -45120,6 +46191,18 @@
         "no": "Walmer Castle",
         "de": "Walmer Castle",
         "da": "Walmer Castle"
+      },
+      "event": {
+        "date": "1852-09-14",
+        "text": {
+          "en": "The Duke of Wellington dies in the castle",
+          "sv": "Hertigen av Wellington dör på slottet",
+          "no": "Hertugen av Wellington dør på slottet",
+          "fi": "Wellingtonin herttua kuolee linnassa",
+          "de": "Der Herzog von Wellington stirbt in der Burg",
+          "da": "Hertugen af Wellington dør på slottet",
+          "is": "Hertoginn af Wellington deyr í kastalanum"
+        }
       },
       "lat": 51.2006,
       "lon": 1.40201,
@@ -45163,6 +46246,18 @@
       "names": {
         "en": "Vršac Castle",
         "sv": "Vršac slott"
+      },
+      "event": {
+        "date": "1552",
+        "text": {
+          "en": "The Ottomans conquer the fortress",
+          "sv": "Osmanerna erövrar fästningen",
+          "no": "Osmanene erobrer festningen",
+          "fi": "Osmanit valloittavat linnoituksen",
+          "de": "Die Osmanen erobern die Festung",
+          "da": "Osmannerne erobrer fæstningen",
+          "is": "Ósmanar leggja virkið undir sig"
+        }
       },
       "lat": 45.122912,
       "lon": 21.325407,
@@ -46121,6 +47216,18 @@
         "de": "Fort Matanzas National Monument",
         "da": "Fort Matanzas National Monument"
       },
+      "event": {
+        "date": "1565",
+        "text": {
+          "en": "The Spanish kill hundreds of shipwrecked French Huguenots",
+          "sv": "Spanjorerna dödar hundratals skeppsbrutna franska hugenotter",
+          "no": "Spanjolene dreper hundrevis av skipbrudne franske hugenotter",
+          "fi": "Espanjalaiset surmaavat satoja haaksirikkoutuneita ranskalaisia hugenotteja",
+          "de": "Die Spanier töten Hunderte schiffbrüchige französische Hugenotten",
+          "da": "Spanierne dræber hundredvis af skibbrudne franske huguenotter",
+          "is": "Spánverjar drepa hundruð skipreika franskra húgenotta"
+        }
+      },
       "lat": 29.715278,
       "lon": -81.239167,
       "topics": [
@@ -46142,6 +47249,18 @@
         "sv": "Fort Pulaski nationalmonument",
         "de": "Fort Pulaski",
         "da": "Fort Pulaski"
+      },
+      "event": {
+        "date": "1862-04-11",
+        "text": {
+          "en": "The fort falls when new rifled cannon break through its walls",
+          "sv": "Fortet faller när nya räfflade kanoner skjuter sönder murarna",
+          "no": "Fortet faller når nye riflede kanoner skyter i stykker murene",
+          "fi": "Linnake antautuu, kun uudet rihlatut tykit murtavat sen muurit",
+          "de": "Das Fort fällt, als neue gezogene Kanonen seine Mauern durchbrechen",
+          "da": "Fortet falder, da nye riflede kanoner skyder murene i stykker",
+          "is": "Virkið fellur þegar nýjar riffluðar fallbyssur brjóta múrana"
+        }
       },
       "lat": 32.02708,
       "lon": -80.890487,
@@ -46188,6 +47307,18 @@
         "sv": "Bourtanges fästning",
         "fi": "Bourtangen linnoitus",
         "de": "Festung Bourtange"
+      },
+      "event": {
+        "date": "1593",
+        "text": {
+          "en": "The star-shaped fortress is completed during the war against Spain",
+          "sv": "Den stjärnformade fästningen blir klar under kriget mot Spanien",
+          "no": "Den stjerneformede festningen står ferdig under krigen mot Spania",
+          "fi": "Tähdenmuotoinen linnoitus valmistuu Espanjan vastaisen sodan aikana",
+          "de": "Die sternförmige Festung wird im Krieg gegen Spanien fertiggestellt",
+          "da": "Den stjerneformede fæstning står færdig under krigen mod Spanien",
+          "is": "Stjörnulaga virkið er fullgert í stríðinu gegn Spáni"
+        }
       },
       "lat": 53.006,
       "lon": 7.192,
@@ -47153,6 +48284,18 @@
         "sv": "Brownsea Castle",
         "de": "Brownsea Castle"
       },
+      "event": {
+        "date": "1907-08-01",
+        "text": {
+          "en": "Baden-Powell holds the first Scout camp on the island",
+          "sv": "Baden-Powell håller det första scoutlägret på ön",
+          "no": "Baden-Powell holder den første speiderleiren på øya",
+          "fi": "Baden-Powell pitää saarella ensimmäisen partioleirin",
+          "de": "Baden-Powell veranstaltet auf der Insel das erste Pfadfinderlager",
+          "da": "Baden-Powell holder den første spejderlejr på øen",
+          "is": "Baden-Powell heldur fyrsta skátamótið á eyjunni"
+        }
+      },
       "lat": 50.6883,
       "lon": -1.95826,
       "topics": [
@@ -47177,6 +48320,18 @@
         "de": "Castillo de San Marcos",
         "da": "Castillo de San Marcos",
         "is": "Castillo de San Marcos"
+      },
+      "event": {
+        "date": "1702",
+        "text": {
+          "en": "The Spanish fort withstands an English siege",
+          "sv": "Det spanska fortet står emot en engelsk belägring",
+          "no": "Det spanske fortet står imot en engelsk beleiring",
+          "fi": "Espanjalaislinnake kestää englantilaisten piirityksen",
+          "de": "Das spanische Fort hält einer englischen Belagerung stand",
+          "da": "Det spanske fort modstår en engelsk belejring",
+          "is": "Spænska virkið stenst umsátur Englendinga"
+        }
       },
       "lat": 29.897778,
       "lon": -81.311389,
@@ -47218,6 +48373,18 @@
         "sv": "Runda tornet",
         "fi": "Pyöreä torni"
       },
+      "event": {
+        "date": "1550",
+        "text": {
+          "en": "The tower is completed on the orders of King Gustav Vasa",
+          "sv": "Tornet blir klart på order av Gustav Vasa",
+          "no": "Tårnet står ferdig på ordre fra Gustav Vasa",
+          "fi": "Torni valmistuu Kustaa Vaasan käskystä",
+          "de": "Der Turm wird auf Befehl von Gustav Wasa fertiggestellt",
+          "da": "Tårnet står færdigt på ordre fra Gustav Vasa",
+          "is": "Turninn er fullgerður að skipun Gústafs Vasa"
+        }
+      },
       "lat": 60.712969,
       "lon": 28.73729,
       "topics": [
@@ -47238,6 +48405,18 @@
         "en": "Castillo de San Felipe",
         "sv": "Castillo de San Felipe",
         "de": "Castillo de San Felipe"
+      },
+      "event": {
+        "date": "1878",
+        "text": {
+          "en": "The fort is disarmed and handed over to the town",
+          "sv": "Fortet avväpnas och lämnas över till staden",
+          "no": "Fortet avvæpnes og overlates til byen",
+          "fi": "Linnake riisutaan aseista ja luovutetaan kaupungille",
+          "de": "Das Fort wird entwaffnet und der Stadt übergeben",
+          "da": "Fortet afvæbnes og overdrages til byen",
+          "is": "Virkið er afvopnað og afhent bænum"
+        }
       },
       "lat": 28.414444,
       "lon": -16.558611,
@@ -48575,6 +49754,18 @@
         "fi": "Prince of Wales Fort",
         "de": "Fort Prince of Wales"
       },
+      "event": {
+        "date": "1782-08",
+        "text": {
+          "en": "The British fort surrenders to the French without a shot",
+          "sv": "Det brittiska fortet kapitulerar för fransmännen utan ett enda skott",
+          "no": "Det britiske fortet overgir seg til franskmennene uten et skudd",
+          "fi": "Brittiläinen linnake antautuu ranskalaisille laukaustakaan ampumatta",
+          "de": "Das britische Fort ergibt sich den Franzosen ohne einen Schuss",
+          "da": "Det britiske fort overgiver sig til franskmændene uden et skud",
+          "is": "Breska virkið gefst upp fyrir Frökkum án þess að skoti sé hleypt af"
+        }
+      },
       "lat": 58.797149,
       "lon": -94.213289,
       "topics": [
@@ -49729,6 +50920,18 @@
         "no": "Fort Michilimackinac",
         "de": "Fort Michilimackinac"
       },
+      "event": {
+        "date": "1763-06",
+        "text": {
+          "en": "Ojibwe warriors use a ball game as a ruse to capture the fort",
+          "sv": "Ojibwekrigare intar fortet med ett bollspel som list",
+          "no": "Ojibwe-krigere inntar fortet med et ballspill som list",
+          "fi": "Ojibwe-soturit valtaavat linnakkeen pallopelin varjolla",
+          "de": "Ojibwe-Krieger erobern das Fort mit einem Ballspiel als List",
+          "da": "Ojibwe-krigere indtager fortet med et boldspil som list",
+          "is": "Ojibwe-stríðsmenn taka virkið með boltaleik sem bragð"
+        }
+      },
       "lat": 45.786667,
       "lon": -84.735978,
       "topics": [
@@ -49769,6 +50972,18 @@
         "fi": "Calshotin linna",
         "de": "Calshot Castle",
         "da": "Calshot Castle"
+      },
+      "event": {
+        "date": "1931-09-13",
+        "text": {
+          "en": "Britain wins the Schneider Trophy air race for good",
+          "sv": "Storbritannien vinner flygtävlingen Schneider Trophy för alltid",
+          "no": "Storbritannia vinner flykonkurransen Schneider Trophy for godt",
+          "fi": "Britannia voittaa Schneider Trophy -lentokilpailun pysyvästi",
+          "de": "Großbritannien gewinnt das Luftrennen um die Schneider-Trophäe endgültig",
+          "da": "Storbritannien vinder flyvekonkurrencen Schneider Trophy for altid",
+          "is": "Bretland vinnur flugkeppnina um Schneider-bikarinn til eignar"
+        }
       },
       "lat": 50.8199,
       "lon": -1.30743,

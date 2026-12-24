@@ -36,6 +36,17 @@ Every change is a pull request to `main`. CI checks it, and it is squash-merged.
      `afrika`, `amerika`, `oceanien`), its country topics (`sverige`, `norden`) and any
      themes. Do not list `hela-varlden`; it contains every place.
    - `author`, `license`, `licenseUrl` and `sourceUrl` come from the photo's Commons page.
+   - A place in the topic `historia` also needs an `event`: what happened there and when.
+     The game shows it with the answer. `date` is `YYYY-MM-DD`, `YYYY-MM` or only the year,
+     with a minus sign for BC (`"-2560"`); add `"circa": true` when it is approximate. `text`
+     is one short sentence (at most 90 characters) in all seven languages:
+
+     ```json
+     "event": {
+       "date": "1989-11-09",
+       "text": { "en": "The Berlin Wall opens after 28 years", "sv": "Berlinmuren öppnas efter 28 år", "...": "..." }
+     }
+     ```
 4. **Check it**: `npm run validate` and `npm test`.
 
 ## Add a topic
