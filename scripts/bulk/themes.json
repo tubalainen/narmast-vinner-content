@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.20.7",
+  "contentVersion": "2026.12.25",
   "names": {
     "berg": "Berg och toppar",
     "huvudstader": "Huvudstäder",
@@ -145,19 +145,6 @@
       ]
     },
     {
-      "id": "kyrkor",
-      "classes": [
-        "Q2977",
-        "Q16970",
-        "Q56242215",
-        "Q120560"
-      ],
-      "minSitelinks": 12,
-      "topics": [
-        "byggnader"
-      ]
-    },
-    {
       "id": "tempel",
       "classes": [
         "Q32815",
@@ -166,17 +153,6 @@
         "Q845945",
         "Q44539",
         "Q697295"
-      ],
-      "topics": [
-        "byggnader"
-      ]
-    },
-    {
-      "id": "kloster",
-      "classes": [
-        "Q44613",
-        "Q160742",
-        "Q2750108"
       ],
       "topics": [
         "byggnader"
@@ -280,7 +256,7 @@
       "topics": [
         "varmland"
       ],
-      "excludeLabel": "(kyrka|kapell)$"
+      "excludeLabel": "(kyrka|kyrkan|kapell|socken|församling)$"
     },
     {
       "id": "unesco",
@@ -326,7 +302,7 @@
       "topics": [
         "stockholm"
       ],
-      "excludeLabel": "(kyrka|kapell)$|tunnelbanestation",
+      "excludeLabel": "(kyrka|kyrkan|kapell|socken|församling)$|tunnelbanestation",
       "exclude": [
         "Attentatet i Stockholm 2017",
         "Filmstaden",
@@ -362,7 +338,7 @@
         "Ånnaboda",
         "Örebro universitet"
       ],
-      "excludeLabel": "(kyrka|kapell)$"
+      "excludeLabel": "(kyrka|kyrkan|kapell|socken|församling)$"
     },
     {
       "id": "narke-q504988",
@@ -384,7 +360,7 @@
         "Ånnaboda",
         "Örebro universitet"
       ],
-      "excludeLabel": "(kyrka|kapell)$"
+      "excludeLabel": "(kyrka|kyrkan|kapell|socken|församling)$"
     },
     {
       "id": "narke-q508180",
@@ -406,7 +382,7 @@
         "Ånnaboda",
         "Örebro universitet"
       ],
-      "excludeLabel": "(kyrka|kapell)$"
+      "excludeLabel": "(kyrka|kyrkan|kapell|socken|församling)$"
     },
     {
       "id": "narke-q509501",
@@ -428,7 +404,7 @@
         "Ånnaboda",
         "Örebro universitet"
       ],
-      "excludeLabel": "(kyrka|kapell)$"
+      "excludeLabel": "(kyrka|kyrkan|kapell|socken|församling)$"
     },
     {
       "id": "narke-q515326",
@@ -450,7 +426,7 @@
         "Ånnaboda",
         "Örebro universitet"
       ],
-      "excludeLabel": "(kyrka|kapell)$"
+      "excludeLabel": "(kyrka|kyrkan|kapell|socken|församling)$"
     },
     {
       "id": "narke-q515282",
@@ -472,7 +448,7 @@
         "Ånnaboda",
         "Örebro universitet"
       ],
-      "excludeLabel": "(kyrka|kapell)$"
+      "excludeLabel": "(kyrka|kyrkan|kapell|socken|församling)$"
     },
     {
       "id": "svenska-slott",
