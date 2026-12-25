@@ -888,12 +888,12 @@
   "is": "Gion (Kýótó)"
  },
  "sola-i-karlstad": {
-  "en": "The sun of Karlstad",
-  "no": "Sola i Karlstad",
-  "da": "Solen i Karlstad",
-  "de": "Die Sonne von Karlstad",
-  "fi": "Karlstadin aurinko",
-  "is": "Sólin í Karlstad"
+  "en": "The Sola statue in Karlstad",
+  "no": "Sola-statuen i Karlstad",
+  "fi": "Sola-patsas Karlstadissa",
+  "de": "Sola-Statue in Karlstad",
+  "da": "Sola-statuen i Karlstad",
+  "is": "Sola-styttan í Karlstad"
  },
  "marbacka": {
   "en": "Mårbacka (Selma Lagerlöf)",
@@ -3094,7 +3094,12 @@
   "en": "Åmmelången"
  },
  "norra-vatterns-skargard": {
-  "en": "Norra Vätterns skärgård"
+  "en": "Northern Vättern archipelago",
+  "no": "Nordre Vätterns skjærgård",
+  "fi": "Pohjois-Vätternin saaristo",
+  "de": "Schären im nördlichen Vättern",
+  "da": "Nordlige Vätterns skærgård",
+  "is": "Skerjagarðurinn í norðurhluta Vättern"
  },
  "disponentvillan-kumla-kommun": {
   "en": "Disponentvillan, Kumla kommun"
@@ -4569,5 +4574,501 @@
  },
  "stella": {
   "en": "Stella (Tunis)"
+ },
+ "fagelmannen-arvika": {
+  "en": "The Bird Man (Arvika)",
+  "no": "Fuglemannen (Arvika)",
+  "fi": "Lintumies (Arvika)",
+  "de": "Der Vogelmann (Arvika)",
+  "da": "Fuglemanden (Arvika)",
+  "is": "Fuglamaðurinn (Arvika)"
+ },
+ "rottnerosparken": {
+  "en": "Rottneros Park",
+  "no": "Rottneros park",
+  "fi": "Rottnerosin puisto",
+  "de": "Rottneros-Park",
+  "da": "Rottneros Park",
+  "is": "Rottneros-garðurinn"
+ },
+ "rackstadmuseet-arvika": {
+  "en": "Rackstad Museum (Arvika)",
+  "no": "Rackstadmuseet (Arvika)",
+  "fi": "Rackstad-museo (Arvika)",
+  "de": "Rackstad-Museum (Arvika)",
+  "da": "Rackstadmuseet (Arvika)",
+  "is": "Rackstad-safnið (Arvika)"
+ },
+ "sandgrund-lars-lerin-karlstad": {
+  "en": "Sandgrund Lars Lerin (Karlstad)",
+  "no": "Sandgrund Lars Lerin (Karlstad)",
+  "fi": "Sandgrund Lars Lerin (Karlstad)",
+  "de": "Sandgrund Lars Lerin (Karlstad)",
+  "da": "Sandgrund Lars Lerin (Karlstad)",
+  "is": "Sandgrund Lars Lerin (Karlstad)"
+ },
+ "glaskogen": {
+  "en": "Glaskogen nature reserve",
+  "no": "Glaskogen naturreservat",
+  "fi": "Glaskogenin luonnonsuojelualue",
+  "de": "Naturreservat Glaskogen",
+  "da": "Glaskogen naturreservat",
+  "is": "Glaskogen-friðlandið"
+ },
+ "arjangstrollet": {
+  "en": "The Årjäng Troll",
+  "no": "Årjängtrollet",
+  "fi": "Årjängin peikko",
+  "de": "Der Troll von Årjäng",
+  "da": "Årjängtrolden",
+  "is": "Tröllið í Årjäng"
+ },
+ "morokulien": {
+  "en": "Morokulien",
+  "no": "Morokulien",
+  "fi": "Morokulien",
+  "de": "Morokulien",
+  "da": "Morokulien",
+  "is": "Morokulien"
+ },
+ "branas-skidanlaggning": {
+  "en": "Branäs ski resort",
+  "no": "Branäs skianlegg",
+  "fi": "Branäsin hiihtokeskus",
+  "de": "Skigebiet Branäs",
+  "da": "Branäs skisportssted",
+  "is": "Skíðasvæðið Branäs"
+ },
+ "ostra-bron-karlstad": {
+  "en": "East Bridge (Karlstad)",
+  "no": "Østre bro (Karlstad)",
+  "fi": "Itäsilta (Karlstad)",
+  "de": "Ostbrücke (Karlstad)",
+  "da": "Østre Bro (Karlstad)",
+  "is": "Austurbrúin (Karlstad)"
+ },
+ "karlstads-radhus": {
+  "en": "Karlstad City Hall",
+  "no": "Karlstad rådhus",
+  "fi": "Karlstadin raatihuone",
+  "de": "Rathaus von Karlstad",
+  "da": "Karlstad Rådhus",
+  "is": "Ráðhúsið í Karlstad"
+ },
+ "fredsmonumentet-i-karlstad": {
+  "en": "The Peace Monument in Karlstad",
+  "no": "Fredsmonumentet i Karlstad",
+  "fi": "Karlstadin rauhanpatsas",
+  "de": "Friedensdenkmal in Karlstad",
+  "da": "Fredsmonumentet i Karlstad",
+  "is": "Friðarminnismerkið í Karlstad"
+ },
+ "stadshotellet-i-karlstad": {
+  "en": "Stadshotellet hotel in Karlstad",
+  "no": "Stadshotellet i Karlstad",
+  "fi": "Karlstadin kaupunginhotelli",
+  "de": "Stadshotellet in Karlstad",
+  "da": "Stadshotellet i Karlstad",
+  "is": "Stadshotellet í Karlstad"
+ },
+ "pramkanalen-karlstad": {
+  "en": "The Barge Canal (Karlstad)",
+  "no": "Lekterkanalen (Karlstad)",
+  "fi": "Proomukanava (Karlstad)",
+  "de": "Der Prahmkanal (Karlstad)",
+  "da": "Pramkanalen (Karlstad)",
+  "is": "Prammaskurðurinn (Karlstad)"
+ },
+ "gustaf-froding-statyn-i-karlstad": {
+  "en": "Gustaf Fröding statue in Karlstad",
+  "no": "Gustaf Fröding-statuen i Karlstad",
+  "fi": "Gustaf Frödingin patsas Karlstadissa",
+  "de": "Gustaf-Fröding-Statue in Karlstad",
+  "da": "Gustaf Fröding-statuen i Karlstad",
+  "is": "Styttan af Gustaf Fröding í Karlstad"
+ },
+ "brigadmuseum-karlstad": {
+  "en": "Brigade Museum (Karlstad)",
+  "no": "Brigademuseet (Karlstad)",
+  "fi": "Prikaatimuseo (Karlstad)",
+  "de": "Brigademuseum (Karlstad)",
+  "da": "Brigademuseet (Karlstad)",
+  "is": "Herdeildarsafnið (Karlstad)"
+ },
+ "angfartyget-polstjarnan-karlstad": {
+  "en": "Steamship Polstjärnan (Karlstad)",
+  "no": "Dampskipet Polstjärnan (Karlstad)",
+  "fi": "Höyrylaiva Polstjärnan (Karlstad)",
+  "de": "Dampfschiff Polstjärnan (Karlstad)",
+  "da": "Dampskibet Polstjärnan (Karlstad)",
+  "is": "Gufuskipið Polstjärnan (Karlstad)"
+ },
+ "hammaro-skage-fyr": {
+  "en": "Hammarö Skage lighthouse",
+  "no": "Hammarö Skage fyr",
+  "fi": "Hammarö Skagen majakka",
+  "de": "Leuchtturm Hammarö Skage",
+  "da": "Hammarö Skage Fyr",
+  "is": "Vitinn Hammarö Skage"
+ },
+ "hammaro-kyrka": {
+  "en": "Hammarö Church",
+  "no": "Hammarö kirke",
+  "fi": "Hammarön kirkko",
+  "de": "Kirche von Hammarö",
+  "da": "Hammarö Kirke",
+  "is": "Hammarö-kirkja"
+ },
+ "brattforshedens-krigsflygfalt": {
+  "en": "Brattforsheden wartime airfield",
+  "no": "Brattforshedens krigsflyplass",
+  "fi": "Brattforshedenin sotalentokenttä",
+  "de": "Kriegsflugplatz Brattforsheden",
+  "da": "Brattforshedens krigsflyveplads",
+  "is": "Stríðsflugvöllurinn Brattforsheden"
+ },
+ "sveafallen-degerfors": {
+  "en": "Sveafallen (Degerfors)",
+  "no": "Sveafallen (Degerfors)",
+  "fi": "Sveafallen (Degerfors)",
+  "de": "Sveafallen (Degerfors)",
+  "da": "Sveafallen (Degerfors)",
+  "is": "Sveafallen (Degerfors)"
+ },
+ "bjorkborns-herrgard-alfred-nobel": {
+  "en": "Björkborn Manor (Alfred Nobel)",
+  "no": "Björkborn herregård (Alfred Nobel)",
+  "fi": "Björkbornin kartano (Alfred Nobel)",
+  "de": "Gutshof Björkborn (Alfred Nobel)",
+  "da": "Björkborn Herregård (Alfred Nobel)",
+  "is": "Herragarðurinn Björkborn (Alfred Nobel)"
+ },
+ "gellerasen-karlskoga-motorstadion": {
+  "en": "Gelleråsen racing circuit (Karlskoga)",
+  "no": "Gelleråsen motorbane (Karlskoga)",
+  "fi": "Gelleråsenin moottorirata (Karlskoga)",
+  "de": "Rennstrecke Gelleråsen (Karlskoga)",
+  "da": "Gelleråsen motorbane (Karlskoga)",
+  "is": "Kappakstursbrautin Gelleråsen (Karlskoga)"
+ },
+ "varmlands-saby-herrgard": {
+  "en": "Värmlands Säby Manor",
+  "no": "Värmlands Säby herregård",
+  "fi": "Värmlands Säbyn kartano",
+  "de": "Gutshof Värmlands Säby",
+  "da": "Värmlands Säby Herregård",
+  "is": "Herragarðurinn Värmlands Säby"
+ },
+ "langelanda-tingshus": {
+  "en": "Långelanda court house",
+  "no": "Långelanda tinghus",
+  "fi": "Långelandan käräjätalo",
+  "de": "Gerichtshaus Långelanda",
+  "da": "Långelanda tinghus",
+  "is": "Þinghúsið í Långelanda"
+ },
+ "finnskogajatten-holjes": {
+  "en": "The Finnskoga Giant (Höljes)",
+  "no": "Finnskogkjempen (Höljes)",
+  "fi": "Finnskogan jättiläinen (Höljes)",
+  "de": "Der Riese von Finnskoga (Höljes)",
+  "da": "Finnskogakæmpen (Höljes)",
+  "is": "Finnskoga-risinn (Höljes)"
+ },
+ "famtfallet": {
+  "en": "Fämtfallet waterfall",
+  "no": "Fämtfallet",
+  "fi": "Fämtfalletin putous",
+  "de": "Wasserfall Fämtfallet",
+  "da": "Fämtfallet",
+  "is": "Fossinn Fämtfallet"
+ },
+ "tilas-stoll-hogbergsfaltet": {
+  "en": "Tilas mine tunnel (Högbergsfältet)",
+  "no": "Tilas stoll (Högbergsfältet)",
+  "fi": "Tilasin kaivostunneli (Högbergsfältet)",
+  "de": "Tilas-Stollen (Högbergsfältet)",
+  "da": "Tilas minegang (Högbergsfältet)",
+  "is": "Námugöng Tilas (Högbergsfältet)"
+ },
+ "angbaten-freja-af-fryken": {
+  "en": "Steamboat Freja af Fryken",
+  "no": "Dampbåten Freja af Fryken",
+  "fi": "Höyryvene Freja af Fryken",
+  "de": "Dampfer Freja af Fryken",
+  "da": "Dampbåden Freja af Fryken",
+  "is": "Gufubáturinn Freja af Fryken"
+ },
+ "dyvelstens-flottningsmuseum": {
+  "en": "Dyvelsten Log Driving Museum",
+  "no": "Dyvelsten fløtningsmuseum",
+  "fi": "Dyvelstenin uittomuseo",
+  "de": "Flößereimuseum Dyvelsten",
+  "da": "Dyvelsten flådningsmuseum",
+  "is": "Timburfleytingasafnið Dyvelsten"
+ },
+ "skramlestenen": {
+  "en": "The Skramle Runestone",
+  "no": "Skramlesteinen",
+  "fi": "Skramlen riimukivi",
+  "de": "Runenstein von Skramle",
+  "da": "Skramlestenen",
+  "is": "Skramle-rúnasteinninn"
+ },
+ "kvarnen-i-filipstad": {
+  "en": "The Mill in Filipstad",
+  "no": "Mølla i Filipstad",
+  "fi": "Filipstadin mylly",
+  "de": "Die Mühle in Filipstad",
+  "da": "Møllen i Filipstad",
+  "is": "Myllan í Filipstad"
+ },
+ "nils-ferlin-pa-banken-filipstad": {
+  "en": "Nils Ferlin on the bench (Filipstad)",
+  "no": "Nils Ferlin på benken (Filipstad)",
+  "fi": "Nils Ferlin penkillä (Filipstad)",
+  "de": "Nils Ferlin auf der Bank (Filipstad)",
+  "da": "Nils Ferlin på bænken (Filipstad)",
+  "is": "Nils Ferlin á bekknum (Filipstad)"
+ },
+ "john-ericssons-mausoleum-filipstad": {
+  "en": "John Ericsson's Mausoleum (Filipstad)",
+  "no": "John Ericssons mausoleum (Filipstad)",
+  "fi": "John Ericssonin mausoleumi (Filipstad)",
+  "de": "Mausoleum von John Ericsson (Filipstad)",
+  "da": "John Ericssons mausoleum (Filipstad)",
+  "is": "Grafhýsi Johns Ericsson (Filipstad)"
+ },
+ "kristinehamns-konstmuseum": {
+  "en": "Kristinehamn Museum of Art",
+  "no": "Kristinehamn kunstmuseum",
+  "fi": "Kristinehamnin taidemuseo",
+  "de": "Kunstmuseum Kristinehamn",
+  "da": "Kristinehamn Kunstmuseum",
+  "is": "Listasafnið í Kristinehamn"
+ },
+ "tossebergsklatten-sunne": {
+  "en": "Tossebergsklätten (Sunne)",
+  "no": "Tossebergsklätten (Sunne)",
+  "fi": "Tossebergsklätten (Sunne)",
+  "de": "Tossebergsklätten (Sunne)",
+  "da": "Tossebergsklätten (Sunne)",
+  "is": "Tossebergsklätten (Sunne)"
+ },
+ "berattarladan-rottneros": {
+  "en": "The Storytelling Barn (Rottneros)",
+  "no": "Fortellerlåven (Rottneros)",
+  "fi": "Tarinalato (Rottneros)",
+  "de": "Die Erzählscheune (Rottneros)",
+  "da": "Fortællerladen (Rottneros)",
+  "is": "Sagnahlaðan (Rottneros)"
+ },
+ "selma-lagerlof-statyn-i-sunne": {
+  "en": "Selma Lagerlöf statue in Sunne",
+  "no": "Selma Lagerlöf-statuen i Sunne",
+  "fi": "Selma Lagerlöfin patsas Sunnessa",
+  "de": "Selma-Lagerlöf-Statue in Sunne",
+  "da": "Selma Lagerlöf-statuen i Sunne",
+  "is": "Styttan af Selmu Lagerlöf í Sunne"
+ },
+ "skulpturen-pa-luro": {
+  "en": "The sculpture on Lurö island",
+  "no": "Skulpturen på Lurö",
+  "fi": "Lurön veistos",
+  "de": "Die Skulptur auf Lurö",
+  "da": "Skulpturen på Lurö",
+  "is": "Höggmyndin á Lurö"
+ },
+ "svampen-orebro": {
+  "en": "The Mushroom water tower (Örebro)",
+  "no": "Svampen vanntårn (Örebro)",
+  "fi": "Svampenin vesitorni (Örebro)",
+  "de": "Wasserturm Svampen (Örebro)",
+  "da": "Svampen vandtårn (Örebro)",
+  "is": "Vatnsturninn Svampen (Örebro)"
+ },
+ "garphyttans-nationalpark": {
+  "en": "Garphyttan National Park",
+  "no": "Garphyttan nasjonalpark",
+  "fi": "Garphyttanin kansallispuisto",
+  "de": "Nationalpark Garphyttan",
+  "da": "Garphyttan Nationalpark",
+  "is": "Garphyttan-þjóðgarðurinn"
+ },
+ "kvarntorpshogens-trappa": {
+  "en": "The stairs of Kvarntorp Hill",
+  "no": "Trappen på Kvarntorpshögen",
+  "fi": "Kvarntorpshögenin portaat",
+  "de": "Treppe der Halde Kvarntorpshögen",
+  "da": "Trappen på Kvarntorpshögen",
+  "is": "Stiginn á Kvarntorpshögen"
+ },
+ "kvismaren": {
+  "en": "Kvismaren",
+  "no": "Kvismaren",
+  "fi": "Kvismaren",
+  "de": "Kvismaren",
+  "da": "Kvismaren",
+  "is": "Kvismaren"
+ },
+ "orebro-radhus": {
+  "en": "Örebro Town Hall",
+  "no": "Örebro rådhus",
+  "fi": "Örebron raatihuone",
+  "de": "Rathaus von Örebro",
+  "da": "Örebro Rådhus",
+  "is": "Ráðhúsið í Örebro"
+ },
+ "stadsparken-i-orebro": {
+  "en": "Örebro City Park",
+  "no": "Byparken i Örebro",
+  "fi": "Örebron kaupunginpuisto",
+  "de": "Stadtpark Örebro",
+  "da": "Byparken i Örebro",
+  "is": "Borgargarðurinn í Örebro"
+ },
+ "kungsstugan-orebro": {
+  "en": "The King's Cottage (Örebro)",
+  "no": "Kongestuen (Örebro)",
+  "fi": "Kuninkaantupa (Örebro)",
+  "de": "Die Königsstube (Örebro)",
+  "da": "Kongestuen (Örebro)",
+  "is": "Konungsstofan (Örebro)"
+ },
+ "karlslunds-herrgard": {
+  "en": "Karlslund Manor",
+  "no": "Karlslund herregård",
+  "fi": "Karlslundin kartano",
+  "de": "Gutshof Karlslund",
+  "da": "Karlslund Herregård",
+  "is": "Herragarðurinn Karlslund"
+ },
+ "skoindustrimuseet-i-kumla": {
+  "en": "Shoe Industry Museum in Kumla",
+  "no": "Skoindustrimuseet i Kumla",
+  "fi": "Kumlan kenkäteollisuusmuseo",
+  "de": "Schuhindustriemuseum in Kumla",
+  "da": "Skoindustrimuseet i Kumla",
+  "is": "Skóiðnaðarsafnið í Kumla"
+ },
+ "hotell-borgen-orebro": {
+  "en": "Hotel Borgen (Örebro)",
+  "no": "Hotell Borgen (Örebro)",
+  "fi": "Hotelli Borgen (Örebro)",
+  "de": "Hotel Borgen (Örebro)",
+  "da": "Hotel Borgen (Örebro)",
+  "is": "Hótel Borgen (Örebro)"
+ },
+ "stora-hotellet-i-orebro": {
+  "en": "Stora Hotellet in Örebro",
+  "no": "Stora hotellet i Örebro",
+  "fi": "Stora Hotellet Örebrossa",
+  "de": "Stora Hotellet in Örebro",
+  "da": "Stora Hotellet i Örebro",
+  "is": "Stora Hotellet í Örebro"
+ },
+ "gamla-riksbankshuset-i-orebro": {
+  "en": "Old Riksbank building in Örebro",
+  "no": "Det gamle Riksbank-huset i Örebro",
+  "fi": "Örebron vanha Riksbankin talo",
+  "de": "Altes Reichsbankgebäude in Örebro",
+  "da": "Det gamle Riksbank-hus i Örebro",
+  "is": "Gamla Riksbank-húsið í Örebro"
+ },
+ "sankt-nikolai-kyrka-orebro": {
+  "en": "Saint Nicholas Church (Örebro)",
+  "no": "Sankt Nikolai kirke (Örebro)",
+  "fi": "Pyhän Nikolauksen kirkko (Örebro)",
+  "de": "Sankt-Nikolai-Kirche (Örebro)",
+  "da": "Sankt Nikolai Kirke (Örebro)",
+  "is": "Kirkja heilags Nikulásar (Örebro)"
+ },
+ "gummiankan-i-orebro": {
+  "en": "The rubber duck in Örebro",
+  "no": "Gummianda i Örebro",
+  "fi": "Örebron kumiankka",
+  "de": "Die Gummiente in Örebro",
+  "da": "Gummianden i Örebro",
+  "is": "Gúmmíöndin í Örebro"
+ },
+ "karl-xiv-johan-statyn-i-orebro": {
+  "en": "Charles XIV John statue in Örebro",
+  "no": "Karl Johan-statuen i Örebro",
+  "fi": "Kaarle XIV Juhanan patsas Örebrossa",
+  "de": "Statue Karls XIV. Johann in Örebro",
+  "da": "Karl Johan-statuen i Örebro",
+  "is": "Styttan af Karli 14. Jóhanni í Örebro"
+ },
+ "fagertarn-roda-nackrosor": {
+  "en": "Fagertärn (red water lilies)",
+  "no": "Fagertärn (røde nøkkeroser)",
+  "fi": "Fagertärn (punaiset lumpeet)",
+  "de": "Fagertärn (rote Seerosen)",
+  "da": "Fagertärn (røde åkander)",
+  "is": "Fagertärn (rauðar vatnaliljur)"
+ },
+ "dylta-bruk": {
+  "en": "Dylta ironworks manor",
+  "no": "Dylta bruk",
+  "fi": "Dyltan ruukki",
+  "de": "Gutshaus Dylta bruk",
+  "da": "Dylta Bruk",
+  "is": "Dylta bruk"
+ },
+ "zinkgruvans-gruvmuseum": {
+  "en": "Zinkgruvan Mining Museum",
+  "no": "Zinkgruvan gruvemuseum",
+  "fi": "Zinkgruvanin kaivosmuseo",
+  "de": "Bergbaumuseum Zinkgruvan",
+  "da": "Zinkgruvan minemuseum",
+  "is": "Námusafnið í Zinkgruvan"
+ },
+ "bystads-herrgard": {
+  "en": "Bystad Manor",
+  "no": "Bystad herregård",
+  "fi": "Bystadin kartano",
+  "de": "Gutshof Bystad",
+  "da": "Bystad Herregård",
+  "is": "Herragarðurinn Bystad"
+ },
+ "gallersta-forngard": {
+  "en": "Gällersta heritage farm",
+  "no": "Gällersta bygdetun",
+  "fi": "Gällerstan kotiseututalo",
+  "de": "Heimathof Gällersta",
+  "da": "Gällersta frilandsmuseum",
+  "is": "Byggðasafnið Gällersta"
+ },
+ "oset-och-rynningeviken-orebro": {
+  "en": "Oset and Rynningeviken nature reserve (Örebro)",
+  "no": "Oset og Rynningeviken (Örebro)",
+  "fi": "Oset ja Rynningeviken (Örebro)",
+  "de": "Oset und Rynningeviken (Örebro)",
+  "da": "Oset og Rynningeviken (Örebro)",
+  "is": "Oset og Rynningeviken (Örebro)"
+ },
+ "skulpturen-hemfard-askersund": {
+  "en": "The sculpture Hemfärd (Askersund)",
+  "no": "Skulpturen Hemfärd (Askersund)",
+  "fi": "Hemfärd-veistos (Askersund)",
+  "de": "Skulptur Hemfärd (Askersund)",
+  "da": "Skulpturen Hemfärd (Askersund)",
+  "is": "Höggmyndin Hemfärd (Askersund)"
+ },
+ "storkyrkan-stockholm": {
+  "en": "Stockholm Cathedral",
+  "no": "Storkyrkan (Stockholm)",
+  "fi": "Tukholman suurkirkko",
+  "de": "Nikolaikirche (Stockholm)",
+  "da": "Storkyrkan (Stockholm)",
+  "is": "Dómkirkjan í Stokkhólmi"
+ },
+ "picasso-kristinehamn": {
+  "en": "Picasso sculpture in Kristinehamn",
+  "no": "Picassoskulpturen i Kristinehamn",
+  "fi": "Picasson veistos Kristinehamnissa",
+  "de": "Picasso-Skulptur in Kristinehamn",
+  "da": "Picassoskulpturen i Kristinehamn",
+  "is": "Picasso-höggmyndin í Kristinehamn"
  }
 }

@@ -5399,9 +5399,13 @@
       "id": "picasso-kristinehamn",
       "title": "Picassoskulpturen i Kristinehamn",
       "names": {
-        "en": "Picasso sculpture i Kristinehamn",
+        "en": "Picasso sculpture in Kristinehamn",
         "sv": "Picassoskulpturen i Kristinehamn",
-        "da": "Picassoskulpturen i Kristinehamn"
+        "no": "Picassoskulpturen i Kristinehamn",
+        "fi": "Picasson veistos Kristinehamnissa",
+        "de": "Picasso-Skulptur in Kristinehamn",
+        "da": "Picassoskulpturen i Kristinehamn",
+        "is": "Picasso-höggmyndin í Kristinehamn"
       },
       "lat": 59.273279,
       "lon": 14.051522,
@@ -72333,6 +72337,1747 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_San_Marco_(Venice)_at_night-msu-2021-6449-.jpg"
+    },
+    {
+      "id": "fagelmannen-arvika",
+      "title": "Fågelmannen (Arvika)",
+      "names": {
+        "en": "The Bird Man (Arvika)",
+        "sv": "Fågelmannen (Arvika)",
+        "no": "Fuglemannen (Arvika)",
+        "fi": "Lintumies (Arvika)",
+        "de": "Der Vogelmann (Arvika)",
+        "da": "Fuglemanden (Arvika)",
+        "is": "Fuglamaðurinn (Arvika)"
+      },
+      "lat": 59.6545,
+      "lon": 12.5917,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/fagelmannen-arvika.jpg",
+      "author": "Janee",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F%C3%A5gelmannenLE1.JPG"
+    },
+    {
+      "id": "rottnerosparken",
+      "title": "Rottnerosparken",
+      "names": {
+        "en": "Rottneros Park",
+        "sv": "Rottnerosparken",
+        "no": "Rottneros park",
+        "fi": "Rottnerosin puisto",
+        "de": "Rottneros-Park",
+        "da": "Rottneros Park",
+        "is": "Rottneros-garðurinn"
+      },
+      "lat": 59.7975,
+      "lon": 13.1275,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/rottnerosparken.jpg",
+      "author": "Bengt Oberger",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rottneros_Jean_Goujon_Den_vilande_Diana.JPG"
+    },
+    {
+      "id": "rackstadmuseet-arvika",
+      "title": "Rackstadmuseet (Arvika)",
+      "names": {
+        "en": "Rackstad Museum (Arvika)",
+        "sv": "Rackstadmuseet (Arvika)",
+        "no": "Rackstadmuseet (Arvika)",
+        "fi": "Rackstad-museo (Arvika)",
+        "de": "Rackstad-Museum (Arvika)",
+        "da": "Rackstadmuseet (Arvika)",
+        "is": "Rackstad-safnið (Arvika)"
+      },
+      "lat": 59.6714,
+      "lon": 12.6117,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/rackstadmuseet-arvika.jpg",
+      "author": "FriskoKry",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rackstadmuseum_huvudbyggnad_Arvika.jpg"
+    },
+    {
+      "id": "sandgrund-lars-lerin-karlstad",
+      "title": "Sandgrund Lars Lerin (Karlstad)",
+      "names": {
+        "en": "Sandgrund Lars Lerin (Karlstad)",
+        "sv": "Sandgrund Lars Lerin (Karlstad)",
+        "no": "Sandgrund Lars Lerin (Karlstad)",
+        "fi": "Sandgrund Lars Lerin (Karlstad)",
+        "de": "Sandgrund Lars Lerin (Karlstad)",
+        "da": "Sandgrund Lars Lerin (Karlstad)",
+        "is": "Sandgrund Lars Lerin (Karlstad)"
+      },
+      "lat": 59.3847,
+      "lon": 13.5028,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/sandgrund-lars-lerin-karlstad.jpg",
+      "author": "I99pema",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Restaurang_Sandgrund_A.jpg"
+    },
+    {
+      "id": "glaskogen",
+      "title": "Glaskogen",
+      "names": {
+        "en": "Glaskogen nature reserve",
+        "sv": "Glaskogen",
+        "no": "Glaskogen naturreservat",
+        "fi": "Glaskogenin luonnonsuojelualue",
+        "de": "Naturreservat Glaskogen",
+        "da": "Glaskogen naturreservat",
+        "is": "Glaskogen-friðlandið"
+      },
+      "lat": 59.4891,
+      "lon": 12.4109,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "natur"
+      ],
+      "country": "SE",
+      "image": "images/glaskogen.jpg",
+      "author": "Jeremy Karlsson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glasj%C3%B6arna.jpg"
+    },
+    {
+      "id": "arjangstrollet",
+      "title": "Årjängstrollet",
+      "names": {
+        "en": "The Årjäng Troll",
+        "sv": "Årjängstrollet",
+        "no": "Årjängtrollet",
+        "fi": "Årjängin peikko",
+        "de": "Der Troll von Årjäng",
+        "da": "Årjängtrolden",
+        "is": "Tröllið í Årjäng"
+      },
+      "lat": 59.3867,
+      "lon": 12.1332,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/arjangstrollet.jpg",
+      "author": "Zwischenzeit",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Troll-arjang.jpg"
+    },
+    {
+      "id": "morokulien",
+      "title": "Morokulien",
+      "names": {
+        "en": "Morokulien",
+        "sv": "Morokulien",
+        "no": "Morokulien",
+        "fi": "Morokulien",
+        "de": "Morokulien",
+        "da": "Morokulien",
+        "is": "Morokulien"
+      },
+      "lat": 59.9314,
+      "lon": 12.2414,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland"
+      ],
+      "country": "SE",
+      "image": "images/morokulien.jpg",
+      "author": "Peter Aronsson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fredsmonument_i_Morokulien.jpg"
+    },
+    {
+      "id": "branas-skidanlaggning",
+      "title": "Branäs skidanläggning",
+      "names": {
+        "en": "Branäs ski resort",
+        "sv": "Branäs skidanläggning",
+        "no": "Branäs skianlegg",
+        "fi": "Branäsin hiihtokeskus",
+        "de": "Skigebiet Branäs",
+        "da": "Branäs skisportssted",
+        "is": "Skíðasvæðið Branäs"
+      },
+      "lat": 60.6528,
+      "lon": 12.9472,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "sport"
+      ],
+      "country": "SE",
+      "image": "images/branas-skidanlaggning.jpg",
+      "author": "ANDRUN1",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gondolen_i_Bran%C3%A4s.jpg"
+    },
+    {
+      "id": "ostra-bron-karlstad",
+      "title": "Östra bron (Karlstad)",
+      "names": {
+        "en": "East Bridge (Karlstad)",
+        "sv": "Östra bron (Karlstad)",
+        "no": "Østre bro (Karlstad)",
+        "fi": "Itäsilta (Karlstad)",
+        "de": "Ostbrücke (Karlstad)",
+        "da": "Østre Bro (Karlstad)",
+        "is": "Austurbrúin (Karlstad)"
+      },
+      "lat": 59.3846,
+      "lon": 13.5133,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland"
+      ],
+      "country": "SE",
+      "image": "images/ostra-bron-karlstad.jpg",
+      "author": "Jonas Bergsten",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_bridge_karlstad_20061022_002.jpg"
+    },
+    {
+      "id": "karlstads-radhus",
+      "title": "Karlstads rådhus",
+      "names": {
+        "en": "Karlstad City Hall",
+        "sv": "Karlstads rådhus",
+        "no": "Karlstad rådhus",
+        "fi": "Karlstadin raatihuone",
+        "de": "Rathaus von Karlstad",
+        "da": "Karlstad Rådhus",
+        "is": "Ráðhúsið í Karlstad"
+      },
+      "lat": 59.3808,
+      "lon": 13.5016,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland"
+      ],
+      "country": "SE",
+      "image": "images/karlstads-radhus.jpg",
+      "author": "I99pema",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karlstads_r%C3%A5dhus,_2016.jpg"
+    },
+    {
+      "id": "fredsmonumentet-i-karlstad",
+      "title": "Fredsmonumentet i Karlstad",
+      "names": {
+        "en": "The Peace Monument in Karlstad",
+        "sv": "Fredsmonumentet i Karlstad",
+        "no": "Fredsmonumentet i Karlstad",
+        "fi": "Karlstadin rauhanpatsas",
+        "de": "Friedensdenkmal in Karlstad",
+        "da": "Fredsmonumentet i Karlstad",
+        "is": "Friðarminnismerkið í Karlstad"
+      },
+      "lat": 59.3808,
+      "lon": 13.5025,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/fredsmonumentet-i-karlstad.jpg",
+      "author": "I99pema",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fredsmonumentet,_Karlstad_03.jpg"
+    },
+    {
+      "id": "stadshotellet-i-karlstad",
+      "title": "Stadshotellet i Karlstad",
+      "names": {
+        "en": "Stadshotellet hotel in Karlstad",
+        "sv": "Stadshotellet i Karlstad",
+        "no": "Stadshotellet i Karlstad",
+        "fi": "Karlstadin kaupunginhotelli",
+        "de": "Stadshotellet in Karlstad",
+        "da": "Stadshotellet i Karlstad",
+        "is": "Stadshotellet í Karlstad"
+      },
+      "lat": 59.3814,
+      "lon": 13.5006,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland"
+      ],
+      "country": "SE",
+      "image": "images/stadshotellet-i-karlstad.jpg",
+      "author": "I99pema",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stadshotellet,_Karlstad_01.jpg"
+    },
+    {
+      "id": "pramkanalen-karlstad",
+      "title": "Pråmkanalen (Karlstad)",
+      "names": {
+        "en": "The Barge Canal (Karlstad)",
+        "sv": "Pråmkanalen (Karlstad)",
+        "no": "Lekterkanalen (Karlstad)",
+        "fi": "Proomukanava (Karlstad)",
+        "de": "Der Prahmkanal (Karlstad)",
+        "da": "Pramkanalen (Karlstad)",
+        "is": "Prammaskurðurinn (Karlstad)"
+      },
+      "lat": 59.3818,
+      "lon": 13.5097,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland"
+      ],
+      "country": "SE",
+      "image": "images/pramkanalen-karlstad.jpg",
+      "author": "Jan Ainali",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pr%C3%A5mkanalen_Karlstad.JPG"
+    },
+    {
+      "id": "sola-i-karlstad",
+      "title": "Sola i Karlstad",
+      "names": {
+        "en": "The Sola statue in Karlstad",
+        "sv": "Sola i Karlstad",
+        "no": "Sola-statuen i Karlstad",
+        "fi": "Sola-patsas Karlstadissa",
+        "de": "Sola-Statue in Karlstad",
+        "da": "Sola-statuen i Karlstad",
+        "is": "Sola-styttan í Karlstad"
+      },
+      "lat": 59.3812,
+      "lon": 13.4997,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/sola-i-karlstad.jpg",
+      "author": "Jan Ainali",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sola_i_Karlstad.JPG"
+    },
+    {
+      "id": "gustaf-froding-statyn-i-karlstad",
+      "title": "Gustaf Fröding-statyn i Karlstad",
+      "names": {
+        "en": "Gustaf Fröding statue in Karlstad",
+        "sv": "Gustaf Fröding-statyn i Karlstad",
+        "no": "Gustaf Fröding-statuen i Karlstad",
+        "fi": "Gustaf Frödingin patsas Karlstadissa",
+        "de": "Gustaf-Fröding-Statue in Karlstad",
+        "da": "Gustaf Fröding-statuen i Karlstad",
+        "is": "Styttan af Gustaf Fröding í Karlstad"
+      },
+      "lat": 59.3803,
+      "lon": 13.5019,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/gustaf-froding-statyn-i-karlstad.jpg",
+      "author": "Jan Ainali",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gustaf_Fr%C3%B6ding_Staty_i_Karlstad.JPG"
+    },
+    {
+      "id": "brigadmuseum-karlstad",
+      "title": "Brigadmuseum (Karlstad)",
+      "names": {
+        "en": "Brigade Museum (Karlstad)",
+        "sv": "Brigadmuseum (Karlstad)",
+        "no": "Brigademuseet (Karlstad)",
+        "fi": "Prikaatimuseo (Karlstad)",
+        "de": "Brigademuseum (Karlstad)",
+        "da": "Brigademuseet (Karlstad)",
+        "is": "Herdeildarsafnið (Karlstad)"
+      },
+      "lat": 59.3882,
+      "lon": 13.4948,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/brigadmuseum-karlstad.jpg",
+      "author": "Janee",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haubits_77BMK1.JPG"
+    },
+    {
+      "id": "angfartyget-polstjarnan-karlstad",
+      "title": "Ångfartyget Polstjärnan (Karlstad)",
+      "names": {
+        "en": "Steamship Polstjärnan (Karlstad)",
+        "sv": "Ångfartyget Polstjärnan (Karlstad)",
+        "no": "Dampskipet Polstjärnan (Karlstad)",
+        "fi": "Höyrylaiva Polstjärnan (Karlstad)",
+        "de": "Dampfschiff Polstjärnan (Karlstad)",
+        "da": "Dampskibet Polstjärnan (Karlstad)",
+        "is": "Gufuskipið Polstjärnan (Karlstad)"
+      },
+      "lat": 59.3705,
+      "lon": 13.5296,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland"
+      ],
+      "country": "SE",
+      "image": "images/angfartyget-polstjarnan-karlstad.jpg",
+      "author": "Janee",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SS_Polstj%C3%A4rnan1.JPG"
+    },
+    {
+      "id": "hammaro-skage-fyr",
+      "title": "Hammarö Skage fyr",
+      "names": {
+        "en": "Hammarö Skage lighthouse",
+        "sv": "Hammarö Skage fyr",
+        "no": "Hammarö Skage fyr",
+        "fi": "Hammarö Skagen majakka",
+        "de": "Leuchtturm Hammarö Skage",
+        "da": "Hammarö Skage Fyr",
+        "is": "Vitinn Hammarö Skage"
+      },
+      "lat": 59.2544,
+      "lon": 13.5055,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "natur"
+      ],
+      "country": "SE",
+      "image": "images/hammaro-skage-fyr.jpg",
+      "author": "Daniel Eriksson",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-07-07_Hammar%C3%B6_Skage_fyr_02.jpg"
+    },
+    {
+      "id": "hammaro-kyrka",
+      "title": "Hammarö kyrka",
+      "names": {
+        "en": "Hammarö Church",
+        "sv": "Hammarö kyrka",
+        "no": "Hammarö kirke",
+        "fi": "Hammarön kirkko",
+        "de": "Kirche von Hammarö",
+        "da": "Hammarö Kirke",
+        "is": "Hammarö-kirkja"
+      },
+      "lat": 59.33565,
+      "lon": 13.52075,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland"
+      ],
+      "country": "SE",
+      "image": "images/hammaro-kyrka.jpg",
+      "author": "Sebastian Thorstensson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hammar%C3%B6_kyrka_1.jpg"
+    },
+    {
+      "id": "brattforshedens-krigsflygfalt",
+      "title": "Brattforshedens krigsflygfält",
+      "names": {
+        "en": "Brattforsheden wartime airfield",
+        "sv": "Brattforshedens krigsflygfält",
+        "no": "Brattforshedens krigsflyplass",
+        "fi": "Brattforshedenin sotalentokenttä",
+        "de": "Kriegsflugplatz Brattforsheden",
+        "da": "Brattforshedens krigsflyveplads",
+        "is": "Stríðsflugvöllurinn Brattforsheden"
+      },
+      "lat": 59.6083,
+      "lon": 13.9122,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland"
+      ],
+      "country": "SE",
+      "image": "images/brattforshedens-krigsflygfalt.jpg",
+      "author": "Mattias Blomgren",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brattforshedens_krigsflygf%C3%A4lt_01.jpg"
+    },
+    {
+      "id": "sveafallen-degerfors",
+      "title": "Sveafallen (Degerfors)",
+      "names": {
+        "en": "Sveafallen (Degerfors)",
+        "sv": "Sveafallen (Degerfors)",
+        "no": "Sveafallen (Degerfors)",
+        "fi": "Sveafallen (Degerfors)",
+        "de": "Sveafallen (Degerfors)",
+        "da": "Sveafallen (Degerfors)",
+        "is": "Sveafallen (Degerfors)"
+      },
+      "lat": 59.2158,
+      "lon": 14.4312,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "natur"
+      ],
+      "country": "SE",
+      "image": "images/sveafallen-degerfors.jpg",
+      "author": "Mikael A",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Str%C3%B6mr%C3%A4nnan_Domedagsdalen_i_naturreservatet_Sveafallen_2017-06-05.jpg"
+    },
+    {
+      "id": "bjorkborns-herrgard-alfred-nobel",
+      "title": "Björkborns herrgård (Alfred Nobel)",
+      "names": {
+        "en": "Björkborn Manor (Alfred Nobel)",
+        "sv": "Björkborns herrgård (Alfred Nobel)",
+        "no": "Björkborn herregård (Alfred Nobel)",
+        "fi": "Björkbornin kartano (Alfred Nobel)",
+        "de": "Gutshof Björkborn (Alfred Nobel)",
+        "da": "Björkborn Herregård (Alfred Nobel)",
+        "is": "Herragarðurinn Björkborn (Alfred Nobel)"
+      },
+      "lat": 59.3403,
+      "lon": 14.5346,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/bjorkborns-herrgard-alfred-nobel.jpg",
+      "author": "Eskil Malmberg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bj%C3%B6rkborns_herrg%C3%A5rd.jpg"
+    },
+    {
+      "id": "gellerasen-karlskoga-motorstadion",
+      "title": "Gelleråsen (Karlskoga motorstadion)",
+      "names": {
+        "en": "Gelleråsen racing circuit (Karlskoga)",
+        "sv": "Gelleråsen (Karlskoga motorstadion)",
+        "no": "Gelleråsen motorbane (Karlskoga)",
+        "fi": "Gelleråsenin moottorirata (Karlskoga)",
+        "de": "Rennstrecke Gelleråsen (Karlskoga)",
+        "da": "Gelleråsen motorbane (Karlskoga)",
+        "is": "Kappakstursbrautin Gelleråsen (Karlskoga)"
+      },
+      "lat": 59.3833,
+      "lon": 14.5161,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "sport"
+      ],
+      "country": "SE",
+      "image": "images/gellerasen-karlskoga-motorstadion.jpg",
+      "author": "Adville",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karlskoga_motorstadium_1.jpg"
+    },
+    {
+      "id": "varmlands-saby-herrgard",
+      "title": "Värmlands Säby herrgård",
+      "names": {
+        "en": "Värmlands Säby Manor",
+        "sv": "Värmlands Säby herrgård",
+        "no": "Värmlands Säby herregård",
+        "fi": "Värmlands Säbyn kartano",
+        "de": "Gutshof Värmlands Säby",
+        "da": "Värmlands Säby Herregård",
+        "is": "Herragarðurinn Värmlands Säby"
+      },
+      "lat": 59.0913,
+      "lon": 14.147,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland"
+      ],
+      "country": "SE",
+      "image": "images/varmlands-saby-herrgard.jpg",
+      "author": "Janee",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:V%C3%A4rmland_S%C3%A4by_herrg%C3%A5rd11.JPG"
+    },
+    {
+      "id": "langelanda-tingshus",
+      "title": "Långelanda tingshus",
+      "names": {
+        "en": "Långelanda court house",
+        "sv": "Långelanda tingshus",
+        "no": "Långelanda tinghus",
+        "fi": "Långelandan käräjätalo",
+        "de": "Gerichtshaus Långelanda",
+        "da": "Långelanda tinghus",
+        "is": "Þinghúsið í Långelanda"
+      },
+      "lat": 59.4417,
+      "lon": 12.1438,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland"
+      ],
+      "country": "SE",
+      "image": "images/langelanda-tingshus.jpg",
+      "author": "Riggwelter",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C3%A5ngelanda_court_house_%C3%85rj%C3%A4ng_Sweden_001.JPG"
+    },
+    {
+      "id": "finnskogajatten-holjes",
+      "title": "Finnskogajätten (Höljes)",
+      "names": {
+        "en": "The Finnskoga Giant (Höljes)",
+        "sv": "Finnskogajätten (Höljes)",
+        "no": "Finnskogkjempen (Höljes)",
+        "fi": "Finnskogan jättiläinen (Höljes)",
+        "de": "Der Riese von Finnskoga (Höljes)",
+        "da": "Finnskogakæmpen (Höljes)",
+        "is": "Finnskoga-risinn (Höljes)"
+      },
+      "lat": 60.8974,
+      "lon": 12.5966,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/finnskogajatten-holjes.jpg",
+      "author": "David Castor",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Finnskogaj%C3%A4tten_01_april_2023.jpg"
+    },
+    {
+      "id": "famtfallet",
+      "title": "Fämtfallet",
+      "names": {
+        "en": "Fämtfallet waterfall",
+        "sv": "Fämtfallet",
+        "no": "Fämtfallet",
+        "fi": "Fämtfalletin putous",
+        "de": "Wasserfall Fämtfallet",
+        "da": "Fämtfallet",
+        "is": "Fossinn Fämtfallet"
+      },
+      "lat": 60.5269,
+      "lon": 13.1378,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "natur"
+      ],
+      "country": "SE",
+      "image": "images/famtfallet.jpg",
+      "author": "Henrik Sigve",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F%C3%A4mtfallet_30.07.11_18_59_59.jpg"
+    },
+    {
+      "id": "tilas-stoll-hogbergsfaltet",
+      "title": "Tilas stoll (Högbergsfältet)",
+      "names": {
+        "en": "Tilas mine tunnel (Högbergsfältet)",
+        "sv": "Tilas stoll (Högbergsfältet)",
+        "no": "Tilas stoll (Högbergsfältet)",
+        "fi": "Tilasin kaivostunneli (Högbergsfältet)",
+        "de": "Tilas-Stollen (Högbergsfältet)",
+        "da": "Tilas minegang (Högbergsfältet)",
+        "is": "Námugöng Tilas (Högbergsfältet)"
+      },
+      "lat": 59.7447,
+      "lon": 14.2853,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "natur"
+      ],
+      "country": "SE",
+      "image": "images/tilas-stoll-hogbergsfaltet.jpg",
+      "author": "Pixpep",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilas_stoll.jpg"
+    },
+    {
+      "id": "angbaten-freja-af-fryken",
+      "title": "Ångbåten Freja af Fryken",
+      "names": {
+        "en": "Steamboat Freja af Fryken",
+        "sv": "Ångbåten Freja af Fryken",
+        "no": "Dampbåten Freja af Fryken",
+        "fi": "Höyryvene Freja af Fryken",
+        "de": "Dampfer Freja af Fryken",
+        "da": "Dampbåden Freja af Fryken",
+        "is": "Gufubáturinn Freja af Fryken"
+      },
+      "lat": 59.5257,
+      "lon": 13.3318,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland"
+      ],
+      "country": "SE",
+      "image": "images/angbaten-freja-af-fryken.jpg",
+      "author": "Bengt Oberger",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SS_Freja_af_Fryken_01.JPG"
+    },
+    {
+      "id": "dyvelstens-flottningsmuseum",
+      "title": "Dyvelstens flottningsmuseum",
+      "names": {
+        "en": "Dyvelsten Log Driving Museum",
+        "sv": "Dyvelstens flottningsmuseum",
+        "no": "Dyvelsten fløtningsmuseum",
+        "fi": "Dyvelstenin uittomuseo",
+        "de": "Flößereimuseum Dyvelsten",
+        "da": "Dyvelsten flådningsmuseum",
+        "is": "Timburfleytingasafnið Dyvelsten"
+      },
+      "lat": 59.5183,
+      "lon": 13.4462,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/dyvelstens-flottningsmuseum.jpg",
+      "author": "Pimvantend",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dyvelstens_flottningsmuseum_01.JPG"
+    },
+    {
+      "id": "skramlestenen",
+      "title": "Skramlestenen",
+      "names": {
+        "en": "The Skramle Runestone",
+        "sv": "Skramlestenen",
+        "no": "Skramlesteinen",
+        "fi": "Skramlen riimukivi",
+        "de": "Runenstein von Skramle",
+        "da": "Skramlestenen",
+        "is": "Skramle-rúnasteinninn"
+      },
+      "lat": 59.8119,
+      "lon": 12.5758,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/skramlestenen.jpg",
+      "author": "Nixdorf",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skramlestenen_1.jpg"
+    },
+    {
+      "id": "kvarnen-i-filipstad",
+      "title": "Kvarnen i Filipstad",
+      "names": {
+        "en": "The Mill in Filipstad",
+        "sv": "Kvarnen i Filipstad",
+        "no": "Mølla i Filipstad",
+        "fi": "Filipstadin mylly",
+        "de": "Die Mühle in Filipstad",
+        "da": "Møllen i Filipstad",
+        "is": "Myllan í Filipstad"
+      },
+      "lat": 59.712433,
+      "lon": 14.160633,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/kvarnen-i-filipstad.jpg",
+      "author": "Bengt Oberger",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museet_Kvarnen_Filipstad_02.JPG"
+    },
+    {
+      "id": "nils-ferlin-pa-banken-filipstad",
+      "title": "Nils Ferlin på bänken (Filipstad)",
+      "names": {
+        "en": "Nils Ferlin on the bench (Filipstad)",
+        "sv": "Nils Ferlin på bänken (Filipstad)",
+        "no": "Nils Ferlin på benken (Filipstad)",
+        "fi": "Nils Ferlin penkillä (Filipstad)",
+        "de": "Nils Ferlin auf der Bank (Filipstad)",
+        "da": "Nils Ferlin på bænken (Filipstad)",
+        "is": "Nils Ferlin á bekknum (Filipstad)"
+      },
+      "lat": 59.7125,
+      "lon": 14.168,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/nils-ferlin-pa-banken-filipstad.jpg",
+      "author": "Bengt Oberger",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:K_G_Bejemark_Nils_Ferlin_Stora_Torget_Filipstad_03.JPG"
+    },
+    {
+      "id": "john-ericssons-mausoleum-filipstad",
+      "title": "John Ericssons mausoleum (Filipstad)",
+      "names": {
+        "en": "John Ericsson's Mausoleum (Filipstad)",
+        "sv": "John Ericssons mausoleum (Filipstad)",
+        "no": "John Ericssons mausoleum (Filipstad)",
+        "fi": "John Ericssonin mausoleumi (Filipstad)",
+        "de": "Mausoleum von John Ericsson (Filipstad)",
+        "da": "John Ericssons mausoleum (Filipstad)",
+        "is": "Grafhýsi Johns Ericsson (Filipstad)"
+      },
+      "lat": 59.7114,
+      "lon": 14.1715,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/john-ericssons-mausoleum-filipstad.jpg",
+      "author": "Leszek Szleg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Ericssons_mausoleum_-_panoramio.jpg"
+    },
+    {
+      "id": "kristinehamns-konstmuseum",
+      "title": "Kristinehamns konstmuseum",
+      "names": {
+        "en": "Kristinehamn Museum of Art",
+        "sv": "Kristinehamns konstmuseum",
+        "no": "Kristinehamn kunstmuseum",
+        "fi": "Kristinehamnin taidemuseo",
+        "de": "Kunstmuseum Kristinehamn",
+        "da": "Kristinehamn Kunstmuseum",
+        "is": "Listasafnið í Kristinehamn"
+      },
+      "lat": 59.3269,
+      "lon": 14.0856,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/kristinehamns-konstmuseum.jpg",
+      "author": "Lekeberg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kristinehamns_konstmuseum.JPG"
+    },
+    {
+      "id": "tossebergsklatten-sunne",
+      "title": "Tossebergsklätten (Sunne)",
+      "names": {
+        "en": "Tossebergsklätten (Sunne)",
+        "sv": "Tossebergsklätten (Sunne)",
+        "no": "Tossebergsklätten (Sunne)",
+        "fi": "Tossebergsklätten (Sunne)",
+        "de": "Tossebergsklätten (Sunne)",
+        "da": "Tossebergsklätten (Sunne)",
+        "is": "Tossebergsklätten (Sunne)"
+      },
+      "lat": 59.9782,
+      "lon": 13.0909,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "natur"
+      ],
+      "country": "SE",
+      "image": "images/tossebergsklatten-sunne.jpg",
+      "author": "L'imaginaire",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tossebergskl%C3%A4tten,_Sunne_(Sweden).jpg"
+    },
+    {
+      "id": "berattarladan-rottneros",
+      "title": "Berättarladan (Rottneros)",
+      "names": {
+        "en": "The Storytelling Barn (Rottneros)",
+        "sv": "Berättarladan (Rottneros)",
+        "no": "Fortellerlåven (Rottneros)",
+        "fi": "Tarinalato (Rottneros)",
+        "de": "Die Erzählscheune (Rottneros)",
+        "da": "Fortællerladen (Rottneros)",
+        "is": "Sagnahlaðan (Rottneros)"
+      },
+      "lat": 59.796,
+      "lon": 13.125,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/berattarladan-rottneros.jpg",
+      "author": "Vastanawiki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Br%C3%A4ttarLadan.JPG"
+    },
+    {
+      "id": "selma-lagerlof-statyn-i-sunne",
+      "title": "Selma Lagerlöf-statyn i Sunne",
+      "names": {
+        "en": "Selma Lagerlöf statue in Sunne",
+        "sv": "Selma Lagerlöf-statyn i Sunne",
+        "no": "Selma Lagerlöf-statuen i Sunne",
+        "fi": "Selma Lagerlöfin patsas Sunnessa",
+        "de": "Selma-Lagerlöf-Statue in Sunne",
+        "da": "Selma Lagerlöf-statuen i Sunne",
+        "is": "Styttan af Selmu Lagerlöf í Sunne"
+      },
+      "lat": 59.8365,
+      "lon": 13.1436,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/selma-lagerlof-statyn-i-sunne.jpg",
+      "author": "Vogler",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Selma_Lagerlof_statue_Sunne.jpg"
+    },
+    {
+      "id": "skulpturen-pa-luro",
+      "title": "Skulpturen på Lurö",
+      "names": {
+        "en": "The sculpture on Lurö island",
+        "sv": "Skulpturen på Lurö",
+        "no": "Skulpturen på Lurö",
+        "fi": "Lurön veistos",
+        "de": "Die Skulptur auf Lurö",
+        "da": "Skulpturen på Lurö",
+        "is": "Höggmyndin á Lurö"
+      },
+      "lat": 58.8,
+      "lon": 13.2389,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "varmland",
+        "kultur-konst",
+        "natur"
+      ],
+      "country": "SE",
+      "image": "images/skulpturen-pa-luro.jpg",
+      "author": "Enricokamasa",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skulptur_lur%C3%B6.jpg"
+    },
+    {
+      "id": "svampen-orebro",
+      "title": "Svampen (Örebro)",
+      "names": {
+        "en": "The Mushroom water tower (Örebro)",
+        "sv": "Svampen (Örebro)",
+        "no": "Svampen vanntårn (Örebro)",
+        "fi": "Svampenin vesitorni (Örebro)",
+        "de": "Wasserturm Svampen (Örebro)",
+        "da": "Svampen vandtårn (Örebro)",
+        "is": "Vatnsturninn Svampen (Örebro)"
+      },
+      "lat": 59.2881,
+      "lon": 15.2253,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke",
+        "vattentorn",
+        "byggnader"
+      ],
+      "country": "SE",
+      "image": "images/svampen-orebro.jpg",
+      "author": "DimiTalen",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Svampen_from_Bergk%C3%A4llebacken,_%C3%96rebro.jpg"
+    },
+    {
+      "id": "garphyttans-nationalpark",
+      "title": "Garphyttans nationalpark",
+      "names": {
+        "en": "Garphyttan National Park",
+        "sv": "Garphyttans nationalpark",
+        "no": "Garphyttan nasjonalpark",
+        "fi": "Garphyttanin kansallispuisto",
+        "de": "Nationalpark Garphyttan",
+        "da": "Garphyttan Nationalpark",
+        "is": "Garphyttan-þjóðgarðurinn"
+      },
+      "lat": 59.2802,
+      "lon": 14.8928,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke",
+        "natur"
+      ],
+      "country": "SE",
+      "image": "images/garphyttans-nationalpark.jpg",
+      "author": "Silverkey (Mickaël Delcey)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garphyttan_NP_meadow3.jpg"
+    },
+    {
+      "id": "kvarntorpshogens-trappa",
+      "title": "Kvarntorpshögens trappa",
+      "names": {
+        "en": "The stairs of Kvarntorp Hill",
+        "sv": "Kvarntorpshögens trappa",
+        "no": "Trappen på Kvarntorpshögen",
+        "fi": "Kvarntorpshögenin portaat",
+        "de": "Treppe der Halde Kvarntorpshögen",
+        "da": "Trappen på Kvarntorpshögen",
+        "is": "Stiginn á Kvarntorpshögen"
+      },
+      "lat": 59.1261,
+      "lon": 15.2539,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke",
+        "natur"
+      ],
+      "country": "SE",
+      "image": "images/kvarntorpshogens-trappa.jpg",
+      "author": "Arvid Rudling",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kvarntorpsh%C3%B6gens_trappa.JPG"
+    },
+    {
+      "id": "kvismaren",
+      "title": "Kvismaren",
+      "names": {
+        "en": "Kvismaren",
+        "sv": "Kvismaren",
+        "no": "Kvismaren",
+        "fi": "Kvismaren",
+        "de": "Kvismaren",
+        "da": "Kvismaren",
+        "is": "Kvismaren"
+      },
+      "lat": 59.1731,
+      "lon": 15.3875,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke",
+        "natur"
+      ],
+      "country": "SE",
+      "image": "images/kvismaren.jpg",
+      "author": "Peterappelros",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kvismare_kanal_1.JPG"
+    },
+    {
+      "id": "orebro-radhus",
+      "title": "Örebro rådhus",
+      "names": {
+        "en": "Örebro Town Hall",
+        "sv": "Örebro rådhus",
+        "no": "Örebro rådhus",
+        "fi": "Örebron raatihuone",
+        "de": "Rathaus von Örebro",
+        "da": "Örebro Rådhus",
+        "is": "Ráðhúsið í Örebro"
+      },
+      "lat": 59.2722,
+      "lon": 15.2126,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/orebro-radhus.jpg",
+      "author": "Liberaler Humanist",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%96rebro_r%C3%A5dhus,_%C3%96rebro,_Perspective_2.jpg"
+    },
+    {
+      "id": "stadsparken-i-orebro",
+      "title": "Stadsparken i Örebro",
+      "names": {
+        "en": "Örebro City Park",
+        "sv": "Stadsparken i Örebro",
+        "no": "Byparken i Örebro",
+        "fi": "Örebron kaupunginpuisto",
+        "de": "Stadtpark Örebro",
+        "da": "Byparken i Örebro",
+        "is": "Borgargarðurinn í Örebro"
+      },
+      "lat": 59.2724,
+      "lon": 15.2289,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke",
+        "natur"
+      ],
+      "country": "SE",
+      "image": "images/stadsparken-i-orebro.jpg",
+      "author": "Einarspetz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stadsparken_i_%C3%96rebro.JPG"
+    },
+    {
+      "id": "kungsstugan-orebro",
+      "title": "Kungsstugan (Örebro)",
+      "names": {
+        "en": "The King's Cottage (Örebro)",
+        "sv": "Kungsstugan (Örebro)",
+        "no": "Kongestuen (Örebro)",
+        "fi": "Kuninkaantupa (Örebro)",
+        "de": "Die Königsstube (Örebro)",
+        "da": "Kongestuen (Örebro)",
+        "is": "Konungsstofan (Örebro)"
+      },
+      "lat": 59.2729,
+      "lon": 15.2317,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/kungsstugan-orebro.jpg",
+      "author": "Liberaler Humanist",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kungsstugan,_Wadk%C3%B6ping,_%C3%96rebro,_side_view.jpg"
+    },
+    {
+      "id": "karlslunds-herrgard",
+      "title": "Karlslunds herrgård",
+      "names": {
+        "en": "Karlslund Manor",
+        "sv": "Karlslunds herrgård",
+        "no": "Karlslund herregård",
+        "fi": "Karlslundin kartano",
+        "de": "Gutshof Karlslund",
+        "da": "Karlslund Herregård",
+        "is": "Herragarðurinn Karlslund"
+      },
+      "lat": 59.2692,
+      "lon": 15.1489,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/karlslunds-herrgard.jpg",
+      "author": "Blommor85",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karlslunds_herrg%C3%A5rd_i_%C3%96rebro,_framsidan_p%C3%A5_huset.jpg"
+    },
+    {
+      "id": "skoindustrimuseet-i-kumla",
+      "title": "Skoindustrimuseet i Kumla",
+      "names": {
+        "en": "Shoe Industry Museum in Kumla",
+        "sv": "Skoindustrimuseet i Kumla",
+        "no": "Skoindustrimuseet i Kumla",
+        "fi": "Kumlan kenkäteollisuusmuseo",
+        "de": "Schuhindustriemuseum in Kumla",
+        "da": "Skoindustrimuseet i Kumla",
+        "is": "Skóiðnaðarsafnið í Kumla"
+      },
+      "lat": 59.1261,
+      "lon": 15.1472,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/skoindustrimuseet-i-kumla.jpg",
+      "author": "Drakskepp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Svenska_skoindustrimuseet.jpg"
+    },
+    {
+      "id": "hotell-borgen-orebro",
+      "title": "Hotell Borgen (Örebro)",
+      "names": {
+        "en": "Hotel Borgen (Örebro)",
+        "sv": "Hotell Borgen (Örebro)",
+        "no": "Hotell Borgen (Örebro)",
+        "fi": "Hotelli Borgen (Örebro)",
+        "de": "Hotel Borgen (Örebro)",
+        "da": "Hotel Borgen (Örebro)",
+        "is": "Hótel Borgen (Örebro)"
+      },
+      "lat": 59.2742,
+      "lon": 15.2119,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/hotell-borgen-orebro.jpg",
+      "author": "Arild Vågen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allehandaborgen_May_2014_(cropped).jpg"
+    },
+    {
+      "id": "stora-hotellet-i-orebro",
+      "title": "Stora hotellet i Örebro",
+      "names": {
+        "en": "Stora Hotellet in Örebro",
+        "sv": "Stora hotellet i Örebro",
+        "no": "Stora hotellet i Örebro",
+        "fi": "Stora Hotellet Örebrossa",
+        "de": "Stora Hotellet in Örebro",
+        "da": "Stora Hotellet i Örebro",
+        "is": "Stora Hotellet í Örebro"
+      },
+      "lat": 59.2733,
+      "lon": 15.2131,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/stora-hotellet-i-orebro.jpg",
+      "author": "David Castor",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stora_hotellet_i_%C3%96rebro_1.jpg"
+    },
+    {
+      "id": "gamla-riksbankshuset-i-orebro",
+      "title": "Gamla Riksbankshuset i Örebro",
+      "names": {
+        "en": "Old Riksbank building in Örebro",
+        "sv": "Gamla Riksbankshuset i Örebro",
+        "no": "Det gamle Riksbank-huset i Örebro",
+        "fi": "Örebron vanha Riksbankin talo",
+        "de": "Altes Reichsbankgebäude in Örebro",
+        "da": "Det gamle Riksbank-hus i Örebro",
+        "is": "Gamla Riksbank-húsið í Örebro"
+      },
+      "lat": 59.2728,
+      "lon": 15.2135,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/gamla-riksbankshuset-i-orebro.jpg",
+      "author": "Arild Vågen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gamla_Riksbankshuset_May_2014.jpg"
+    },
+    {
+      "id": "sankt-nikolai-kyrka-orebro",
+      "title": "Sankt Nikolai kyrka (Örebro)",
+      "names": {
+        "en": "Saint Nicholas Church (Örebro)",
+        "sv": "Sankt Nikolai kyrka (Örebro)",
+        "no": "Sankt Nikolai kirke (Örebro)",
+        "fi": "Pyhän Nikolauksen kirkko (Örebro)",
+        "de": "Sankt-Nikolai-Kirche (Örebro)",
+        "da": "Sankt Nikolai Kirke (Örebro)",
+        "is": "Kirkja heilags Nikulásar (Örebro)"
+      },
+      "lat": 59.272,
+      "lon": 15.2126,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/sankt-nikolai-kyrka-orebro.jpg",
+      "author": "Edaen",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%96rebro_Sankt_Nikolai_kyrka.JPG"
+    },
+    {
+      "id": "gummiankan-i-orebro",
+      "title": "Gummiankan i Örebro",
+      "names": {
+        "en": "The rubber duck in Örebro",
+        "sv": "Gummiankan i Örebro",
+        "no": "Gummianda i Örebro",
+        "fi": "Örebron kumiankka",
+        "de": "Die Gummiente in Örebro",
+        "da": "Gummianden i Örebro",
+        "is": "Gúmmíöndin í Örebro"
+      },
+      "lat": 59.275,
+      "lon": 15.2133,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/gummiankan-i-orebro.jpg",
+      "author": "I99pema",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rubberduck_by_Villy_Jaanisoo.jpg"
+    },
+    {
+      "id": "karl-xiv-johan-statyn-i-orebro",
+      "title": "Karl XIV Johan-statyn i Örebro",
+      "names": {
+        "en": "Charles XIV John statue in Örebro",
+        "sv": "Karl XIV Johan-statyn i Örebro",
+        "no": "Karl Johan-statuen i Örebro",
+        "fi": "Kaarle XIV Juhanan patsas Örebrossa",
+        "de": "Statue Karls XIV. Johann in Örebro",
+        "da": "Karl Johan-statuen i Örebro",
+        "is": "Styttan af Karli 14. Jóhanni í Örebro"
+      },
+      "lat": 59.2751,
+      "lon": 15.2145,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/karl-xiv-johan-statyn-i-orebro.jpg",
+      "author": "Blommor85",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%96rebro_slott_med_staty_%C3%B6ver_Karl_XIV_Johan.jpg"
+    },
+    {
+      "id": "norra-vatterns-skargard",
+      "title": "Norra Vätterns skärgård",
+      "names": {
+        "en": "Northern Vättern archipelago",
+        "sv": "Norra Vätterns skärgård",
+        "no": "Nordre Vätterns skjærgård",
+        "fi": "Pohjois-Vätternin saaristo",
+        "de": "Schären im nördlichen Vättern",
+        "da": "Nordlige Vätterns skærgård",
+        "is": "Skerjagarðurinn í norðurhluta Vättern"
+      },
+      "lat": 58.7772,
+      "lon": 14.8719,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke",
+        "natur"
+      ],
+      "country": "SE",
+      "image": "images/norra-vatterns-skargard.jpg",
+      "author": "Moralist",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20220728_norra_v%C3%A4tterns_sk%C3%A4rg%C3%A5rd.jpg"
+    },
+    {
+      "id": "fagertarn-roda-nackrosor",
+      "title": "Fagertärn (röda näckrosor)",
+      "names": {
+        "en": "Fagertärn (red water lilies)",
+        "sv": "Fagertärn (röda näckrosor)",
+        "no": "Fagertärn (røde nøkkeroser)",
+        "fi": "Fagertärn (punaiset lumpeet)",
+        "de": "Fagertärn (rote Seerosen)",
+        "da": "Fagertärn (røde åkander)",
+        "is": "Fagertärn (rauðar vatnaliljur)"
+      },
+      "lat": 58.7619,
+      "lon": 14.7006,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke",
+        "natur"
+      ],
+      "country": "SE",
+      "image": "images/fagertarn-roda-nackrosor.jpg",
+      "author": "Erik Åman",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fagertarn.jpg"
+    },
+    {
+      "id": "dylta-bruk",
+      "title": "Dylta bruk",
+      "names": {
+        "en": "Dylta ironworks manor",
+        "sv": "Dylta bruk",
+        "no": "Dylta bruk",
+        "fi": "Dyltan ruukki",
+        "de": "Gutshaus Dylta bruk",
+        "da": "Dylta Bruk",
+        "is": "Dylta bruk"
+      },
+      "lat": 59.3865,
+      "lon": 15.2636,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/dylta-bruk.jpg",
+      "author": "Zeth Johansson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dylta_bruk_4.jpg"
+    },
+    {
+      "id": "zinkgruvans-gruvmuseum",
+      "title": "Zinkgruvans gruvmuseum",
+      "names": {
+        "en": "Zinkgruvan Mining Museum",
+        "sv": "Zinkgruvans gruvmuseum",
+        "no": "Zinkgruvan gruvemuseum",
+        "fi": "Zinkgruvanin kaivosmuseo",
+        "de": "Bergbaumuseum Zinkgruvan",
+        "da": "Zinkgruvan minemuseum",
+        "is": "Námusafnið í Zinkgruvan"
+      },
+      "lat": 58.8112,
+      "lon": 15.0905,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/zinkgruvans-gruvmuseum.jpg",
+      "author": "Pimvantend",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zinkgruvan-museum-06.jpg"
+    },
+    {
+      "id": "bystads-herrgard",
+      "title": "Bystads herrgård",
+      "names": {
+        "en": "Bystad Manor",
+        "sv": "Bystads herrgård",
+        "no": "Bystad herregård",
+        "fi": "Bystadin kartano",
+        "de": "Gutshof Bystad",
+        "da": "Bystad Herregård",
+        "is": "Herragarðurinn Bystad"
+      },
+      "lat": 59.0483,
+      "lon": 15.4999,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke"
+      ],
+      "country": "SE",
+      "image": "images/bystads-herrgard.jpg",
+      "author": "Ida Dicksson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bystads_herrg%C3%A5rd.JPG"
+    },
+    {
+      "id": "gallersta-forngard",
+      "title": "Gällersta forngård",
+      "names": {
+        "en": "Gällersta heritage farm",
+        "sv": "Gällersta forngård",
+        "no": "Gällersta bygdetun",
+        "fi": "Gällerstan kotiseututalo",
+        "de": "Heimathof Gällersta",
+        "da": "Gällersta frilandsmuseum",
+        "is": "Byggðasafnið Gällersta"
+      },
+      "lat": 59.1953,
+      "lon": 15.2319,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/gallersta-forngard.jpg",
+      "author": "Sven Rosborn",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallersta4_Sweden.jpg"
+    },
+    {
+      "id": "oset-och-rynningeviken-orebro",
+      "title": "Oset och Rynningeviken (Örebro)",
+      "names": {
+        "en": "Oset and Rynningeviken nature reserve (Örebro)",
+        "sv": "Oset och Rynningeviken (Örebro)",
+        "no": "Oset og Rynningeviken (Örebro)",
+        "fi": "Oset ja Rynningeviken (Örebro)",
+        "de": "Oset und Rynningeviken (Örebro)",
+        "da": "Oset og Rynningeviken (Örebro)",
+        "is": "Oset og Rynningeviken (Örebro)"
+      },
+      "lat": 59.2861,
+      "lon": 15.2692,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke",
+        "natur"
+      ],
+      "country": "SE",
+      "image": "images/oset-och-rynningeviken-orebro.jpg",
+      "author": "Peterappelros",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oset_%C3%96rebro_2.JPG"
+    },
+    {
+      "id": "skulpturen-hemfard-askersund",
+      "title": "Skulpturen Hemfärd (Askersund)",
+      "names": {
+        "en": "The sculpture Hemfärd (Askersund)",
+        "sv": "Skulpturen Hemfärd (Askersund)",
+        "no": "Skulpturen Hemfärd (Askersund)",
+        "fi": "Hemfärd-veistos (Askersund)",
+        "de": "Skulptur Hemfärd (Askersund)",
+        "da": "Skulpturen Hemfärd (Askersund)",
+        "is": "Höggmyndin Hemfärd (Askersund)"
+      },
+      "lat": 58.8783,
+      "lon": 14.9011,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "narke",
+        "kultur-konst"
+      ],
+      "country": "SE",
+      "image": "images/skulpturen-hemfard-askersund.jpg",
+      "author": "Averater",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hemf%C3%A4rd_av_Richard_Brixel_001.jpg"
+    },
+    {
+      "id": "storkyrkan-stockholm",
+      "title": "Storkyrkan (Stockholm)",
+      "names": {
+        "en": "Stockholm Cathedral",
+        "sv": "Storkyrkan (Stockholm)",
+        "no": "Storkyrkan (Stockholm)",
+        "fi": "Tukholman suurkirkko",
+        "de": "Nikolaikirche (Stockholm)",
+        "da": "Storkyrkan (Stockholm)",
+        "is": "Dómkirkjan í Stokkhólmi"
+      },
+      "lat": 59.3258,
+      "lon": 18.0708,
+      "topics": [
+        "europa",
+        "sverige",
+        "norden",
+        "stockholm"
+      ],
+      "country": "SE",
+      "image": "images/storkyrkan-stockholm.jpg",
+      "author": "ArildV",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Storkyrkan_2025_01.jpg"
     }
   ]
 }
