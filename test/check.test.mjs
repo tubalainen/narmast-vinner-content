@@ -5,9 +5,9 @@ import { ALLOWED_LICENSE, checkContent, inBounds, isEventDate, LANGS } from '../
 
 const always = () => true;
 
-/** A small valid content file: one theme topic with 100 places in Sweden. */
+/** A small valid content file: one theme topic with 30 places in Sweden. */
 function sample() {
-  const places = Array.from({ length: 100 }, (_, i) => ({
+  const places = Array.from({ length: 30 }, (_, i) => ({
     id: `plats-${i + 1}`,
     title: `Plats ${i + 1}`,
     lat: 59 + i * 0.01,
@@ -23,8 +23,8 @@ function sample() {
     schemaVersion: 1,
     contentVersion: '2026.12.19',
     topics: [
-      { id: 'hela-varlden', name: 'Hela världen', kind: 'all', bounds: [[-60, -180], [78, 180]] },
-      { id: 'test', name: 'Test', kind: 'theme', bounds: [[58, 14], [61, 16]] },
+      { id: 'hela-varlden', name: 'Hela världen', kind: 'all', level: 'easy', bounds: [[-60, -180], [78, 180]] },
+      { id: 'test', name: 'Test', kind: 'theme', level: 'hard', bounds: [[58, 14], [61, 16]] },
     ],
     places,
   };
@@ -61,20 +61,27 @@ test('coordinates out of range are reported', () => {
   assert.match(problems, /lon must be within/);
 });
 
-test('a topic with fewer than 100 places is reported', () => {
+test('a topic with fewer than 30 places is reported', () => {
   const content = sample();
   content.places.pop();
-  assert.match(checkContent(content, always).join('\n'), /has 99 places, needs at least 100/);
+  assert.match(checkContent(content, always).join('\n'), /has 29 places, needs at least 30/);
 });
 
-test('a small topic needs only its own minimum, and is reported below it', () => {
+test('a topic without a level, or with an unknown one, is reported', () => {
   const content = sample();
-  content.topics[1].id = 'vrak';
-  for (const p of content.places) p.topics = p.topics.map((t) => (t === 'test' ? 'vrak' : t));
-  content.places.splice(40);
-  assert.doesNotMatch(checkContent(content, always).join('\n'), /topic vrak: has/);
-  content.places.pop();
-  assert.match(checkContent(content, always).join('\n'), /topic vrak: has 39 places, needs at least 40/);
+  delete content.topics[0].level;
+  content.topics[1].level = 'svår';
+  const problems = checkContent(content, always).join('\n');
+  assert.match(problems, /topics\[0\] \(hela-varlden\): level must be easy, medium, hard/);
+  assert.match(problems, /topics\[1\] \(test\): level must be easy, medium, hard/);
+});
+
+test('a place in no topic is reported when no topic includes every place', () => {
+  const content = sample();
+  content.places.push({ ...content.places[0], id: 'extra', image: 'images/extra.jpg', topics: [] });
+  assert.deepEqual(checkContent(content, always), []);
+  content.topics.shift();
+  assert.match(checkContent(content, always).join('\n'), /\(extra\): is in no topic/);
 });
 
 test('a topic without bounds, or a place outside them, is reported', () => {

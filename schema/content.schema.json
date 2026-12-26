@@ -59,7 +59,7 @@
     },
     "topic": {
       "type": "object",
-      "required": ["id", "name", "kind", "bounds"],
+      "required": ["id", "name", "kind", "level", "bounds"],
       "additionalProperties": false,
       "properties": {
         "id": { "$ref": "#/$defs/id" },
@@ -68,6 +68,10 @@
         "kind": {
           "description": "all: every place. region, country, theme: the places that list this topic id.",
           "enum": ["all", "region", "country", "theme"]
+        },
+        "level": {
+          "description": "How hard the topic is. The game groups the topics by level; versions before that ignore it.",
+          "enum": ["easy", "medium", "hard"]
         },
         "bounds": {
           "description": "The map's start view for the topic: [[south, west], [north, east]]. East may exceed 180 across the date line.",

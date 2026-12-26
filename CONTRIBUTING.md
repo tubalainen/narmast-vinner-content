@@ -4,6 +4,20 @@ Every change is a pull request to `main`. CI checks it, and it is squash-merged.
 `contentVersion` in `content.json` to today's date in every PR that changes content
 (`2026.12.24`, or `2026.12.24.2` for a second change that day).
 
+## What belongs in the game
+
+Every topic is a hand-picked list. The players should think "I know that one, but where is it?"
+
+- **Best known first.** A place earns its spot because people have heard of it, not because it
+  has a good photo. The most famous places of a topic must be in it.
+- **Local topics** (Närke, Värmland, Stockholm, Svenska slott) may have places that are only
+  known by people who know the area.
+- **Show the thing itself**: the car and not the head office, the dish and not the restaurant.
+- **No ordinary churches**, and no photos that could be from anywhere (a sunset, a lake).
+- **Levels**: every topic has a `level`, `easy`, `medium` or `hard`, and the game groups the
+  topics by it. Easy: most people know most of the places. Medium: known, but harder to place
+  on the map. Hard: needs special knowledge or local knowledge.
+
 ## Add a question (a place)
 
 1. **Find a photo** on [Wikimedia Commons](https://commons.wikimedia.org/).
@@ -34,7 +48,8 @@ Every change is a pull request to `main`. CI checks it, and it is squash-merged.
    - `lat`/`lon` is the point that counts as the answer (from Wikipedia or Wikidata).
    - `topics` lists every topic the place belongs to: its region (`europa`, `asien`,
      `afrika`, `amerika`, `oceanien`), its country topics (`sverige`, `norden`) and any
-     themes. Do not list `hela-varlden`; it contains every place.
+     themes. A place in `kanda-platser`, `byggnader`, `stader` or `natur` also lists
+     `hela-varlden`, which holds only the best-known places. A place must be in at least one topic.
    - `author`, `license`, `licenseUrl` and `sourceUrl` come from the photo's Commons page.
    - A place in the topic `historia` also needs an `event`: what happened there and when.
      The game shows it with the answer. `date` is `YYYY-MM-DD`, `YYYY-MM` or only the year,
@@ -54,20 +69,24 @@ Every change is a pull request to `main`. CI checks it, and it is squash-merged.
 1. Add it to `topics` in `content.json`:
 
    ```json
-   { "id": "slott", "name": "Slott och borgar", "kind": "theme", "bounds": [[34, -25], [72, 45]] }
+   { "id": "slott", "name": "Slott och borgar", "kind": "theme", "level": "medium", "bounds": [[34, -25], [72, 45]] }
    ```
 
    - `name` is Swedish, shown in the game.
-   - `kind`: `region`, `country` or `theme` (`all` is only for Hela världen).
+   - `kind`: `region`, `country` or `theme`. (`all` means every place in the file; no topic uses it now.)
+   - `level`: `easy`, `medium` or `hard`, see above.
    - `bounds` is the map view players start with: `[[south, west], [north, east]]`. It must
      contain every place in the topic. East may exceed 180 for a view across the date line.
-2. Add the topic's id to at least **100** places.
+2. Add the topic's id to at least **30** places (a game can take 25 rounds). Well-known places matter
+   more than many places: stop when the next one is not known.
 3. Run `npm run validate` and `npm test`.
 
 ## Add many places at once (bulk import)
 
 `scripts/bulk/bulk.py` imports places from Wikidata and Wikimedia Commons. It is a
-maintainer tool: CI does not run it. It needs Python 3.11+ and Pillow (`pip install Pillow`).
+maintainer tool: CI does not run it. It ranks by Wikipedia articles, which is not the same as
+well known, so use it to find candidates and photos, then pick by hand. `themes.json` still
+describes the topics from before the rework in issue #25. It needs Python 3.11+ and Pillow (`pip install Pillow`).
 
 1. Edit `scripts/bulk/themes.json`: a theme is a list of Wikidata classes (`P31`) or a SPARQL
    pattern, the topics its places get, and how many to take (`take`, default 200).
@@ -120,9 +139,6 @@ More theme options in themes.json:
 
 In associated.json, `countryFallback` may be a list of ISO codes: the item's country is
 then an answer only for those (small) countries; elsewhere the item needs its own place.
-
-A topic needs at least 100 places. `SMALL_TOPICS` in `scripts/check.mjs` lists the few
-topics allowed fewer because good photos are rare.
 
 ## Names in other languages
 
