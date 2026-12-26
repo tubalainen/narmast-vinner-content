@@ -27,7 +27,7 @@ https://raw.githubusercontent.com/tubalainen/narmast-vinner-content/main/images/
 ## Adding topics and questions
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Every change is checked by CI: unique ids, valid
-coordinates, at least 100 places per topic inside the topic's map view, an allowed licence
+coordinates, a level, at least 30 places per topic inside the topic's map view, an allowed licence
 and an existing image with attribution.
 
 ## Licence

@@ -2,24 +2,13 @@
 // files, and the tests call these directly.
 
 export const SCHEMA_VERSION = 1;
-/** Enough places that a game (first to 5 round wins, up to 6 players) rarely repeats a photo. */
-export const MIN_PLACES_PER_TOPIC = 100;
 /**
- * Topics allowed fewer places, because good photos are rare (the owner calls 100 a guideline
- * for new topics). Wrecks: most Commons photos of wrecks are taken under water. The others
- * shrank when photos that do not show a recognisable place were removed (issue #17).
+ * Enough places for a game (first to 5 round wins, up to 6 players: at most 25 rounds) without
+ * a repeated photo. Well-known places matter more than many places (issue #25).
  */
-export const SMALL_TOPICS = {
-  vrak: 40,
-  oceanien: 50,
-  stader: 95,
-  berg: 15,
-  huvudstader: 50,
-  narke: 65,
-  stockholm: 65,
-  norge: 30,
-  'topp-100': 85,
-};
+export const MIN_PLACES_PER_TOPIC = 30;
+/** How hard a topic is. The game groups the topics by level when the leader picks one. */
+export const LEVELS = ['easy', 'medium', 'hard'];
 /** Topics about events: every place needs an `event`, shown with the answer (issue #21). */
 export const EVENT_TOPICS = ['historia'];
 /** The TV shows the event in a narrow panel next to the map. */
@@ -151,6 +140,7 @@ export function checkContent(content, imageExists) {
     topicNames.add(t?.name);
     for (const problem of namesProblems(t?.names, t?.name)) add(where, problem);
     if (!KINDS.has(t?.kind)) add(where, 'kind must be all, region, country or theme');
+    if (!LEVELS.includes(t?.level)) add(where, `level must be ${LEVELS.join(', ')}`);
     const bad = boundsProblem(t?.bounds);
     if (bad) add(where, `bounds ${bad}`);
   }
@@ -178,6 +168,9 @@ export function checkContent(content, imageExists) {
         if (!topic) add(where, `unknown topic ${id}`);
         else if (topic.kind === 'all') add(where, `topic ${id} includes every place; do not list it`);
       }
+      if (p.topics.length === 0 && !topics.some((t) => t.kind === 'all')) {
+        add(where, 'is in no topic, so the game never shows it');
+      }
       if (new Set(p.topics).size !== p.topics.length) add(where, 'a topic is listed twice');
     }
     if (p?.country !== undefined && !/^[A-Z]{2}$/.test(String(p.country))) {
@@ -201,9 +194,8 @@ export function checkContent(content, imageExists) {
   for (const t of topics) {
     if (!t?.id || boundsProblem(t.bounds)) continue;
     const inTopic = t.kind === 'all' ? places : places.filter((p) => p?.topics?.includes(t.id));
-    const min = SMALL_TOPICS[t.id] ?? MIN_PLACES_PER_TOPIC;
-    if (inTopic.length < min) {
-      add(`topic ${t.id}`, `has ${inTopic.length} places, needs at least ${min}`);
+    if (inTopic.length < MIN_PLACES_PER_TOPIC) {
+      add(`topic ${t.id}`, `has ${inTopic.length} places, needs at least ${MIN_PLACES_PER_TOPIC}`);
     }
     for (const p of inTopic) {
       if (isNumber(p?.lat) && isNumber(p?.lon) && !inBounds(t.bounds, p.lat, p.lon)) {

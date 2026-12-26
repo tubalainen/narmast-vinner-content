@@ -7,70 +7,6 @@
   "da": "Hele verden",
   "is": "Allur heimurinn"
  },
- "europa": {
-  "en": "Europe",
-  "no": "Europa",
-  "fi": "Eurooppa",
-  "de": "Europa",
-  "da": "Europa",
-  "is": "Evrópa"
- },
- "asien": {
-  "en": "Asia",
-  "no": "Asia",
-  "fi": "Aasia",
-  "de": "Asien",
-  "da": "Asien",
-  "is": "Asía"
- },
- "afrika": {
-  "en": "Africa",
-  "no": "Afrika",
-  "fi": "Afrika",
-  "de": "Afrika",
-  "da": "Afrika",
-  "is": "Afríka"
- },
- "amerika": {
-  "en": "The Americas",
-  "no": "Amerika",
-  "fi": "Amerika",
-  "de": "Amerika",
-  "da": "Amerika",
-  "is": "Ameríka"
- },
- "oceanien": {
-  "en": "Oceania",
-  "no": "Oseania",
-  "fi": "Oseania",
-  "de": "Oceanien",
-  "da": "Oceanien",
-  "is": "Eyjaálfa"
- },
- "sverige": {
-  "en": "Sweden",
-  "no": "Sverige",
-  "fi": "Ruotsi",
-  "de": "Schweden",
-  "da": "Sverige",
-  "is": "Svíþjóð"
- },
- "norden": {
-  "en": "The Nordics",
-  "no": "Norden",
-  "fi": "Pohjoismaat",
-  "de": "Norden",
-  "da": "Norden",
-  "is": "Norðurlöndin"
- },
- "varmland": {
-  "en": "Värmland",
-  "no": "Värmland",
-  "fi": "Värmland",
-  "de": "Värmland",
-  "da": "Värmland",
-  "is": "Värmland"
- },
  "kanda-platser": {
   "en": "Famous places",
   "no": "Kjente steder",
@@ -87,117 +23,21 @@
   "da": "Ikoniske bygninger",
   "is": "Þekktar byggingar"
  },
- "unesco": {
-  "en": "UNESCO World Heritage",
-  "no": "UNESCOs verdensarv",
-  "fi": "UNESCOn maailmanperintö",
-  "de": "UNESCO-Welterbe",
-  "da": "UNESCO-verdensarv",
-  "is": "Heimsminjaskrá UNESCO"
+ "europa": {
+  "en": "Europe",
+  "no": "Europa",
+  "fi": "Eurooppa",
+  "de": "Europa",
+  "da": "Europa",
+  "is": "Evrópa"
  },
- "stader": {
-  "en": "Cities",
-  "no": "Byer",
-  "fi": "Kaupungit",
-  "de": "Städte",
-  "da": "Byer",
-  "is": "Borgir"
- },
- "natur": {
-  "en": "Nature and landscapes",
-  "no": "Natur og landskap",
-  "fi": "Luonto ja maisemat",
-  "de": "Natur und Landschaften",
-  "da": "Natur og landskab",
-  "is": "Náttúra og landslag"
- },
- "kultur-konst": {
-  "en": "Culture & art",
-  "no": "Kultur og kunst",
-  "fi": "Kulttuuri ja taide",
-  "de": "Kultur & Kunst",
-  "da": "Kultur og kunst",
-  "is": "Menning og list"
- },
- "mat-dryck": {
-  "en": "Food & drink",
-  "no": "Mat og drikke",
-  "fi": "Ruoka ja juoma",
-  "de": "Essen & Trinken",
-  "da": "Mad og drikke",
-  "is": "Matur og drykkur"
- },
- "bakverk": {
-  "en": "Pastries",
-  "no": "Bakverk",
-  "fi": "Leivonnaiset",
-  "de": "Gebäck",
-  "da": "Bagværk",
-  "is": "Bakkelsi"
- },
- "djur": {
-  "en": "Animals",
-  "no": "Dyr",
-  "fi": "Eläimet",
-  "de": "Tiere",
-  "da": "Dyr",
-  "is": "Dýr"
- },
- "sport": {
-  "en": "Sports",
-  "no": "Sport",
-  "fi": "Urheilu",
-  "de": "Sport",
-  "da": "Sport",
-  "is": "Íþróttir"
- },
- "historia": {
-  "en": "Historical events",
-  "no": "Historiske hendelser",
-  "fi": "Historialliset tapahtumat",
-  "de": "Historische Ereignisse",
-  "da": "Historiske begivenheder",
-  "is": "Sögulegir atburðir"
- },
- "berg": {
-  "en": "Mountains and peaks",
-  "no": "Fjell og topper",
-  "fi": "Vuoret ja huiput",
-  "de": "Berge und Gipfel",
-  "da": "Bjerge og tinder",
-  "is": "Fjöll og tindar"
- },
- "huvudstader": {
-  "en": "Capitals",
-  "no": "Hovedsteder",
-  "fi": "Pääkaupungit",
-  "de": "Hauptstädte",
-  "da": "Hovedstæder",
-  "is": "Höfuðborgir"
- },
- "svenska-orter": {
-  "en": "Swedish towns",
-  "no": "Svenske steder",
-  "fi": "Ruotsin paikkakunnat",
-  "de": "Schwedische Orte",
-  "da": "Svenske byer",
-  "is": "Sænskir bæir"
- },
- "arenor": {
-  "en": "Arenas and stadiums",
-  "no": "Arenaer og stadioner",
-  "fi": "Areenat ja stadionit",
-  "de": "Arenen und Stadien",
-  "da": "Arenaer og stadioner",
-  "is": "Leikvangar"
- },
- "narke": {
-  "en": "Närke",
-  "no": "Närke",
-  "fi": "Närke",
-  "de": "Närke",
-  "da": "Närke",
-  "is": "Närke"
+ "sverige": {
+  "en": "Sweden",
+  "no": "Sverige",
+  "fi": "Ruotsi",
+  "de": "Schweden",
+  "da": "Sverige",
+  "is": "Svíþjóð"
  },
  "stockholm": {
   "en": "Stockholm",
@@ -207,21 +47,149 @@
   "da": "Stockholm",
   "is": "Stokkhólmur"
  },
- "svenska-slott": {
-  "en": "Swedish castles",
-  "no": "Svenske slott",
-  "fi": "Ruotsin linnat",
-  "de": "Schwedische Schlösser",
-  "da": "Svenske slotte",
-  "is": "Sænskar hallir"
+ "semesterorter": {
+  "en": "Holiday destinations",
+  "no": "Feriesteder",
+  "fi": "Lomakohteet",
+  "de": "Urlaubsorte",
+  "da": "Feriesteder",
+  "is": "Orlofsstaðir"
+ },
+ "stader": {
+  "en": "Cities",
+  "no": "Byer",
+  "fi": "Kaupungit",
+  "de": "Städte",
+  "da": "Byer",
+  "is": "Borgir"
+ },
+ "usa": {
+  "en": "USA",
+  "no": "USA",
+  "fi": "USA",
+  "de": "USA",
+  "da": "USA",
+  "is": "Bandaríkin"
+ },
+ "amerika": {
+  "en": "The Americas",
+  "no": "Amerika",
+  "fi": "Amerika",
+  "de": "Amerika",
+  "da": "Amerika",
+  "is": "Ameríka"
+ },
+ "asien": {
+  "en": "Asia",
+  "no": "Asia",
+  "fi": "Aasia",
+  "de": "Asien",
+  "da": "Asien",
+  "is": "Asía"
+ },
+ "norden": {
+  "en": "The Nordics",
+  "no": "Norden",
+  "fi": "Pohjoismaat",
+  "de": "Norden",
+  "da": "Norden",
+  "is": "Norðurlöndin"
  },
  "norge": {
-  "en": "Beautiful places in Norway",
-  "no": "Vakre steder i Norge",
-  "fi": "Norjan kauniit paikat",
-  "de": "Schöne Orte in Norwegen",
-  "da": "Smukke steder i Norge",
-  "is": "Fallegir staðir í Noregi"
+  "en": "Norway",
+  "no": "Norge",
+  "fi": "Norja",
+  "de": "Norwegen",
+  "da": "Norge",
+  "is": "Noregur"
+ },
+ "natur": {
+  "en": "Nature and mountains",
+  "no": "Natur og fjell",
+  "fi": "Luonto ja vuoret",
+  "de": "Natur und Berge",
+  "da": "Natur og bjerge",
+  "is": "Náttúra og fjöll"
+ },
+ "broar-torn": {
+  "en": "Bridges and towers",
+  "no": "Broer og tårn",
+  "fi": "Sillat ja tornit",
+  "de": "Brücken und Türme",
+  "da": "Broer og tårne",
+  "is": "Brýr og turnar"
+ },
+ "nojesparker": {
+  "en": "Amusement parks",
+  "no": "Fornøyelsesparker",
+  "fi": "Huvipuistot",
+  "de": "Freizeitparks",
+  "da": "Forlystelsesparker",
+  "is": "Skemmtigarðar"
+ },
+ "filmplatser": {
+  "en": "Film and TV locations",
+  "no": "Filmsteder",
+  "fi": "Elokuvapaikat",
+  "de": "Drehorte",
+  "da": "Filmsteder",
+  "is": "Kvikmyndastaðir"
+ },
+ "kultur-konst": {
+  "en": "Art and culture",
+  "no": "Kunst og kultur",
+  "fi": "Taide ja kulttuuri",
+  "de": "Kunst und Kultur",
+  "da": "Kunst og kultur",
+  "is": "List og menning"
+ },
+ "historia": {
+  "en": "Historical events",
+  "no": "Historiske hendelser",
+  "fi": "Historialliset tapahtumat",
+  "de": "Historische Ereignisse",
+  "da": "Historiske begivenheder",
+  "is": "Sögulegir atburðir"
+ },
+ "sport": {
+  "en": "Sports and stadiums",
+  "no": "Sport og stadioner",
+  "fi": "Urheilu ja stadionit",
+  "de": "Sport und Stadien",
+  "da": "Sport og stadioner",
+  "is": "Íþróttir og leikvangar"
+ },
+ "afrika": {
+  "en": "Africa",
+  "no": "Afrika",
+  "fi": "Afrika",
+  "de": "Afrika",
+  "da": "Afrika",
+  "is": "Afríka"
+ },
+ "oceanien": {
+  "en": "Oceania",
+  "no": "Oseania",
+  "fi": "Oseania",
+  "de": "Oceanien",
+  "da": "Oceanien",
+  "is": "Eyjaálfa"
+ },
+ "unesco": {
+  "en": "UNESCO World Heritage",
+  "no": "UNESCOs verdensarv",
+  "fi": "UNESCOn maailmanperintö",
+  "de": "UNESCO-Welterbe",
+  "da": "UNESCO-verdensarv",
+  "is": "Heimsminjaskrá UNESCO"
+ },
+ "mat-dryck": {
+  "en": "Food and pastries",
+  "no": "Mat og bakverk",
+  "fi": "Ruoat ja leivonnaiset",
+  "de": "Essen und Gebäck",
+  "da": "Mad og bagværk",
+  "is": "Matur og bakkelsi"
  },
  "ol": {
   "en": "Beer around the world",
@@ -232,35 +200,35 @@
   "is": "Bjór um allan heim"
  },
  "bilmarken": {
-  "en": "Car brands around the world",
-  "no": "Bilmerker verden over",
-  "fi": "Automerkit ympäri maailmaa",
-  "de": "Automarken aus aller Welt",
-  "da": "Bilmærker verden over",
-  "is": "Bílategundir um allan heim"
+  "en": "Car brands",
+  "no": "Bilmerker",
+  "fi": "Automerkit",
+  "de": "Automarken",
+  "da": "Bilmærker",
+  "is": "Bílategundir"
  },
- "vrak": {
-  "en": "Wrecks in the landscape",
-  "no": "Vrak i landskapet",
-  "fi": "Hylyt maisemassa",
-  "de": "Wracks in der Landschaft",
-  "da": "Vrag i landskabet",
-  "is": "Flök í landslaginu"
+ "svenska-slott": {
+  "en": "Swedish castles",
+  "no": "Svenske slott",
+  "fi": "Ruotsin linnat",
+  "de": "Schwedische Schlösser",
+  "da": "Svenske slotte",
+  "is": "Sænskar hallir"
  },
- "vattentorn": {
-  "en": "Water towers with character",
-  "no": "Vanntårn med karakter",
-  "fi": "Persoonalliset vesitornit",
-  "de": "Wassertürme mit Charakter",
-  "da": "Vandtårne med karakter",
-  "is": "Vatnsturnar með karakter"
+ "varmland": {
+  "en": "Värmland",
+  "no": "Värmland",
+  "fi": "Värmland",
+  "de": "Värmland",
+  "da": "Värmland",
+  "is": "Värmland"
  },
- "topp-100": {
-  "en": "100 places you must visit",
-  "no": "100 steder du må besøke",
-  "fi": "100 paikkaa, joissa sinun on käytävä",
-  "de": "100 Orte, die du besuchen musst",
-  "da": "100 steder du skal besøge",
-  "is": "100 staðir sem þú verður að heimsækja"
+ "narke": {
+  "en": "Närke",
+  "no": "Närke",
+  "fi": "Närke",
+  "de": "Närke",
+  "da": "Närke",
+  "is": "Närke"
  }
 }
